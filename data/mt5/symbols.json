@@ -1,0 +1,33 @@
+{
+  "EURUSD": {
+    "symbol": "EURUSDm",
+    "digits": 5,
+    "point": 1e-05,
+    "spread_points": 6,
+    "contract_size": 100000.0,
+    "tick_value": 1.0,
+    "tick_size": 1e-05
+  },
+  "GBPUSD": {
+    "symbol": "GBPUSDm",
+    "digits": 5,
+    "point": 1e-05,
+    "spread_points": 8,
+    "contract_size": 100000.0,
+    "tick_value": 1.0,
+    "tick_size": 1e-05
+  },
+  "USDJPY": {
+    "symbol": "USDJPYm",
+    "digits": 3,
+    "point": 0.001,
+    "spread_points": 10,
+    "contract_size": 100000.0,
+    "tick_value": 0.622467336026542,
+    "tick_size": 0.001
+  },
+  "_range_utc": [
+    "2026-06-08T13:28:35.780899+00:00",
+    "2026-12-08T13:28:35.780899+00:00"
+  ]
+}
