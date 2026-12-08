@@ -1,0 +1,47 @@
+name: example_ema_trend
+description: EMA 20/50 cross with ATR stop and 2R target, filtered by the 4h trend (example)
+
+# Price data (paths relative to the repo root). Strings, globs, or mappings with per-symbol overrides:
+#   - path: data/EURUSD_1h.csv
+#     symbol: EURUSD
+#     costs: {spread: 0.00008}
+#     contract: {multiplier: 100000}
+data:
+  - data/sample/SYNTH_1h.csv
+
+start: null          # e.g. "2021-01-01"
+end: null
+
+capital: 10000
+
+sizing:
+  mode: risk_percent   # risk_percent | risk_cash | fixed_size | percent_equity
+  value: 1.0           # 1% of equity risked per trade
+  max_leverage: 10
+  size_step: 0         # e.g. 0.01 for FX lots (with multiplier 100000)
+  min_size: 0
+
+costs:
+  commission_pct: 0.0
+  commission_per_unit: 0.0
+  commission_per_order: 0.0
+  spread: 0.0
+  slippage: 0.0
+  slippage_pct: 0.0
+
+contract:
+  multiplier: 1
+
+execution:
+  intrabar: worst      # worst | best | ohlc
+  close_at_end: true
+  oco: true
+
+params: {}             # overrides for the strategy's default params
+
+pass_criteria:
+  min_trades: 30
+  min_profit_factor: 1.2
+  min_expectancy_r: 0.1
+  max_drawdown_pct: 30
+  min_oos_expectancy_r: 0.0

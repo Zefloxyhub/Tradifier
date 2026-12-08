@@ -1,0 +1,299 @@
+time,bar,type,message,symbol
+2020-01-15 01:00:00,337,entry,order 1 (market sell @ 85.1928) filled at 85.1928 size 48.8214 SL=87.2411 TP=81.0962,SYNTH
+2020-01-16 09:00:00,369,exit,position 1 closed at 81.0962 (take_profit),SYNTH
+2020-01-23 16:00:00,544,entry,order 2 (market sell @ 80.181) filled at 80.181 size 42.3145 SL=82.5915 TP=75.3599,SYNTH
+2020-01-25 00:00:00,576,exit,position 2 closed at 82.5915 (stop_loss),SYNTH
+2020-01-26 01:00:00,601,entry,order 3 (market sell @ 80.5125) filled at 80.5125 size 47.6202 SL=82.6331 TP=76.2715,SYNTH
+2020-01-26 03:00:00,603,exit,position 3 closed at 82.6331 (stop_loss),SYNTH
+2020-01-26 04:00:00,604,entry,order 4 (market buy @ 82.6475) filled at 82.6475 size 44.5714 SL=80.4046 TP=87.1334,SYNTH
+2020-01-28 17:00:00,665,exit,position 4 closed at 80.4046 (stop_loss),SYNTH
+2020-01-30 20:00:00,716,entry,order 5 (market buy @ 83.7477) filled at 83.7477 size 43.4038 SL=81.4675 TP=88.3082,SYNTH
+2020-01-31 06:00:00,726,exit,position 5 closed at 81.4675 (stop_loss),SYNTH
+2020-01-31 12:00:00,732,entry,order 6 (market sell @ 81.0113) filled at 81.0113 size 47.6744 SL=83.0665 TP=76.9008,SYNTH
+2020-01-31 14:00:00,734,exit,position 6 closed at 83.0665 (stop_loss),SYNTH
+2020-02-02 17:00:00,785,entry,order 7 (market sell @ 83.6155) filled at 83.6155 size 40.6254 SL=86.0032 TP=78.8401,SYNTH
+2020-02-04 04:00:00,820,exit,position 7 closed at 78.8401 (take_profit),SYNTH
+2020-02-09 02:00:00,938,entry,order 8 (market sell @ 76.2437) filled at 76.2437 size 46.3666 SL=78.3775 TP=71.9759,SYNTH
+2020-02-10 00:00:00,960,exit,position 8 closed at 78.3775 (stop_loss),SYNTH
+2020-02-12 18:00:00,1026,entry,order 9 (market buy @ 83.265) filled at 83.265 size 43.2231 SL=80.9989 TP=87.7974,SYNTH
+2020-02-13 00:00:00,1032,exit,position 9 closed at 80.9989 (stop_loss),SYNTH
+2020-02-14 02:00:00,1058,entry,order 10 (market buy @ 81.6313) filled at 81.6313 size 45.6346 SL=79.5063 TP=85.8812,SYNTH
+2020-02-14 08:00:00,1064,exit,position 10 closed at 85.8812 (take_profit),SYNTH
+2020-02-21 20:00:00,1244,entry,order 11 (market buy @ 87.7277) filled at 87.7277 size 44.1527 SL=85.4875 TP=92.2081,SYNTH
+2020-02-21 22:00:00,1246,exit,position 11 closed at 85.4875 (stop_loss),SYNTH
+2020-02-23 23:00:00,1295,entry,order 12 (market buy @ 87.5949) filled at 87.5949 size 43.4743 SL=85.3425 TP=92.0997,SYNTH
+2020-02-24 21:00:00,1317,exit,position 12 closed at 85.3425 (stop_loss),SYNTH
+2020-02-28 18:00:00,1410,entry,order 13 (market sell @ 85.2264) filled at 85.2264 size 30.7854 SL=88.3754 TP=78.9284,SYNTH
+2020-02-29 10:00:00,1426,exit,position 13 closed at 78.9284 (take_profit),SYNTH
+2020-03-09 14:00:00,1646,entry,order 14 (market sell @ 63.5773) filled at 63.5773 size 63.3944 SL=65.1371 TP=60.4577,SYNTH
+2020-03-10 10:00:00,1666,exit,position 14 closed at 65.1371 (stop_loss),SYNTH
+2020-03-12 16:00:00,1720,entry,order 15 (market sell @ 64.18) filled at 64.18 size 57.1524 SL=65.8928 TP=60.7543,SYNTH
+2020-03-12 22:00:00,1726,exit,position 15 closed at 65.8928 (stop_loss),SYNTH
+2020-03-18 04:00:00,1852,entry,order 16 (market buy @ 72.8666) filled at 72.8666 size 50.447 SL=70.9455 TP=76.7088,SYNTH
+2020-03-18 18:00:00,1866,exit,position 16 closed at 70.9455 (stop_loss),SYNTH
+2020-03-21 03:00:00,1923,entry,order 17 (market buy @ 71.8204) filled at 71.8204 size 58.6404 SL=70.1842 TP=75.0927,SYNTH
+2020-03-21 06:00:00,1926,exit,position 17 closed at 70.1842 (stop_loss),SYNTH
+2020-03-22 07:00:00,1951,entry,order 18 (market sell @ 69.5839) filled at 69.5839 size 46.3817 SL=71.6318 TP=65.4881,SYNTH
+2020-03-23 02:00:00,1970,exit,position 18 closed at 71.6318 (stop_loss),SYNTH
+2020-03-23 05:00:00,1973,entry,order 19 (market buy @ 71.9778) filled at 71.9778 size 48.1658 SL=70.0254 TP=75.8824,SYNTH
+2020-03-23 12:00:00,1980,exit,position 19 closed at 70.0254 (stop_loss),SYNTH
+2020-03-23 17:00:00,1985,entry,order 20 (market sell @ 69.9619) filled at 69.9619 size 50.2538 SL=71.8144 TP=66.2569,SYNTH
+2020-03-24 19:00:00,2011,exit,position 20 closed at 71.8144 (stop_loss),SYNTH
+2020-03-24 20:00:00,2012,entry,order 21 (market buy @ 72.0097) filled at 72.0097 size 47.2177 SL=70.0578 TP=75.9135,SYNTH
+2020-03-25 05:00:00,2021,exit,position 21 closed at 70.0578 (stop_loss),SYNTH
+2020-04-02 22:00:00,2230,entry,order 22 (market sell @ 66.2751) filled at 66.2751 size 49.6253 SL=68.1137 TP=62.5978,SYNTH
+2020-04-04 18:00:00,2274,exit,position 22 closed at 62.5978 (take_profit),SYNTH
+2020-04-09 14:00:00,2390,entry,order 23 (market sell @ 59.8142) filled at 59.8142 size 54.5847 SL=61.5192 TP=56.4042,SYNTH
+2020-04-10 01:00:00,2401,exit,position 23 closed at 61.5192 (stop_loss),SYNTH
+2020-04-10 07:00:00,2407,entry,order 24 (market sell @ 60.3407) filled at 60.3407 size 57.3216 SL=61.9481 TP=57.126,SYNTH
+2020-04-10 09:00:00,2409,exit,position 24 closed at 61.9481 (stop_loss),SYNTH
+2020-04-11 06:00:00,2430,entry,order 25 (market sell @ 60.1724) filled at 60.1724 size 57.9541 SL=61.7464 TP=57.0246,SYNTH
+2020-04-12 07:00:00,2455,exit,position 25 closed at 57.0246 (take_profit),SYNTH
+2020-04-20 06:00:00,2646,entry,order 26 (market buy @ 68.2185) filled at 68.2185 size 48.3555 SL=66.2944 TP=72.0667,SYNTH
+2020-04-22 09:00:00,2697,exit,position 26 closed at 72.0667 (take_profit),SYNTH
+2020-04-26 03:00:00,2787,entry,order 27 (market buy @ 75.628) filled at 75.628 size 47.03 SL=73.6101 TP=79.6637,SYNTH
+2020-04-26 13:00:00,2797,exit,position 27 closed at 73.6101 (stop_loss),SYNTH
+2020-04-29 09:00:00,2865,entry,order 28 (market buy @ 74.679) filled at 74.679 size 39.9931 SL=72.3298 TP=79.3774,SYNTH
+2020-05-01 00:00:00,2904,exit,position 28 closed at 79.3774 (take_profit),SYNTH
+2020-05-03 20:00:00,2972,entry,order 29 (market sell @ 73.3979) filled at 73.3979 size 33.92 SL=76.2231 TP=67.7475,SYNTH
+2020-05-04 04:00:00,2980,exit,position 29 closed at 76.2231 (stop_loss),SYNTH
+2020-05-06 00:00:00,3024,entry,order 30 (market buy @ 78.4661) filled at 78.4661 size 40.3792 SL=76.1166 TP=83.1652,SYNTH
+2020-05-06 01:00:00,3025,exit,position 30 closed at 76.1166 (stop_loss),SYNTH
+2020-05-14 17:00:00,3233,entry,order 31 (market buy @ 89.002) filled at 89.002 size 33.5812 SL=86.2051 TP=94.5958,SYNTH
+2020-05-15 16:00:00,3256,exit,position 31 closed at 94.5958 (take_profit),SYNTH
+2020-05-19 20:00:00,3356,entry,order 32 (market buy @ 95.9722) filled at 95.9722 size 32.9554 SL=93.0652 TP=101.786,SYNTH
+2020-05-20 10:00:00,3370,exit,position 32 closed at 93.0652 (stop_loss),SYNTH
+2020-05-30 06:00:00,3606,entry,order 33 (market sell @ 81.8124) filled at 81.8124 size 43.9116 SL=83.9723 TP=77.4926,SYNTH
+2020-05-31 11:00:00,3635,exit,position 33 closed at 77.4926 (take_profit),SYNTH
+2020-06-01 16:00:00,3664,entry,order 34 (market sell @ 79.5194) filled at 79.5194 size 40.0492 SL=81.9349 TP=74.6882,SYNTH
+2020-06-05 17:00:00,3761,exit,position 34 closed at 74.6882 (take_profit),SYNTH
+2020-06-19 20:00:00,4100,entry,order 35 (market sell @ 66.3932) filled at 66.3932 size 56.7647 SL=68.1315 TP=62.9165,SYNTH
+2020-06-22 17:00:00,4169,exit,position 35 closed at 62.9165 (take_profit),SYNTH
+2020-06-25 02:00:00,4226,entry,order 36 (market sell @ 62.9461) filled at 62.9461 size 58.7556 SL=64.6591 TP=59.52,SYNTH
+2020-06-26 04:00:00,4252,exit,position 36 closed at 64.6591 (stop_loss),SYNTH
+2020-06-26 13:00:00,4261,entry,order 37 (market sell @ 61.9112) filled at 61.9112 size 55.4951 SL=63.7067 TP=58.3201,SYNTH
+2020-06-26 17:00:00,4265,exit,position 37 closed at 63.7067 (stop_loss),SYNTH
+2020-06-28 03:00:00,4299,entry,order 38 (market sell @ 63.9891) filled at 63.9891 size 47.7151 SL=66.0565 TP=59.8543,SYNTH
+2020-07-01 02:00:00,4370,exit,position 38 closed at 59.8543 (take_profit),SYNTH
+2020-07-10 17:00:00,4601,entry,order 39 (market sell @ 49.6727) filled at 49.6727 size 47.7251 SL=51.781 TP=45.456,SYNTH
+2020-07-11 16:00:00,4624,exit,position 39 closed at 51.781 (stop_loss),SYNTH
+2020-07-16 20:00:00,4748,entry,order 40 (market buy @ 55.9876) filled at 55.9876 size 46.7712 SL=53.8578 TP=60.2472,SYNTH
+2020-07-17 05:00:00,4757,exit,position 40 closed at 53.8578 (stop_loss),SYNTH
+2020-07-19 05:00:00,4805,entry,order 41 (market buy @ 56.4267) filled at 56.4267 size 39.574 SL=53.9347 TP=61.4106,SYNTH
+2020-07-19 19:00:00,4819,exit,position 41 closed at 53.9347 (stop_loss),SYNTH
+2020-07-20 11:00:00,4835,entry,order 42 (market sell @ 54.6282) filled at 54.6282 size 46.7693 SL=56.7157 TP=50.4532,SYNTH
+2020-07-22 17:00:00,4889,exit,position 42 closed at 56.7157 (stop_loss),SYNTH
+2020-07-23 16:00:00,4912,entry,order 43 (market sell @ 53.5388) filled at 53.5388 size 44.5865 SL=55.7066 TP=49.2032,SYNTH
+2020-07-24 07:00:00,4927,exit,position 43 closed at 55.7066 (stop_loss),SYNTH
+2020-07-25 19:00:00,4963,entry,order 44 (market buy @ 56.2032) filled at 56.2032 size 46.8425 SL=54.1605 TP=60.2888,SYNTH
+2020-07-26 21:00:00,4989,exit,position 44 closed at 54.1605 (stop_loss),SYNTH
+2020-07-27 00:00:00,4992,entry,order 45 (market sell @ 51.1062) filled at 51.1062 size 33.1841 SL=53.9609 TP=45.3968,SYNTH
+2020-07-27 07:00:00,4999,exit,position 45 closed at 53.9609 (stop_loss),SYNTH
+2020-07-30 19:00:00,5083,entry,order 46 (market sell @ 51.55) filled at 51.55 size 46.4926 SL=53.5671 TP=47.5156,SYNTH
+2020-07-31 00:00:00,5088,exit,position 46 closed at 53.5671 (stop_loss),SYNTH
+2020-08-03 04:00:00,5164,entry,order 47 (market sell @ 54.0807) filled at 54.0807 size 36.5841 SL=56.6185 TP=49.0049,SYNTH
+2020-08-03 12:00:00,5172,exit,position 47 closed at 56.6185 (stop_loss),SYNTH
+2020-08-03 13:00:00,5173,entry,order 48 (market buy @ 56.4579) filled at 56.4579 size 38.8756 SL=54.0934 TP=61.1867,SYNTH
+2020-08-03 21:00:00,5181,exit,position 48 closed at 54.0934 (stop_loss),SYNTH
+2020-08-04 12:00:00,5196,entry,order 49 (market buy @ 56.1532) filled at 56.1532 size 42.9826 SL=54.0361 TP=60.3874,SYNTH
+2020-08-05 14:00:00,5222,exit,position 49 closed at 60.3874 (take_profit),SYNTH
+2020-08-11 16:00:00,5368,entry,order 50 (market buy @ 75.6146) filled at 75.6146 size 28.72 SL=72.3828 TP=82.0783,SYNTH
+2020-08-13 00:00:00,5400,exit,position 50 closed at 72.3828 (stop_loss),SYNTH
+2020-08-14 10:00:00,5434,entry,order 51 (market buy @ 74.576) filled at 74.576 size 30.5547 SL=71.5686 TP=80.5909,SYNTH
+2020-08-16 11:00:00,5483,exit,position 51 closed at 80.5909 (take_profit),SYNTH
+2020-08-29 08:00:00,5792,entry,order 52 (market sell @ 82.5328) filled at 82.5328 size 28.8457 SL=85.7821 TP=76.0342,SYNTH
+2020-08-30 18:00:00,5826,exit,position 52 closed at 76.0342 (take_profit),SYNTH
+2020-09-23 16:00:00,6400,entry,order 53 (market sell @ 49.7227) filled at 49.7227 size 52.6191 SL=51.5395 TP=46.0889,SYNTH
+2020-09-24 12:00:00,6420,exit,position 53 closed at 51.5395 (stop_loss),SYNTH
+2020-09-25 06:00:00,6438,entry,order 54 (market sell @ 49.7541) filled at 49.7541 size 49.0211 SL=51.6848 TP=45.8926,SYNTH
+2020-09-25 16:00:00,6448,exit,position 54 closed at 51.6848 (stop_loss),SYNTH
+2020-09-26 18:00:00,6474,entry,order 55 (market sell @ 49.9847) filled at 49.9847 size 50.0076 SL=51.8584 TP=46.2373,SYNTH
+2020-09-27 04:00:00,6484,exit,position 55 closed at 51.8584 (stop_loss),SYNTH
+2020-09-27 08:00:00,6488,entry,order 56 (market buy @ 52.3486) filled at 52.3486 size 54.6703 SL=50.6518 TP=55.7421,SYNTH
+2020-09-27 17:00:00,6497,exit,position 56 closed at 55.7421 (take_profit),SYNTH
+2020-10-04 21:00:00,6669,entry,order 57 (market sell @ 46.4218) filled at 46.4218 size 48.9497 SL=48.3547 TP=42.5558,SYNTH
+2020-10-05 19:00:00,6691,exit,position 57 closed at 42.5558 (take_profit),SYNTH
+2020-10-09 07:00:00,6775,entry,order 58 (market sell @ 39.4009) filled at 39.4009 size 64.0544 SL=40.9076 TP=36.3875,SYNTH
+2020-10-09 10:00:00,6778,exit,position 58 closed at 40.9076 (stop_loss),SYNTH
+2020-10-09 18:00:00,6786,entry,order 59 (market sell @ 38.8859) filled at 38.8859 size 59.6079 SL=40.4888 TP=35.6801,SYNTH
+2020-10-12 07:00:00,6847,exit,position 59 closed at 35.6801 (take_profit),SYNTH
+2020-10-16 08:00:00,6944,entry,order 60 (market sell @ 39.7236) filled at 39.7236 size 69.2141 SL=41.1317 TP=36.9075,SYNTH
+2020-10-17 04:00:00,6964,exit,position 60 closed at 41.1317 (stop_loss),SYNTH
+2020-10-18 09:00:00,6993,entry,order 61 (market sell @ 39.4996) filled at 39.4996 size 64.1819 SL=41.0029 TP=36.4931,SYNTH
+2020-10-18 21:00:00,7005,exit,position 61 closed at 41.0029 (stop_loss),SYNTH
+2020-10-19 06:00:00,7014,entry,order 62 (market buy @ 40.8824) filled at 40.8824 size 68.6831 SL=39.4917 TP=43.6637,SYNTH
+2020-10-19 19:00:00,7027,exit,position 62 closed at 39.4917 (stop_loss),SYNTH
+2020-10-22 13:00:00,7093,entry,order 63 (market buy @ 39.9183) filled at 39.9183 size 87.0752 SL=38.8323 TP=42.0903,SYNTH
+2020-10-23 00:00:00,7104,exit,position 63 closed at 38.8323 (stop_loss),SYNTH
+2020-10-23 10:00:00,7114,entry,order 64 (market sell @ 38.3974) filled at 38.3974 size 73.6788 SL=39.6681 TP=35.8562,SYNTH
+2020-10-23 17:00:00,7121,exit,position 64 closed at 35.8562 (take_profit),SYNTH
+2020-10-26 12:00:00,7188,entry,order 65 (market sell @ 34.964) filled at 34.964 size 71.3709 SL=36.3019 TP=32.2882,SYNTH
+2020-10-28 08:00:00,7232,exit,position 65 closed at 32.2882 (take_profit),SYNTH
+2020-11-02 12:00:00,7356,entry,order 66 (market sell @ 31.4831) filled at 31.4831 size 98.5495 SL=32.4715 TP=29.5065,SYNTH
+2020-11-02 18:00:00,7362,exit,position 66 closed at 32.4715 (stop_loss),SYNTH
+2020-11-05 06:00:00,7422,entry,order 67 (market sell @ 32.155) filled at 32.155 size 113.964 SL=33.0011 TP=30.4628,SYNTH
+2020-11-05 14:00:00,7430,exit,position 67 closed at 30.4628 (take_profit),SYNTH
+2020-11-10 00:00:00,7536,entry,order 68 (market sell @ 27.4573) filled at 27.4573 size 100.41 SL=28.4368 TP=25.4983,SYNTH
+2020-11-10 08:00:00,7544,exit,position 68 closed at 25.4983 (take_profit),SYNTH
+2020-11-19 00:00:00,7752,entry,order 69 (market sell @ 24.5274) filled at 24.5274 size 142.936 SL=25.2293 TP=23.1237,SYNTH
+2020-11-19 13:00:00,7765,exit,position 69 closed at 25.2293 (stop_loss),SYNTH
+2020-11-20 10:00:00,7786,entry,order 70 (market sell @ 24.6959) filled at 24.6959 size 146.78 SL=25.3725 TP=23.3426,SYNTH
+2020-11-21 00:00:00,7800,exit,position 70 closed at 23.3426 (take_profit),SYNTH
+2020-11-25 00:00:00,7896,entry,order 71 (market sell @ 19.9684) filled at 19.9684 size 129.076 SL=20.7532 TP=18.3987,SYNTH
+2020-11-25 15:00:00,7911,exit,position 71 closed at 20.7532 (stop_loss),SYNTH
+2020-11-26 02:00:00,7922,entry,order 72 (market sell @ 20.4122) filled at 20.4122 size 182.657 SL=20.9613 TP=19.3141,SYNTH
+2020-11-26 03:00:00,7923,exit,position 72 closed at 20.9613 (stop_loss),SYNTH
+2020-11-29 16:00:00,8008,entry,order 73 (market sell @ 21.3719) filled at 21.3719 size 132.154 SL=22.1232 TP=19.8693,SYNTH
+2020-11-30 00:00:00,8016,exit,position 73 closed at 22.1232 (stop_loss),SYNTH
+2020-12-09 08:00:00,8240,entry,order 74 (market buy @ 23.5538) filled at 23.5538 size 156.594 SL=22.9261 TP=24.8092,SYNTH
+2020-12-10 03:00:00,8259,exit,position 74 closed at 22.9261 (stop_loss),SYNTH
+2020-12-14 15:00:00,8367,entry,order 75 (market sell @ 20.6684) filled at 20.6684 size 140.554 SL=21.3607 TP=19.2837,SYNTH
+2020-12-15 21:00:00,8397,exit,position 75 closed at 21.3607 (stop_loss),SYNTH
+2020-12-18 00:00:00,8448,entry,order 76 (market sell @ 21.5683) filled at 21.5683 size 122.965 SL=22.3518 TP=20.0014,SYNTH
+2020-12-18 14:00:00,8462,exit,position 76 closed at 20.0014 (take_profit),SYNTH
+2020-12-22 19:00:00,8563,entry,order 77 (market sell @ 19.4772) filled at 19.4772 size 160.047 SL=20.0911 TP=18.2492,SYNTH
+2020-12-24 04:00:00,8596,exit,position 77 closed at 18.2492 (take_profit),SYNTH
+2021-01-01 17:00:00,8801,entry,order 78 (market buy @ 19.1512) filled at 19.1512 size 128.479 SL=18.3711 TP=20.7114,SYNTH
+2021-01-03 06:00:00,8838,exit,position 78 closed at 18.3711 (stop_loss),SYNTH
+2021-01-04 10:00:00,8866,entry,order 79 (market buy @ 19.2197) filled at 19.2197 size 120.174 SL=18.394 TP=20.8711,SYNTH
+2021-01-04 19:00:00,8875,exit,position 79 closed at 18.394 (stop_loss),SYNTH
+2021-01-04 20:00:00,8876,entry,order 80 (market sell @ 18.4145) filled at 18.4145 size 122.848 SL=19.2142 TP=16.8152,SYNTH
+2021-01-06 09:00:00,8913,exit,position 80 closed at 19.2142 (stop_loss),SYNTH
+2021-01-06 12:00:00,8916,entry,order 81 (market buy @ 19.0885) filled at 19.0885 size 135.682 SL=18.3718 TP=20.5221,SYNTH
+2021-01-07 08:00:00,8936,exit,position 81 closed at 18.3718 (stop_loss),SYNTH
+2021-01-07 12:00:00,8940,entry,order 82 (market sell @ 18.3061) filled at 18.3061 size 156.028 SL=18.9231 TP=17.0719,SYNTH
+2021-01-07 16:00:00,8944,exit,position 82 closed at 18.9231 (stop_loss),SYNTH
+2021-01-09 11:00:00,8987,entry,order 83 (market sell @ 19.9082) filled at 19.9082 size 99.8462 SL=20.8629 TP=17.9989,SYNTH
+2021-01-11 22:00:00,9046,exit,position 83 closed at 20.8629 (stop_loss),SYNTH
+2021-01-14 04:00:00,9100,entry,order 84 (market buy @ 20.1459) filled at 20.1459 size 127.457 SL=19.4056 TP=21.6267,SYNTH
+2021-01-14 16:00:00,9112,exit,position 84 closed at 19.4056 (stop_loss),SYNTH
+2021-01-14 20:00:00,9116,entry,order 85 (market sell @ 19.701) filled at 19.701 size 108.481 SL=20.5622 TP=17.9787,SYNTH
+2021-01-16 00:00:00,9144,exit,position 85 closed at 20.5622 (stop_loss),SYNTH
+2021-01-16 01:00:00,9145,entry,order 86 (market buy @ 20.5095) filled at 20.5095 size 100.335 SL=19.5877 TP=22.3531,SYNTH
+2021-01-16 12:00:00,9156,exit,position 86 closed at 19.5877 (stop_loss),SYNTH
+2021-01-18 01:00:00,9193,entry,order 87 (market buy @ 19.7217) filled at 19.7217 size 114.162 SL=18.9196 TP=21.3258,SYNTH
+2021-01-18 05:00:00,9197,exit,position 87 closed at 18.9196 (stop_loss),SYNTH
+2021-01-18 15:00:00,9207,entry,order 88 (market sell @ 18.8463) filled at 18.8463 size 92.6959 SL=19.8242 TP=16.8905,SYNTH
+2021-01-19 04:00:00,9220,exit,position 88 closed at 19.8242 (stop_loss),SYNTH
+2021-01-19 16:00:00,9232,entry,order 89 (market sell @ 19.0721) filled at 19.0721 size 100.001 SL=19.9695 TP=17.2773,SYNTH
+2021-01-22 09:00:00,9297,exit,position 89 closed at 17.2773 (take_profit),SYNTH
+2021-02-11 09:00:00,9777,entry,order 90 (market sell @ 9.64997) filled at 9.64997 size 222.834 SL=10.0607 TP=8.82842,SYNTH
+2021-02-11 15:00:00,9783,exit,position 90 closed at 10.0607 (stop_loss),SYNTH
+2021-02-11 21:00:00,9789,entry,order 91 (market buy @ 10.1542) filled at 10.1542 size 228.171 SL=9.75705 TP=10.9485,SYNTH
+2021-02-13 21:00:00,9837,exit,position 91 closed at 9.75705 (stop_loss),SYNTH
+2021-02-14 20:00:00,9860,entry,order 92 (market buy @ 10.6279) filled at 10.6279 size 178.532 SL=10.1254 TP=11.6329,SYNTH
+2021-02-16 17:00:00,9905,exit,position 92 closed at 11.6329 (take_profit),SYNTH
+2021-02-18 00:00:00,9936,entry,order 93 (market sell @ 10.6492) filled at 10.6492 size 190.706 SL=11.129 TP=9.68951,SYNTH
+2021-02-18 23:00:00,9959,exit,position 93 closed at 11.129 (stop_loss),SYNTH
+2021-02-19 22:00:00,9982,entry,order 94 (market buy @ 10.9801) filled at 10.9801 size 193.999 SL=10.5131 TP=11.9141,SYNTH
+2021-02-20 17:00:00,10001,exit,position 94 closed at 11.9141 (take_profit),SYNTH
+2021-02-21 09:00:00,10017,entry,order 95 (market sell @ 10.5023) filled at 10.5023 size 173.766 SL=11.0341 TP=9.43874,SYNTH
+2021-02-21 22:00:00,10030,exit,position 95 closed at 9.43874 (take_profit),SYNTH
+2021-02-25 16:00:00,10120,entry,order 96 (market sell @ 9.35485) filled at 9.35485 size 200.98 SL=9.82381 TP=8.41692,SYNTH
+2021-02-26 04:00:00,10132,exit,position 96 closed at 9.82381 (stop_loss),SYNTH
+2021-02-26 10:00:00,10138,entry,order 97 (market buy @ 10.2878) filled at 10.2878 size 211.514 SL=9.84662 TP=11.1701,SYNTH
+2021-02-28 00:00:00,10176,exit,position 97 closed at 11.1701 (take_profit),SYNTH
+2021-03-01 15:00:00,10215,entry,order 98 (market sell @ 10.1916) filled at 10.1916 size 161.579 SL=10.7807 TP=9.01355,SYNTH
+2021-03-02 03:00:00,10227,exit,position 98 closed at 10.7807 (stop_loss),SYNTH
+2021-03-02 18:00:00,10242,entry,order 99 (market buy @ 11.0784) filled at 11.0784 size 315.537 SL=10.7798 TP=11.6757,SYNTH
+2021-03-05 02:00:00,10298,exit,position 99 closed at 11.6757 (take_profit),SYNTH
+2021-03-17 15:00:00,10599,entry,order 100 (market buy @ 15.2649) filled at 15.2649 size 283.153 SL=14.9254 TP=15.9437,SYNTH
+2021-03-18 15:00:00,10623,exit,position 100 closed at 15.9437 (take_profit),SYNTH
+2021-04-02 09:00:00,10977,entry,order 101 (market buy @ 21.7157) filled at 21.7157 size 256.832 SL=21.334 TP=22.4791,SYNTH
+2021-04-02 14:00:00,10982,exit,position 101 closed at 21.334 (stop_loss),SYNTH
+2021-04-04 04:00:00,11020,entry,order 102 (market buy @ 21.3146) filled at 21.3146 size 259.521 SL=20.9407 TP=22.0625,SYNTH
+2021-04-04 06:00:00,11022,exit,position 102 closed at 20.9407 (stop_loss),SYNTH
+2021-04-05 08:00:00,11048,entry,order 103 (market buy @ 21.1577) filled at 21.1577 size 242.48 SL=20.7614 TP=21.9502,SYNTH
+2021-04-05 08:00:00,11048,exit,position 103 closed at 20.7614 (stop_loss),SYNTH
+2021-04-05 12:00:00,11052,entry,order 104 (market buy @ 21.0876) filled at 21.0876 size 224.692 SL=20.6643 TP=21.9343,SYNTH
+2021-04-07 23:00:00,11111,exit,position 104 closed at 21.9343 (take_profit),SYNTH
+2021-04-13 23:00:00,11255,entry,order 105 (market buy @ 23.2913) filled at 23.2913 size 223.749 SL=22.8577 TP=24.1585,SYNTH
+2021-04-15 14:00:00,11294,exit,position 105 closed at 24.1585 (take_profit),SYNTH
+2021-04-20 03:00:00,11403,entry,order 106 (market buy @ 23.6964) filled at 23.6964 size 230.82 SL=23.2677 TP=24.5539,SYNTH
+2021-04-21 02:00:00,11426,exit,position 106 closed at 23.2677 (stop_loss),SYNTH
+2021-04-28 09:00:00,11601,entry,order 107 (market buy @ 28.6176) filled at 28.6176 size 162.579 SL=28.0149 TP=29.8228,SYNTH
+2021-04-29 00:00:00,11616,exit,position 107 closed at 29.8228 (take_profit),SYNTH
+2021-05-14 22:00:00,11998,entry,order 108 (market buy @ 28.899) filled at 28.899 size 197.3 SL=28.3925 TP=29.912,SYNTH
+2021-05-15 14:00:00,12014,exit,position 108 closed at 29.912 (take_profit),SYNTH
+2021-05-17 15:00:00,12063,entry,order 109 (market buy @ 29.8976) filled at 29.8976 size 196.958 SL=29.3801 TP=30.9326,SYNTH
+2021-05-17 18:00:00,12066,exit,position 109 closed at 29.3801 (stop_loss),SYNTH
+2021-05-19 08:00:00,12104,entry,order 110 (market buy @ 29.513) filled at 29.513 size 177.65 SL=28.945 TP=30.6491,SYNTH
+2021-05-19 23:00:00,12119,exit,position 110 closed at 28.945 (stop_loss),SYNTH
+2021-05-20 01:00:00,12121,entry,order 111 (market sell @ 28.9011) filled at 28.9011 size 182.653 SL=29.4481 TP=27.8072,SYNTH
+2021-05-20 18:00:00,12138,exit,position 111 closed at 27.8072 (take_profit),SYNTH
+2021-05-29 12:00:00,12348,entry,order 112 (market sell @ 25.4924) filled at 25.4924 size 235.64 SL=25.9249 TP=24.6275,SYNTH
+2021-05-29 17:00:00,12353,exit,position 112 closed at 25.9249 (stop_loss),SYNTH
+2021-06-02 12:00:00,12444,entry,order 113 (market buy @ 27.7585) filled at 27.7585 size 190.569 SL=27.2291 TP=28.8172,SYNTH
+2021-06-02 15:00:00,12447,exit,position 113 closed at 27.2291 (stop_loss),SYNTH
+2021-06-03 18:00:00,12474,entry,order 114 (market buy @ 27.5815) filled at 27.5815 size 197.828 SL=27.0766 TP=28.5912,SYNTH
+2021-06-04 04:00:00,12484,exit,position 114 closed at 27.0766 (stop_loss),SYNTH
+2021-06-04 15:00:00,12495,entry,order 115 (market buy @ 27.6788) filled at 27.6788 size 198.883 SL=27.1816 TP=28.673,SYNTH
+2021-06-05 19:00:00,12523,exit,position 115 closed at 28.673 (take_profit),SYNTH
+2021-06-12 17:00:00,12689,entry,order 116 (market sell @ 26.168) filled at 26.168 size 220.482 SL=26.6254 TP=25.2532,SYNTH
+2021-06-13 06:00:00,12702,exit,position 116 closed at 26.6254 (stop_loss),SYNTH
+2021-06-13 16:00:00,12712,entry,order 117 (market sell @ 26.1474) filled at 26.1474 size 180.716 SL=26.6999 TP=25.0425,SYNTH
+2021-06-13 21:00:00,12717,exit,position 117 closed at 26.6999 (stop_loss),SYNTH
+2021-06-13 23:00:00,12719,entry,order 118 (market sell @ 26.3569) filled at 26.3569 size 176.621 SL=26.9165 TP=25.2376,SYNTH
+2021-06-14 16:00:00,12736,exit,position 118 closed at 26.9165 (stop_loss),SYNTH
+2021-06-15 01:00:00,12745,entry,order 119 (market sell @ 26.1765) filled at 26.1765 size 206.512 SL=26.6504 TP=25.2288,SYNTH
+2021-06-16 10:00:00,12778,exit,position 119 closed at 26.6504 (stop_loss),SYNTH
+2021-06-17 20:00:00,12812,entry,order 120 (market sell @ 25.899) filled at 25.899 size 168.111 SL=26.4753 TP=24.7465,SYNTH
+2021-06-20 03:00:00,12867,exit,position 120 closed at 26.4753 (stop_loss),SYNTH
+2021-07-01 16:00:00,13144,entry,order 121 (market sell @ 24.5975) filled at 24.5975 size 170.386 SL=25.1604 TP=23.4717,SYNTH
+2021-07-01 16:00:00,13144,exit,position 121 closed at 25.1604 (stop_loss),SYNTH
+2021-07-02 18:00:00,13170,entry,order 122 (market sell @ 24.7471) filled at 24.7471 size 125.747 SL=25.5022 TP=23.2369,SYNTH
+2021-07-04 12:00:00,13212,exit,position 122 closed at 23.2369 (take_profit),SYNTH
+2021-07-07 14:00:00,13286,entry,order 123 (market sell @ 21.9467) filled at 21.9467 size 181.31 SL=22.4808 TP=20.8783,SYNTH
+2021-07-08 14:00:00,13310,exit,position 123 closed at 22.4808 (stop_loss),SYNTH
+2021-07-08 21:00:00,13317,entry,order 124 (market sell @ 21.8192) filled at 21.8192 size 149.521 SL=22.4604 TP=20.5367,SYNTH
+2021-07-09 18:00:00,13338,exit,position 124 closed at 22.4604 (stop_loss),SYNTH
+2021-07-12 20:00:00,13412,entry,order 125 (market sell @ 21.9328) filled at 21.9328 size 121.43 SL=22.7145 TP=20.3694,SYNTH
+2021-07-13 03:00:00,13419,exit,position 125 closed at 22.7145 (stop_loss),SYNTH
+2021-07-23 03:00:00,13659,entry,order 126 (market sell @ 16.0321) filled at 16.0321 size 184.098 SL=16.5425 TP=15.0112,SYNTH
+2021-07-24 01:00:00,13681,exit,position 126 closed at 15.0112 (take_profit),SYNTH
+2021-07-31 18:00:00,13866,entry,order 127 (market sell @ 16.2014) filled at 16.2014 size 182.171 SL=16.7276 TP=15.1491,SYNTH
+2021-08-01 08:00:00,13880,exit,position 127 closed at 16.7276 (stop_loss),SYNTH
+2021-08-10 04:00:00,14092,entry,order 128 (market sell @ 13.2641) filled at 13.2641 size 186.431 SL=13.7731 TP=12.2461,SYNTH
+2021-08-13 12:00:00,14172,exit,position 128 closed at 12.2461 (take_profit),SYNTH
+2021-08-16 19:00:00,14251,entry,order 129 (market sell @ 11.6555) filled at 11.6555 size 237.226 SL=12.0635 TP=10.8394,SYNTH
+2021-08-19 05:00:00,14309,exit,position 129 closed at 10.8394 (take_profit),SYNTH
+2021-09-07 00:00:00,14760,entry,order 130 (market sell @ 8.04944) filled at 8.04944 size 667.698 SL=8.1973 TP=7.75372,SYNTH
+2021-09-08 05:00:00,14789,exit,position 130 closed at 7.75372 (take_profit),SYNTH
+2021-09-17 07:00:00,15007,entry,order 131 (market buy @ 8.32123) filled at 8.32123 size 810.887 SL=8.19704 TP=8.5696,SYNTH
+2021-09-19 20:00:00,15068,exit,position 131 closed at 8.19704 (stop_loss),SYNTH
+2021-09-26 23:00:00,15239,entry,order 132 (market buy @ 9.50318) filled at 9.50318 size 735.567 SL=9.36765 TP=9.77425,SYNTH
+2021-09-27 00:00:00,15240,exit,position 132 closed at 9.36765 (stop_loss),SYNTH
+2021-10-01 10:00:00,15346,entry,order 133 (market buy @ 9.46522) filled at 9.46522 size 781.767 SL=9.33897 TP=9.71772,SYNTH
+2021-10-02 06:00:00,15366,exit,position 133 closed at 9.33897 (stop_loss),SYNTH
+2021-10-02 13:00:00,15373,entry,order 134 (market buy @ 9.50936) filled at 9.50936 size 678.545 SL=9.36536 TP=9.79736,SYNTH
+2021-10-04 00:00:00,15408,exit,position 134 closed at 9.79736 (take_profit),SYNTH
+2021-10-13 12:00:00,15636,entry,order 135 (market buy @ 11.0785) filled at 11.0785 size 673.615 SL=10.9306 TP=11.3744,SYNTH
+2021-10-15 09:00:00,15681,exit,position 135 closed at 11.3744 (take_profit),SYNTH
+2021-11-02 20:00:00,16124,entry,order 136 (market buy @ 15.2397) filled at 15.2397 size 499.254 SL=15.0361 TP=15.647,SYNTH
+2021-11-02 22:00:00,16126,exit,position 136 closed at 15.0361 (stop_loss),SYNTH
+2021-11-05 02:00:00,16178,entry,order 137 (market buy @ 15.0847) filled at 15.0847 size 433.815 SL=14.8527 TP=15.5487,SYNTH
+2021-11-05 22:00:00,16198,exit,position 137 closed at 14.8527 (stop_loss),SYNTH
+2021-11-07 10:00:00,16234,entry,order 138 (market buy @ 15.0306) filled at 15.0306 size 520.138 SL=14.839 TP=15.4137,SYNTH
+2021-11-07 15:00:00,16239,exit,position 138 closed at 15.4137 (take_profit),SYNTH
+2021-11-09 20:00:00,16292,entry,order 139 (market buy @ 15.5362) filled at 15.5362 size 457.88 SL=15.3143 TP=15.9801,SYNTH
+2021-11-14 07:00:00,16399,exit,position 139 closed at 15.9801 (take_profit),SYNTH
+2021-11-17 19:00:00,16483,entry,order 140 (market buy @ 16.4931) filled at 16.4931 size 391.419 SL=16.2283 TP=17.0228,SYNTH
+2021-11-19 11:00:00,16523,exit,position 140 closed at 17.0228 (take_profit),SYNTH
+2021-11-22 06:00:00,16590,entry,order 141 (market buy @ 16.8764) filled at 16.8764 size 453.087 SL=16.643 TP=17.3431,SYNTH
+2021-11-22 18:00:00,16602,exit,position 141 closed at 17.3431 (take_profit),SYNTH
+2021-12-01 17:00:00,16817,entry,order 142 (market buy @ 18.6649) filled at 18.6649 size 429.45 SL=18.4137 TP=19.1671,SYNTH
+2021-12-01 20:00:00,16820,exit,position 142 closed at 18.4137 (stop_loss),SYNTH
+2021-12-05 02:00:00,16898,entry,order 143 (market buy @ 18.2971) filled at 18.2971 size 386.175 SL=18.0206 TP=18.85,SYNTH
+2021-12-09 05:00:00,16997,exit,position 143 closed at 18.85 (take_profit),SYNTH
+2021-12-14 13:00:00,17125,entry,order 144 (market buy @ 19.3937) filled at 19.3937 size 351.363 SL=19.0838 TP=20.0136,SYNTH
+2021-12-14 14:00:00,17126,exit,position 144 closed at 19.0838 (stop_loss),SYNTH
+2021-12-15 03:00:00,17139,entry,order 145 (market buy @ 19.3089) filled at 19.3089 size 364.755 SL=19.0133 TP=19.9,SYNTH
+2021-12-16 02:00:00,17162,exit,position 145 closed at 19.0133 (stop_loss),SYNTH
+2021-12-19 04:00:00,17236,entry,order 146 (market buy @ 18.989) filled at 18.989 size 409.98 SL=18.7287 TP=19.5097,SYNTH
+2021-12-20 03:00:00,17259,exit,position 146 closed at 19.5097 (take_profit),SYNTH
+2021-12-22 04:00:00,17308,entry,order 147 (market sell @ 19.1396) filled at 19.1396 size 281.504 SL=19.5263 TP=18.3661,SYNTH
+2021-12-22 07:00:00,17311,exit,position 147 closed at 19.5263 (stop_loss),SYNTH
+2021-12-23 01:00:00,17329,entry,order 148 (market buy @ 19.7299) filled at 19.7299 size 350.806 SL=19.4226 TP=20.3444,SYNTH
+2021-12-24 20:00:00,17372,exit,position 148 closed at 20.3444 (take_profit),SYNTH
+2021-12-30 00:00:00,17496,entry,order 149 (market buy @ 21.3478) filled at 21.3478 size 358.491 SL=21.0412 TP=21.9612,SYNTH
+2021-12-30 07:00:00,17503,exit,position 149 closed at 21.0412 (stop_loss),SYNTH
