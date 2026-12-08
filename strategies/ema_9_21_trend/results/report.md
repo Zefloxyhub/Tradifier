@@ -4,7 +4,7 @@ _EMA 9/21 crossover with EMA 200 trend filter, 1.5 ATR stop, 2R target (H1)_
 
 **Verdict: ❌ NOT PROVEN (fails criteria)**
 
-Period **2026-06-08 14:00 → 2026-12-08 13:00** (0.50 years) · Data: EURUSD (1h), GBPUSD (1h), USDJPY (1h) · Run 2026-12-08 13:43:36 UTC · engine 1.0.0 (35231d287ce086d9)
+Period **2026-06-08 14:00 → 2026-12-08 13:00** (0.50 years) · Data: EURUSD (1h), GBPUSD (1h), USDJPY (1h) · Run 2026-12-08 13:46:52 UTC · engine 1.0.0 (35231d287ce086d9)
 
 ![equity](equity.svg)
 
@@ -12,18 +12,18 @@ Period **2026-06-08 14:00 → 2026-12-08 13:00** (0.50 years) · Data: EURUSD (1
 
 | Metric | Value |
 |---|---|
-| Net profit | 1,038.72 |
-| Total return | 3.46% |
-| CAGR | 7.03% |
-| Number of trades | 200 |
-| Win rate | 36.00% |
-| Expectancy per trade (R) | +0.04R |
-| Expectancy per trade (cash) | 5.19 |
-| Profit factor | 1.08 |
+| Net profit | -168.29 |
+| Total return | -0.56% |
+| CAGR | -1.12% |
+| Number of trades | 75 |
+| Win rate | 25.33% |
+| Expectancy per trade (R) | -0.02R |
+| Expectancy per trade (cash) | -2.24 |
+| Profit factor | 0.95 |
 | Average planned R:R | 2.00 |
-| Average realized R:R (avg win R / avg loss R) | 1.88 |
-| Max drawdown | -6.35% |
-| Sharpe (daily, annualised) | 0.70 |
+| Average realized R:R (avg win R / avg loss R) | 2.80 |
+| Max drawdown | -3.59% |
+| Sharpe (daily, annualised) | -0.22 |
 
 _Multiple datasets: each symbol trades its own sub-account of 10,000.00; combined capital 30,000.00. Equity metrics use the combined curve._
 
@@ -31,78 +31,79 @@ _Multiple datasets: each symbol trades its own sub-account of 10,000.00; combine
 
 | Check | Actual | Required | Result |
 |---|---|---|---|
-| trades | 200 | >= 30 | ✅ |
-| profit_factor | 1.08 | >= 1.2 | ❌ |
-| expectancy_r | 0.04 | >= 0.1 | ❌ |
-| max_drawdown_pct | -6.35 | <= 30% | ✅ |
-| out_of_sample_expectancy_r | -0.02 | >= 0.0 | ❌ |
-| net_profit | 1,038.72 | > 0 | ✅ |
+| trades | 75 | >= 30 | ✅ |
+| profit_factor | 0.95 | >= 1.2 | ❌ |
+| expectancy_r | -0.02 | >= 0.1 | ❌ |
+| max_drawdown_pct | -3.59 | <= 30% | ✅ |
+| out_of_sample_expectancy_r | 0.25 | >= 0.0 | ✅ |
+| net_profit | -168.29 | > 0 | ❌ |
 
 ## All statistics
 
 | Metric | Value |
 |---|---|
-| Wins / losses / breakeven | 72 / 128 / 0 |
-| Loss rate | 64.00% |
-| Break-even win rate for this payoff | 34.23% |
-| Total R | +7.52R |
-| Std dev of R | 1.43 |
-| SQN (N capped at 100) | 0.26 |
-| Kelly fraction | 2.70% |
-| Average win | 192.70 |
-| Average loss | -100.28 |
-| Average win (R) | +1.93R |
-| Average loss (R) | -1.03R |
-| Payoff ratio (avg win / avg loss, cash) | 1.92 |
-| Largest win | 239.64 |
-| Largest loss | -149.46 |
-| Largest win (R) | +1.99R |
-| Largest loss (R) | -1.50R |
-| Max consecutive wins | 5 |
-| Max consecutive losses | 12 |
-| Gross profit | 13,874.22 |
-| Gross loss | -12,835.50 |
-| Long trades | 98 |
-| Short trades | 102 |
-| Average bars in trade | 9.55 |
-| Average holding time | 0 days 13:52:30 |
-| Average MFE (best open profit, R) | +1.07R |
-| Average MAE (worst open loss, R) | -0.78R |
-| Exposure (time in market) | 45.34% |
-| Max drawdown (cash) | -1,958.18 |
-| Longest drawdown | 68 days 15:00:00 |
-| Recovery factor | 0.53 |
-| Calmar ratio | 1.11 |
-| Sortino (daily, annualised) | 1.03 |
+| Wins / losses / breakeven | 19 / 56 / 0 |
+| Loss rate | 74.67% |
+| Break-even win rate for this payoff | 26.26% |
+| Total R | -1.85R |
+| Std dev of R | 1.18 |
+| SQN (N capped at 100) | -0.18 |
+| Kelly fraction | -1.25% |
+| Average win | 179.09 |
+| Average loss | -63.77 |
+| Average win (R) | +1.82R |
+| Average loss (R) | -0.65R |
+| Payoff ratio (avg win / avg loss, cash) | 2.81 |
+| Largest win | 212.14 |
+| Largest loss | -113.47 |
+| Largest win (R) | +1.98R |
+| Largest loss (R) | -1.04R |
+| Max consecutive wins | 2 |
+| Max consecutive losses | 9 |
+| Gross profit | 3,402.72 |
+| Gross loss | -3,571.01 |
+| Long trades | 34 |
+| Short trades | 41 |
+| Average bars in trade | 8.55 |
+| Average holding time | 0 days 16:13:36 |
+| Average MFE (best open profit, R) | +1.05R |
+| Average MAE (worst open loss, R) | -0.67R |
+| Exposure (time in market) | 17.09% |
+| Max drawdown (cash) | -1,081.35 |
+| Longest drawdown | 169 days 15:00:00 |
+| Recovery factor | -0.16 |
+| Calmar ratio | -0.31 |
+| Sortino (daily, annualised) | -0.33 |
 | Commissions paid | 0.00 |
-| Spread + slippage paid | 988.19 |
+| Spread + slippage paid | 356.42 |
 | Initial capital | 30,000.00 |
-| Final equity | 31,038.72 |
+| Final equity | 29,831.71 |
 
 ## Long vs short
 
 | direction | trades | win_rate_pct | net_profit | profit_factor | expectancy_r | total_r |
 |---|---|---|---|---|---|---|
-| long | 98 | 32.65% | -570.48 | 0.91 | -0.07R | -6.54R |
-| short | 102 | 39.22% | 1,609.20 | 1.26 | +0.14R | +14.07R |
+| long | 34 | 17.65% | -908.06 | 0.53 | -0.27R | -9.33R |
+| short | 41 | 31.71% | 739.77 | 1.45 | +0.18R | +7.48R |
 
 
 ## Exit reasons
 
 | exit_reason | trades | win_rate_pct | net_profit | profit_factor | expectancy_r | total_r |
 |---|---|---|---|---|---|---|
-| end_of_data | 2 | 100.00% | 96.06 | ∞ | +0.51R | +1.01R |
-| stop_loss | 128 | 0.00% | -12,835.50 | 0.00 | -1.03R | -131.63R |
-| take_profit | 70 | 100.00% | 13,778.16 | ∞ | +1.97R | +138.15R |
+| breakeven_stop | 21 | 0.00% | -56.10 | 0.00 | -0.03R | -0.58R |
+| end_of_data | 2 | 100.00% | 94.73 | ∞ | +0.51R | +1.01R |
+| stop_loss | 35 | 0.00% | -3,514.90 | 0.00 | -1.02R | -35.83R |
+| take_profit | 17 | 100.00% | 3,307.99 | ∞ | +1.97R | +33.55R |
 
 
 ## By symbol
 
 | symbol | trades | win_rate_pct | net_profit | profit_factor | expectancy_r | total_r |
 |---|---|---|---|---|---|---|
-| EURUSD | 69 | 39.13% | 774.18 | 1.18 | +0.12R | +8.23R |
-| GBPUSD | 61 | 45.90% | 2,266.60 | 1.66 | +0.35R | +21.31R |
-| USDJPY | 70 | 24.29% | -2,002.06 | 0.60 | -0.31R | -22.02R |
+| EURUSD | 27 | 18.52% | -518.44 | 0.60 | -0.19R | -5.20R |
+| GBPUSD | 24 | 37.50% | 945.70 | 2.10 | +0.39R | +9.38R |
+| USDJPY | 24 | 20.83% | -595.54 | 0.58 | -0.25R | -6.03R |
 
 
 ## Stability: first part vs last part of the period
@@ -111,8 +112,8 @@ Split at 2026-10-14 (last 30% of the period). If the strategy was tuned on this 
 
 | | Trades | Win rate | Profit factor | Expectancy | Total R | Net profit |
 |---|---|---|---|---|---|---|
-| First part | 131 | 36.64% | 1.09 | +0.07R | +9.07R | 803.82 |
-| Last part | 69 | 34.78% | 1.05 | -0.02R | -1.55R | 234.90 |
+| First part | 57 | 21.05% | 0.78 | -0.11R | -6.40R | -647.62 |
+| Last part | 18 | 38.89% | 1.77 | +0.25R | +4.55R | 479.33 |
 
 ## Monte Carlo (trade order reshuffled)
 
@@ -120,19 +121,19 @@ Split at 2026-10-14 (last 30% of the period). If the strategy was tuned on this 
 
 | Metric | Value |
 |---|---|
-| Median return | 5.03% |
-| 5th–95th percentile return | -23.88% … 48.16% |
-| Median max drawdown | -17.76% |
-| 95% worst-case max drawdown | -32.27% |
-| Worst max drawdown seen | -49.49% |
-| Probability of ending with a loss | 39.60% |
-| 95th percentile losing streak | 16 trades |
+| Median return | -2.01% |
+| 5th–95th percentile return | -16.90% … 15.28% |
+| Median max drawdown | -10.60% |
+| 95% worst-case max drawdown | -20.32% |
+| Worst max drawdown seen | -31.48% |
+| Probability of ending with a loss | 57.55% |
+| 95th percentile losing streak | 19 trades |
 
 ## Monthly returns (%)
 
 | Year | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Total |
 |---|---|---|---|---|---|---|---|---|
-| 2026 | -0.78 | 0.72 | -3.01 | 4.11 | -2.91 | 5.03 | 0.55 | 3.46 |
+| 2026 | -0.38 | -0.09 | -2.12 | -0.06 | 0.46 | 1.02 | 0.65 | -0.56 |
 
 
 ## Parameters
@@ -145,6 +146,11 @@ Split at 2026-10-14 (last 30% of the period). If the strategy was tuned on this 
 | atr_len | 14 |
 | atr_stop | 1.5 |
 | rr | 2.0 |
+| adx_len | 14 |
+| adx_min | 20 |
+| htf | 4h |
+| htf_ema | 50 |
+| be_at_r | 1.0 |
 
 ## Assumptions (how fills were simulated)
 

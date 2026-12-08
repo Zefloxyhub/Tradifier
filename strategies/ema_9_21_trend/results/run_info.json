@@ -1,9 +1,9 @@
 {
-  "run_at_utc": "2026-12-08 13:43:36",
+  "run_at_utc": "2026-12-08 13:46:52",
   "engine_version": "1.0.0",
   "engine_fingerprint": "35231d287ce086d9",
-  "git_commit": "2c19b57",
-  "strategy_file_sha256": "a37c7b0c6b95c01df322ff7be191bd2071af4c9de4e83e71368a02cb8ea82e69",
+  "git_commit": "76716f9",
+  "strategy_file_sha256": "1156af58ef4eb5b593eb9b46c4fdba51b4c177620606b011596f86e8d972e327",
   "strategy_class": "Ema921Trend",
   "params": {
     "fast": 9,
@@ -11,7 +11,12 @@
     "trend": 200,
     "atr_len": 14,
     "atr_stop": 1.5,
-    "rr": 2.0
+    "rr": 2.0,
+    "adx_len": 14,
+    "adx_min": 20,
+    "htf": "4h",
+    "htf_ema": 50,
+    "be_at_r": 1.0
   },
   "overrides": [],
   "datasets": [
