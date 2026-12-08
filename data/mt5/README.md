@@ -2,7 +2,7 @@
 
 | Symbol (broker) | Files | Period | Digits | Typical spread | Contract |
 |---|---|---|---|---|---|
-| EURUSD (EURUSDm) | M15, H1, H4 | 2026-06-08 → 2026-12-08 | 5 | 8 pts = 0.8 pip | 100,000 |
+| EURUSD (EURUSDm) | M15, H1, H4 | (awaiting 2-year export) | 5 | 8 pts = 0.8 pip | 100,000 |
 | GBPUSD (GBPUSDm) | M15, H1, H4 | same | 5 | 10 pts = 1.0 pip | 100,000 |
 | USDJPY (USDJPYm) | M15, H1, H4 | same | 3 | 10 pts = 1.0 pip | 100,000 |
 
