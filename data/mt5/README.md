@@ -2,7 +2,7 @@
 
 | Symbol (broker) | Files | Period | Digits | Typical spread | Contract |
 |---|---|---|---|---|---|
-| EURUSD (EURUSDm) | M15, H1, H4 | (awaiting 2-year export) | 5 | 8 pts = 0.8 pip | 100,000 |
+| EURUSD (EURUSDm) | M15, H1, H4 | 2024-12-08 → 2026-12-08 | 5 | 8 pts = 0.8 pip | 100,000 |
 | GBPUSD (GBPUSDm) | M15, H1, H4 | same | 5 | 10 pts = 1.0 pip | 100,000 |
 | USDJPY (USDJPYm) | M15, H1, H4 | same | 3 | 10 pts = 1.0 pip | 100,000 |
 
@@ -23,7 +23,7 @@ data:
   - path: data/mt5/USDJPY_H1.csv
     symbol: USDJPY
     costs: {spread: 0.010}
-    contract: {multiplier: 622.47}    # USD per 1.000 move per lot at ~160.6 (from symbols.json)
+    contract: {multiplier: 649.54}    # USD per 1.000 move per lot at the 2-year average price 153.96
 
 sizing:
   mode: risk_percent
@@ -34,5 +34,5 @@ sizing:
 ```
 
 USDJPY note: profit is earned in JPY, so its USD value per pip changes with the price.
-A fixed multiplier is used here; with USDJPY between 153 and 164 in this period, cash PnL on
-USDJPY can be off by up to ~±3.5%. R-based numbers (win rate, R, R:R, expectancy in R) are exact.
+A fixed multiplier is used here; with USDJPY between 140 and 164 in this period, cash PnL on
+USDJPY can be off by about -9% to +6.5%. R-based numbers (win rate, R, R:R, expectancy in R) are exact.

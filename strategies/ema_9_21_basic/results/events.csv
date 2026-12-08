@@ -1,0 +1,1479 @@
+time,bar,type,message,symbol
+2024-12-23 11:00:00,253,entry,order 1 (market sell @ 1.03895) filled at 1.03891 size 0.46 SL=1.04107 TP=1.03459,EURUSD
+2024-12-23 17:00:00,259,exit,position 1 closed at 1.04111 (stop_loss),EURUSD
+2024-12-26 09:00:00,299,entry,order 2 (market sell @ 1.03944) filled at 1.0394 size 0.81 SL=1.04062 TP=1.03696,EURUSD
+2024-12-26 15:00:00,305,exit,position 2 closed at 1.04066 (stop_loss),EURUSD
+2024-12-30 09:00:00,347,entry,order 3 (market sell @ 1.04121) filled at 1.04117 size 0.78 SL=1.04241 TP=1.03868,EURUSD
+2024-12-30 09:00:00,347,exit,position 3 closed at 1.04245 (stop_loss),EURUSD
+2024-12-30 10:00:00,348,entry,order 4 (market buy @ 1.04332) filled at 1.04336 size 0.66 SL=1.0419 TP=1.04627,EURUSD
+2024-12-30 13:00:00,351,exit,position 4 closed at 1.04186 (stop_loss),EURUSD
+2024-12-30 14:00:00,352,entry,order 5 (market sell @ 1.03878) filled at 1.03874 size 0.43 SL=1.04097 TP=1.03428,EURUSD
+2024-12-31 01:00:00,363,exit,position 5 closed at 1.04101 (stop_loss),EURUSD
+2024-12-31 13:00:00,375,entry,order 6 (market sell @ 1.03926) filled at 1.03922 size 0.5 SL=1.04111 TP=1.03544,EURUSD
+2024-12-31 15:00:00,377,exit,position 6 closed at 1.03548 (take_profit),EURUSD
+2025-01-07 18:00:00,476,entry,order 7 (market sell @ 1.03662) filled at 1.03658 size 0.34 SL=1.03935 TP=1.03103,EURUSD
+2025-01-08 10:00:00,492,exit,position 7 closed at 1.03107 (take_profit),EURUSD
+2025-01-10 14:00:00,544,entry,order 8 (market sell @ 1.02559) filled at 1.02555 size 0.41 SL=1.02794 TP=1.02078,EURUSD
+2025-01-13 04:00:00,558,exit,position 8 closed at 1.02082 (take_profit),EURUSD
+2025-01-15 22:00:00,624,entry,order 9 (market sell @ 1.02892) filled at 1.02888 size 0.4 SL=1.03136 TP=1.02393,EURUSD
+2025-01-16 17:00:00,643,exit,position 9 closed at 1.0314 (stop_loss),EURUSD
+2025-01-17 08:00:00,658,entry,order 10 (market sell @ 1.02843) filled at 1.02839 size 0.59 SL=1.03005 TP=1.02506,EURUSD
+2025-01-17 09:00:00,659,exit,position 10 closed at 1.03009 (stop_loss),EURUSD
+2025-01-17 11:00:00,661,entry,order 11 (market buy @ 1.03033) filled at 1.03037 size 0.57 SL=1.02866 TP=1.03379,EURUSD
+2025-01-17 13:00:00,663,exit,position 11 closed at 1.02862 (stop_loss),EURUSD
+2025-01-17 14:00:00,664,entry,order 12 (market sell @ 1.02898) filled at 1.02894 size 0.54 SL=1.03072 TP=1.02538,EURUSD
+2025-01-17 15:00:00,665,exit,position 12 closed at 1.03076 (stop_loss),EURUSD
+2025-01-17 17:00:00,667,entry,order 13 (market sell @ 1.0286) filled at 1.02856 size 0.41 SL=1.03087 TP=1.02393,EURUSD
+2025-01-20 06:00:00,680,exit,position 13 closed at 1.03091 (stop_loss),EURUSD
+2025-01-21 15:00:00,713,entry,order 14 (market buy @ 1.03862) filled at 1.03866 size 0.29 SL=1.03538 TP=1.04523,EURUSD
+2025-01-22 10:00:00,732,exit,position 14 closed at 1.04519 (take_profit),EURUSD
+2025-01-23 18:00:00,764,entry,order 15 (market buy @ 1.04348) filled at 1.04352 size 0.38 SL=1.04101 TP=1.04853,EURUSD
+2025-01-24 08:00:00,778,exit,position 15 closed at 1.04849 (take_profit),EURUSD
+2025-01-27 10:00:00,804,entry,order 16 (market buy @ 1.04885) filled at 1.04889 size 0.42 SL=1.04655 TP=1.05357,EURUSD
+2025-01-27 23:00:00,817,exit,position 16 closed at 1.04651 (stop_loss),EURUSD
+2025-01-30 01:00:00,867,entry,order 17 (market buy @ 1.04256) filled at 1.0426 size 0.46 SL=1.0405 TP=1.04681,EURUSD
+2025-01-30 09:00:00,875,exit,position 17 closed at 1.04046 (stop_loss),EURUSD
+2025-01-30 10:00:00,876,entry,order 18 (market sell @ 1.04068) filled at 1.04064 size 0.51 SL=1.04252 TP=1.03688,EURUSD
+2025-01-30 13:00:00,879,exit,position 18 closed at 1.04256 (stop_loss),EURUSD
+2025-01-30 14:00:00,880,entry,order 19 (market buy @ 1.04556) filled at 1.0456 size 0.4 SL=1.04319 TP=1.05042,EURUSD
+2025-01-30 14:00:00,880,exit,position 19 closed at 1.04315 (stop_loss),EURUSD
+2025-01-30 22:00:00,888,entry,order 20 (market sell @ 1.03915) filled at 1.03911 size 0.33 SL=1.042 TP=1.03333,EURUSD
+2025-01-31 17:00:00,907,exit,position 20 closed at 1.04204 (stop_loss),EURUSD
+2025-02-07 00:00:00,1010,entry,order 21 (market buy @ 1.03846) filled at 1.0385 size 0.56 SL=1.03682 TP=1.04186,EURUSD
+2025-02-07 12:00:00,1022,exit,position 21 closed at 1.03678 (stop_loss),EURUSD
+2025-02-07 14:00:00,1024,entry,order 22 (market sell @ 1.0363) filled at 1.03626 size 0.43 SL=1.03843 TP=1.03192,EURUSD
+2025-02-07 14:00:00,1024,exit,position 22 closed at 1.03847 (stop_loss),EURUSD
+2025-02-17 11:00:00,1165,entry,order 23 (market buy @ 1.04883) filled at 1.04887 size 0.48 SL=1.04697 TP=1.05267,EURUSD
+2025-02-17 12:00:00,1166,exit,position 23 closed at 1.04693 (stop_loss),EURUSD
+2025-02-20 10:00:00,1236,entry,order 24 (market buy @ 1.04367) filled at 1.04371 size 0.58 SL=1.04214 TP=1.04686,EURUSD
+2025-02-20 15:00:00,1241,exit,position 24 closed at 1.04682 (take_profit),EURUSD
+2025-02-24 01:00:00,1275,entry,order 25 (market buy @ 1.05036) filled at 1.0504 size 0.43 SL=1.04824 TP=1.05471,EURUSD
+2025-02-24 08:00:00,1282,exit,position 25 closed at 1.0482 (stop_loss),EURUSD
+2025-02-25 12:00:00,1310,entry,order 26 (market buy @ 1.04889) filled at 1.04893 size 0.53 SL=1.0472 TP=1.0524,EURUSD
+2025-02-26 00:00:00,1322,exit,position 26 closed at 1.05236 (take_profit),EURUSD
+2025-02-26 17:00:00,1339,entry,order 27 (market buy @ 1.0513) filled at 1.05134 size 0.47 SL=1.04935 TP=1.05532,EURUSD
+2025-02-26 17:00:00,1339,exit,position 27 closed at 1.04931 (stop_loss),EURUSD
+2025-03-10 11:00:00,1526,entry,order 28 (market buy @ 1.08605) filled at 1.08609 size 0.29 SL=1.08293 TP=1.0924,EURUSD
+2025-03-10 11:00:00,1526,exit,position 28 closed at 1.08289 (stop_loss),EURUSD
+2025-03-11 01:00:00,1540,entry,order 29 (market buy @ 1.0851) filled at 1.08514 size 0.35 SL=1.08252 TP=1.09038,EURUSD
+2025-03-11 08:00:00,1547,exit,position 29 closed at 1.09034 (take_profit),EURUSD
+2025-03-12 16:00:00,1579,entry,order 30 (market buy @ 1.0924) filled at 1.09244 size 0.33 SL=1.08964 TP=1.09805,EURUSD
+2025-03-12 18:00:00,1581,exit,position 30 closed at 1.0896 (stop_loss),EURUSD
+2025-03-14 11:00:00,1622,entry,order 31 (market buy @ 1.08946) filled at 1.0895 size 0.35 SL=1.08685 TP=1.0948,EURUSD
+2025-03-14 14:00:00,1625,exit,position 31 closed at 1.08681 (stop_loss),EURUSD
+2025-03-24 14:00:00,1769,entry,order 32 (market sell @ 1.0793) filled at 1.07926 size 0.38 SL=1.08168 TP=1.07442,EURUSD
+2025-03-24 14:00:00,1769,exit,position 32 closed at 1.08172 (stop_loss),EURUSD
+2025-03-25 19:00:00,1798,entry,order 33 (market sell @ 1.07984) filled at 1.0798 size 0.42 SL=1.08195 TP=1.07551,EURUSD
+2025-03-26 17:00:00,1820,exit,position 33 closed at 1.07555 (take_profit),EURUSD
+2025-03-28 09:00:00,1860,entry,order 34 (market sell @ 1.0778) filled at 1.07776 size 0.49 SL=1.07965 TP=1.07398,EURUSD
+2025-03-28 13:00:00,1864,exit,position 34 closed at 1.07969 (stop_loss),EURUSD
+2025-03-31 14:00:00,1889,entry,order 35 (market sell @ 1.08077) filled at 1.08073 size 0.37 SL=1.08318 TP=1.07583,EURUSD
+2025-04-02 14:00:00,1937,exit,position 35 closed at 1.08322 (stop_loss),EURUSD
+2025-04-04 12:00:00,1983,entry,order 36 (market buy @ 1.10595) filled at 1.10599 size 0.15 SL=1.10021 TP=1.11754,EURUSD
+2025-04-04 14:00:00,1985,exit,position 36 closed at 1.10017 (stop_loss),EURUSD
+2025-04-07 09:00:00,2004,entry,order 37 (market buy @ 1.09916) filled at 1.0992 size 0.13 SL=1.09267 TP=1.11226,EURUSD
+2025-04-07 14:00:00,2009,exit,position 37 closed at 1.09263 (stop_loss),EURUSD
+2025-04-08 05:00:00,2024,entry,order 38 (market buy @ 1.09758) filled at 1.09762 size 0.2 SL=1.09322 TP=1.10643,EURUSD
+2025-04-08 07:00:00,2026,exit,position 38 closed at 1.09318 (stop_loss),EURUSD
+2025-04-08 21:00:00,2040,entry,order 39 (market buy @ 1.09567) filled at 1.09571 size 0.2 SL=1.09131 TP=1.10451,EURUSD
+2025-04-09 04:00:00,2047,exit,position 39 closed at 1.10447 (take_profit),EURUSD
+2025-04-10 09:00:00,2076,entry,order 40 (market buy @ 1.1037) filled at 1.10374 size 0.18 SL=1.09888 TP=1.11346,EURUSD
+2025-04-10 14:00:00,2081,exit,position 40 closed at 1.11342 (take_profit),EURUSD
+2025-04-16 04:00:00,2167,entry,order 41 (market buy @ 1.13428) filled at 1.13432 size 0.28 SL=1.13102 TP=1.14092,EURUSD
+2025-04-16 19:00:00,2182,exit,position 41 closed at 1.14088 (take_profit),EURUSD
+2025-04-17 08:00:00,2195,entry,order 42 (market buy @ 1.13766) filled at 1.1377 size 0.29 SL=1.13448 TP=1.14414,EURUSD
+2025-04-17 12:00:00,2199,exit,position 42 closed at 1.13444 (stop_loss),EURUSD
+2025-04-18 00:00:00,2211,entry,order 43 (market buy @ 1.13694) filled at 1.13698 size 0.31 SL=1.13401 TP=1.14291,EURUSD
+2025-04-20 22:00:00,2233,exit,position 43 closed at 1.14287 (take_profit),EURUSD
+2025-04-24 10:00:00,2317,entry,order 44 (market buy @ 1.13841) filled at 1.13845 size 0.27 SL=1.135 TP=1.14536,EURUSD
+2025-04-24 15:00:00,2322,exit,position 44 closed at 1.13496 (stop_loss),EURUSD
+2025-04-25 02:00:00,2333,entry,order 45 (market sell @ 1.13433) filled at 1.13429 size 0.32 SL=1.1372 TP=1.12848,EURUSD
+2025-04-25 14:00:00,2345,exit,position 45 closed at 1.13724 (stop_loss),EURUSD
+2025-04-25 16:00:00,2347,entry,order 46 (market buy @ 1.13796) filled at 1.138 size 0.28 SL=1.13477 TP=1.14446,EURUSD
+2025-04-27 22:00:00,2353,exit,position 46 closed at 1.13473 (stop_loss),EURUSD
+2025-04-28 00:00:00,2355,entry,order 47 (market sell @ 1.13446) filled at 1.13442 size 0.32 SL=1.13725 TP=1.12877,EURUSD
+2025-04-28 05:00:00,2360,exit,position 47 closed at 1.13729 (stop_loss),EURUSD
+2025-04-28 07:00:00,2362,entry,order 48 (market sell @ 1.13311) filled at 1.13307 size 0.31 SL=1.13597 TP=1.12728,EURUSD
+2025-04-28 07:00:00,2362,exit,position 48 closed at 1.13601 (stop_loss),EURUSD
+2025-04-28 15:00:00,2370,entry,order 49 (market buy @ 1.13786) filled at 1.1379 size 0.26 SL=1.13446 TP=1.14478,EURUSD
+2025-04-30 15:00:00,2418,exit,position 49 closed at 1.13442 (stop_loss),EURUSD
+2025-05-02 20:00:00,2471,entry,order 50 (market sell @ 1.1304) filled at 1.13036 size 0.25 SL=1.13386 TP=1.12335,EURUSD
+2025-05-05 01:00:00,2476,exit,position 50 closed at 1.1339 (stop_loss),EURUSD
+2025-05-05 18:00:00,2493,entry,order 51 (market sell @ 1.12994) filled at 1.1299 size 0.31 SL=1.13272 TP=1.12426,EURUSD
+2025-05-06 04:00:00,2503,exit,position 51 closed at 1.13276 (stop_loss),EURUSD
+2025-05-06 08:00:00,2507,entry,order 52 (market buy @ 1.13387) filled at 1.13391 size 0.34 SL=1.13134 TP=1.13905,EURUSD
+2025-05-06 09:00:00,2508,exit,position 52 closed at 1.1313 (stop_loss),EURUSD
+2025-05-07 19:00:00,2542,entry,order 53 (market sell @ 1.13337) filled at 1.13333 size 0.29 SL=1.13629 TP=1.12741,EURUSD
+2025-05-08 07:00:00,2554,exit,position 53 closed at 1.12745 (take_profit),EURUSD
+2025-05-11 22:00:00,2593,entry,order 54 (market sell @ 1.12126) filled at 1.12122 size 0.3 SL=1.12411 TP=1.11545,EURUSD
+2025-05-12 01:00:00,2596,exit,position 54 closed at 1.12415 (stop_loss),EURUSD
+2025-05-14 20:00:00,2663,entry,order 55 (market sell @ 1.11672) filled at 1.11668 size 0.28 SL=1.11971 TP=1.11062,EURUSD
+2025-05-15 01:00:00,2668,exit,position 55 closed at 1.11975 (stop_loss),EURUSD
+2025-05-15 16:00:00,2683,entry,order 56 (market sell @ 1.11874) filled at 1.1187 size 0.27 SL=1.12184 TP=1.11243,EURUSD
+2025-05-16 06:00:00,2697,exit,position 56 closed at 1.12188 (stop_loss),EURUSD
+2025-05-16 15:00:00,2706,entry,order 57 (market sell @ 1.11538) filled at 1.11534 size 0.34 SL=1.11785 TP=1.11031,EURUSD
+2025-05-18 22:00:00,2713,exit,position 57 closed at 1.11789 (stop_loss),EURUSD
+2025-05-23 04:00:00,2815,entry,order 58 (market buy @ 1.13113) filled at 1.13117 size 0.37 SL=1.1289 TP=1.13572,EURUSD
+2025-05-23 10:00:00,2821,exit,position 58 closed at 1.13568 (take_profit),EURUSD
+2025-05-29 13:00:00,2920,entry,order 59 (market buy @ 1.13491) filled at 1.13495 size 0.25 SL=1.13154 TP=1.14177,EURUSD
+2025-05-30 13:00:00,2944,exit,position 59 closed at 1.1315 (stop_loss),EURUSD
+2025-05-30 16:00:00,2947,entry,order 60 (market buy @ 1.13462) filled at 1.13466 size 0.29 SL=1.13173 TP=1.14051,EURUSD
+2025-06-02 06:00:00,2961,exit,position 60 closed at 1.14047 (take_profit),EURUSD
+2025-06-04 13:00:00,3016,entry,order 61 (market buy @ 1.14091) filled at 1.14095 size 0.36 SL=1.13853 TP=1.1458,EURUSD
+2025-06-05 13:00:00,3040,exit,position 61 closed at 1.14576 (take_profit),EURUSD
+2025-06-09 06:00:00,3081,entry,order 62 (market buy @ 1.14216) filled at 1.1422 size 0.43 SL=1.14013 TP=1.14634,EURUSD
+2025-06-09 12:00:00,3087,exit,position 62 closed at 1.14009 (stop_loss),EURUSD
+2025-06-09 16:00:00,3091,entry,order 63 (market buy @ 1.14237) filled at 1.14241 size 0.39 SL=1.14015 TP=1.14692,EURUSD
+2025-06-10 01:00:00,3100,exit,position 63 closed at 1.14011 (stop_loss),EURUSD
+2025-06-10 12:00:00,3111,entry,order 64 (market buy @ 1.1429) filled at 1.14294 size 0.38 SL=1.14065 TP=1.14753,EURUSD
+2025-06-11 01:00:00,3124,exit,position 64 closed at 1.14061 (stop_loss),EURUSD
+2025-06-11 09:00:00,3132,entry,order 65 (market buy @ 1.14304) filled at 1.14308 size 0.41 SL=1.14099 TP=1.14726,EURUSD
+2025-06-11 12:00:00,3135,exit,position 65 closed at 1.14722 (take_profit),EURUSD
+2025-06-13 20:00:00,3191,entry,order 66 (market buy @ 1.15494) filled at 1.15498 size 0.27 SL=1.15172 TP=1.16149,EURUSD
+2025-06-17 14:00:00,3233,exit,position 66 closed at 1.15168 (stop_loss),EURUSD
+2025-06-19 20:00:00,3287,entry,order 67 (market buy @ 1.14973) filled at 1.14977 size 0.35 SL=1.14733 TP=1.15465,EURUSD
+2025-06-22 21:00:00,3312,exit,position 67 closed at 1.14535 (stop_loss),EURUSD
+2025-06-22 22:00:00,3313,entry,order 68 (market sell @ 1.14739) filled at 1.14735 size 0.32 SL=1.15003 TP=1.142,EURUSD
+2025-06-22 23:00:00,3314,exit,position 68 closed at 1.15007 (stop_loss),EURUSD
+2025-06-23 16:00:00,3331,entry,order 69 (market buy @ 1.1537) filled at 1.15374 size 0.25 SL=1.15037 TP=1.16048,EURUSD
+2025-06-23 23:00:00,3338,exit,position 69 closed at 1.16044 (take_profit),EURUSD
+2025-06-25 15:00:00,3378,entry,order 70 (market buy @ 1.16203) filled at 1.16207 size 0.35 SL=1.15964 TP=1.16693,EURUSD
+2025-06-25 23:00:00,3386,exit,position 70 closed at 1.16689 (take_profit),EURUSD
+2025-06-27 07:00:00,3418,entry,order 71 (market buy @ 1.17185) filled at 1.17189 size 0.33 SL=1.16922 TP=1.17723,EURUSD
+2025-06-27 18:00:00,3429,exit,position 71 closed at 1.16918 (stop_loss),EURUSD
+2025-07-02 19:00:00,3502,entry,order 72 (market buy @ 1.1799) filled at 1.17994 size 0.36 SL=1.17757 TP=1.18469,EURUSD
+2025-07-03 12:00:00,3519,exit,position 72 closed at 1.17753 (stop_loss),EURUSD
+2025-07-04 06:00:00,3537,entry,order 73 (market buy @ 1.17837) filled at 1.17841 size 0.43 SL=1.1764 TP=1.18242,EURUSD
+2025-07-04 12:00:00,3543,exit,position 73 closed at 1.17636 (stop_loss),EURUSD
+2025-07-08 07:00:00,3586,entry,order 74 (market buy @ 1.17416) filled at 1.1742 size 0.41 SL=1.17212 TP=1.17836,EURUSD
+2025-07-08 11:00:00,3590,exit,position 74 closed at 1.17208 (stop_loss),EURUSD
+2025-07-08 12:00:00,3591,entry,order 75 (market sell @ 1.17214) filled at 1.1721 size 0.38 SL=1.17432 TP=1.16766,EURUSD
+2025-07-10 00:00:00,3627,exit,position 75 closed at 1.17436 (stop_loss),EURUSD
+2025-07-10 13:00:00,3640,entry,order 76 (market sell @ 1.17063) filled at 1.17059 size 0.48 SL=1.17231 TP=1.16715,EURUSD
+2025-07-10 14:00:00,3641,exit,position 76 closed at 1.16719 (take_profit),EURUSD
+2025-07-14 16:00:00,3691,entry,order 77 (market sell @ 1.16707) filled at 1.16703 size 0.38 SL=1.16925 TP=1.16258,EURUSD
+2025-07-15 14:00:00,3713,exit,position 77 closed at 1.16262 (take_profit),EURUSD
+2025-07-17 06:00:00,3753,entry,order 78 (market sell @ 1.16164) filled at 1.1616 size 0.34 SL=1.16415 TP=1.1565,EURUSD
+2025-07-17 12:00:00,3759,exit,position 78 closed at 1.15654 (take_profit),EURUSD
+2025-07-21 01:00:00,3796,entry,order 79 (market sell @ 1.16185) filled at 1.16181 size 0.46 SL=1.16373 TP=1.15797,EURUSD
+2025-07-21 06:00:00,3801,exit,position 79 closed at 1.16377 (stop_loss),EURUSD
+2025-07-24 14:00:00,3881,entry,order 80 (market buy @ 1.17708) filled at 1.17712 size 0.38 SL=1.17484 TP=1.18169,EURUSD
+2025-07-24 20:00:00,3887,exit,position 80 closed at 1.1748 (stop_loss),EURUSD
+2025-07-27 22:00:00,3913,entry,order 81 (market buy @ 1.17606) filled at 1.1761 size 0.42 SL=1.17405 TP=1.1802,EURUSD
+2025-07-28 05:00:00,3920,exit,position 81 closed at 1.17401 (stop_loss),EURUSD
+2025-08-05 06:00:00,4065,entry,order 82 (market sell @ 1.15475) filled at 1.15471 size 0.38 SL=1.15698 TP=1.15017,EURUSD
+2025-08-05 15:00:00,4074,exit,position 82 closed at 1.15702 (stop_loss),EURUSD
+2025-08-05 17:00:00,4076,entry,order 83 (market buy @ 1.15826) filled at 1.1583 size 0.32 SL=1.15564 TP=1.16362,EURUSD
+2025-08-06 14:00:00,4097,exit,position 83 closed at 1.16358 (take_profit),EURUSD
+2025-08-07 22:00:00,4129,entry,order 84 (market buy @ 1.16641) filled at 1.16645 size 0.32 SL=1.16375 TP=1.17185,EURUSD
+2025-08-08 08:00:00,4139,exit,position 84 closed at 1.16371 (stop_loss),EURUSD
+2025-08-08 17:00:00,4148,entry,order 85 (market buy @ 1.16556) filled at 1.1656 size 0.36 SL=1.16326 TP=1.17029,EURUSD
+2025-08-11 11:00:00,4166,exit,position 85 closed at 1.16322 (stop_loss),EURUSD
+2025-08-12 14:00:00,4193,entry,order 86 (market buy @ 1.16517) filled at 1.16521 size 0.32 SL=1.16258 TP=1.17048,EURUSD
+2025-08-13 07:00:00,4210,exit,position 86 closed at 1.17044 (take_profit),EURUSD
+2025-08-15 08:00:00,4259,entry,order 87 (market buy @ 1.16822) filled at 1.16826 size 0.52 SL=1.1666 TP=1.17158,EURUSD
+2025-08-18 12:00:00,4287,exit,position 87 closed at 1.16656 (stop_loss),EURUSD
+2025-08-19 10:00:00,4309,entry,order 88 (market buy @ 1.16798) filled at 1.16802 size 0.47 SL=1.1662 TP=1.17167,EURUSD
+2025-08-19 15:00:00,4314,exit,position 88 closed at 1.16616 (stop_loss),EURUSD
+2025-08-19 17:00:00,4316,entry,order 89 (market sell @ 1.1656) filled at 1.16556 size 0.45 SL=1.16744 TP=1.1618,EURUSD
+2025-08-21 13:00:00,4360,exit,position 89 closed at 1.16184 (take_profit),EURUSD
+2025-08-22 15:00:00,4386,entry,order 90 (market buy @ 1.17174) filled at 1.17178 size 0.3 SL=1.1689 TP=1.17755,EURUSD
+2025-08-25 10:00:00,4405,exit,position 90 closed at 1.16886 (stop_loss),EURUSD
+2025-08-25 17:00:00,4412,entry,order 91 (market sell @ 1.16548) filled at 1.16544 size 0.37 SL=1.16773 TP=1.16087,EURUSD
+2025-08-25 19:00:00,4414,exit,position 91 closed at 1.16091 (take_profit),EURUSD
+2025-08-26 16:00:00,4435,entry,order 92 (market buy @ 1.16556) filled at 1.1656 size 0.33 SL=1.16294 TP=1.17092,EURUSD
+2025-08-27 02:00:00,4445,exit,position 92 closed at 1.1629 (stop_loss),EURUSD
+2025-08-29 14:00:00,4505,entry,order 93 (market buy @ 1.16684) filled at 1.16688 size 0.47 SL=1.16506 TP=1.17052,EURUSD
+2025-08-29 15:00:00,4506,exit,position 93 closed at 1.17048 (take_profit),EURUSD
+2025-09-04 07:00:00,4594,entry,order 94 (market sell @ 1.16515) filled at 1.16511 size 0.54 SL=1.16675 TP=1.16184,EURUSD
+2025-09-05 01:00:00,4612,exit,position 94 closed at 1.16679 (stop_loss),EURUSD
+2025-09-11 14:00:00,4721,entry,order 95 (market buy @ 1.17385) filled at 1.17389 size 0.37 SL=1.17156 TP=1.17854,EURUSD
+2025-09-12 08:00:00,4739,exit,position 95 closed at 1.17152 (stop_loss),EURUSD
+2025-09-12 18:00:00,4749,entry,order 96 (market buy @ 1.17317) filled at 1.17321 size 0.42 SL=1.17116 TP=1.1773,EURUSD
+2025-09-15 16:00:00,4771,exit,position 96 closed at 1.17726 (take_profit),EURUSD
+2025-09-22 10:00:00,4885,entry,order 97 (market buy @ 1.17755) filled at 1.17759 size 0.48 SL=1.17575 TP=1.18126,EURUSD
+2025-09-23 01:00:00,4900,exit,position 97 closed at 1.18122 (take_profit),EURUSD
+2025-10-01 12:00:00,5055,entry,order 98 (market sell @ 1.17339) filled at 1.17335 size 0.38 SL=1.17571 TP=1.16863,EURUSD
+2025-10-01 12:00:00,5055,exit,position 98 closed at 1.17575 (stop_loss),EURUSD
+2025-10-01 13:00:00,5056,entry,order 99 (market buy @ 1.1749) filled at 1.17494 size 0.33 SL=1.17225 TP=1.18032,EURUSD
+2025-10-01 15:00:00,5058,exit,position 99 closed at 1.17221 (stop_loss),EURUSD
+2025-10-01 16:00:00,5059,entry,order 100 (market sell @ 1.17224) filled at 1.1722 size 0.3 SL=1.17512 TP=1.16635,EURUSD
+2025-10-02 07:00:00,5074,exit,position 100 closed at 1.17516 (stop_loss),EURUSD
+2025-10-02 15:00:00,5082,entry,order 101 (market sell @ 1.17128) filled at 1.17124 size 0.41 SL=1.17335 TP=1.16701,EURUSD
+2025-10-03 07:00:00,5098,exit,position 101 closed at 1.17339 (stop_loss),EURUSD
+2025-10-03 09:00:00,5100,entry,order 102 (market buy @ 1.17398) filled at 1.17402 size 0.5 SL=1.1723 TP=1.17746,EURUSD
+2025-10-05 21:00:00,5112,exit,position 102 closed at 1.17226 (stop_loss),EURUSD
+2025-10-05 23:00:00,5114,entry,order 103 (market sell @ 1.17161) filled at 1.17157 size 0.47 SL=1.17339 TP=1.16793,EURUSD
+2025-10-06 07:00:00,5122,exit,position 103 closed at 1.16797 (take_profit),EURUSD
+2025-10-07 02:00:00,5141,entry,order 104 (market sell @ 1.16963) filled at 1.16959 size 0.49 SL=1.17137 TP=1.16602,EURUSD
+2025-10-07 09:00:00,5148,exit,position 104 closed at 1.16606 (take_profit),EURUSD
+2025-10-09 08:00:00,5195,entry,order 105 (market sell @ 1.16105) filled at 1.16101 size 0.48 SL=1.16285 TP=1.15733,EURUSD
+2025-10-09 15:00:00,5202,exit,position 105 closed at 1.15737 (take_profit),EURUSD
+2025-10-13 11:00:00,5246,entry,order 106 (market sell @ 1.1583) filled at 1.15826 size 0.4 SL=1.16052 TP=1.15375,EURUSD
+2025-10-14 15:00:00,5274,exit,position 106 closed at 1.16056 (stop_loss),EURUSD
+2025-10-23 02:00:00,5429,entry,order 107 (market sell @ 1.15976) filled at 1.15972 size 0.68 SL=1.16104 TP=1.15707,EURUSD
+2025-10-23 14:00:00,5441,exit,position 107 closed at 1.16108 (stop_loss),EURUSD
+2025-10-29 16:00:00,5539,entry,order 108 (market buy @ 1.16632) filled at 1.16636 size 0.46 SL=1.16443 TP=1.17022,EURUSD
+2025-10-29 18:00:00,5541,exit,position 108 closed at 1.16439 (stop_loss),EURUSD
+2025-10-29 19:00:00,5542,entry,order 109 (market sell @ 1.15942) filled at 1.15938 size 0.35 SL=1.16188 TP=1.15439,EURUSD
+2025-10-30 02:00:00,5549,exit,position 109 closed at 1.16192 (stop_loss),EURUSD
+2025-11-10 17:00:00,5731,entry,order 110 (market sell @ 1.15448) filled at 1.15444 size 0.47 SL=1.15628 TP=1.15076,EURUSD
+2025-11-10 18:00:00,5732,exit,position 110 closed at 1.15632 (stop_loss),EURUSD
+2025-11-10 21:00:00,5735,entry,order 111 (market buy @ 1.15634) filled at 1.15638 size 0.5 SL=1.15468 TP=1.15978,EURUSD
+2025-11-11 01:00:00,5739,exit,position 111 closed at 1.15464 (stop_loss),EURUSD
+2025-11-11 10:00:00,5748,entry,order 112 (market buy @ 1.15642) filled at 1.15646 size 0.57 SL=1.15497 TP=1.15944,EURUSD
+2025-11-11 13:00:00,5751,exit,position 112 closed at 1.1594 (take_profit),EURUSD
+2025-11-12 16:00:00,5778,entry,order 113 (market buy @ 1.15935) filled at 1.15939 size 0.54 SL=1.15779 TP=1.16259,EURUSD
+2025-11-13 08:00:00,5794,exit,position 113 closed at 1.16255 (take_profit),EURUSD
+2025-11-14 13:00:00,5823,entry,order 114 (market buy @ 1.16524) filled at 1.16528 size 0.45 SL=1.16334 TP=1.16916,EURUSD
+2025-11-14 14:00:00,5824,exit,position 114 closed at 1.1633 (stop_loss),EURUSD
+2025-11-21 11:00:00,5941,entry,order 115 (market sell @ 1.15197) filled at 1.15193 size 0.52 SL=1.15361 TP=1.14857,EURUSD
+2025-11-24 10:00:00,5964,exit,position 115 closed at 1.15365 (stop_loss),EURUSD
+2025-11-24 22:00:00,5976,entry,order 116 (market sell @ 1.15183) filled at 1.15179 size 0.55 SL=1.15336 TP=1.14866,EURUSD
+2025-11-25 09:00:00,5987,exit,position 116 closed at 1.1534 (stop_loss),EURUSD
+2025-11-27 15:00:00,6041,entry,order 117 (market buy @ 1.15945) filled at 1.15949 size 0.56 SL=1.15795 TP=1.16256,EURUSD
+2025-11-28 07:00:00,6057,exit,position 117 closed at 1.15791 (stop_loss),EURUSD
+2025-11-28 17:00:00,6067,entry,order 118 (market buy @ 1.15974) filled at 1.15978 size 0.46 SL=1.15795 TP=1.16344,EURUSD
+2025-12-01 12:00:00,6086,exit,position 118 closed at 1.1634 (take_profit),EURUSD
+2025-12-02 13:00:00,6111,entry,order 119 (market buy @ 1.16173) filled at 1.16177 size 0.66 SL=1.16045 TP=1.1644,EURUSD
+2025-12-02 15:00:00,6113,exit,position 119 closed at 1.16041 (stop_loss),EURUSD
+2025-12-02 21:00:00,6119,entry,order 120 (market buy @ 1.16242) filled at 1.16246 size 0.53 SL=1.16085 TP=1.16568,EURUSD
+2025-12-03 10:00:00,6132,exit,position 120 closed at 1.16564 (take_profit),EURUSD
+2025-12-08 05:00:00,6199,entry,order 121 (market buy @ 1.16542) filled at 1.16546 size 0.69 SL=1.1642 TP=1.16798,EURUSD
+2025-12-08 14:00:00,6208,exit,position 121 closed at 1.16416 (stop_loss),EURUSD
+2025-12-09 06:00:00,6224,entry,order 122 (market buy @ 1.16483) filled at 1.16487 size 0.73 SL=1.16369 TP=1.16723,EURUSD
+2025-12-09 08:00:00,6226,exit,position 122 closed at 1.16365 (stop_loss),EURUSD
+2025-12-09 09:00:00,6227,entry,order 123 (market buy @ 1.16446) filled at 1.1645 size 0.68 SL=1.16324 TP=1.16702,EURUSD
+2025-12-09 13:00:00,6231,exit,position 123 closed at 1.1632 (stop_loss),EURUSD
+2025-12-10 08:00:00,6250,entry,order 124 (market buy @ 1.16477) filled at 1.16481 size 0.7 SL=1.1636 TP=1.16723,EURUSD
+2025-12-10 09:00:00,6251,exit,position 124 closed at 1.16356 (stop_loss),EURUSD
+2025-12-15 10:00:00,6324,entry,order 125 (market buy @ 1.17428) filled at 1.17432 size 0.57 SL=1.17286 TP=1.17724,EURUSD
+2025-12-16 12:00:00,6350,exit,position 125 closed at 1.1772 (take_profit),EURUSD
+2025-12-17 18:00:00,6380,entry,order 126 (market buy @ 1.17489) filled at 1.17493 size 0.43 SL=1.17294 TP=1.1789,EURUSD
+2025-12-18 08:00:00,6394,exit,position 126 closed at 1.1729 (stop_loss),EURUSD
+2025-12-22 08:00:00,6442,entry,order 127 (market buy @ 1.17283) filled at 1.17287 size 0.61 SL=1.17148 TP=1.17566,EURUSD
+2025-12-22 14:00:00,6448,exit,position 127 closed at 1.17562 (take_profit),EURUSD
+2025-12-26 03:00:00,6509,entry,order 128 (market buy @ 1.17917) filled at 1.17921 size 0.67 SL=1.17792 TP=1.18179,EURUSD
+2025-12-26 06:00:00,6512,exit,position 128 closed at 1.17788 (stop_loss),EURUSD
+2025-12-30 02:00:00,6556,entry,order 129 (market buy @ 1.17748) filled at 1.17752 size 0.56 SL=1.17601 TP=1.18054,EURUSD
+2025-12-30 12:00:00,6566,exit,position 129 closed at 1.17597 (stop_loss),EURUSD
+2026-01-02 09:00:00,6611,entry,order 130 (market sell @ 1.17284) filled at 1.1728 size 0.56 SL=1.1743 TP=1.1698,EURUSD
+2026-01-02 15:00:00,6617,exit,position 130 closed at 1.17434 (stop_loss),EURUSD
+2026-01-06 13:00:00,6663,entry,order 131 (market sell @ 1.17014) filled at 1.1701 size 0.49 SL=1.1718 TP=1.16671,EURUSD
+2026-01-08 13:00:00,6711,exit,position 131 closed at 1.16675 (take_profit),EURUSD
+2026-01-13 02:00:00,6772,entry,order 132 (market sell @ 1.16579) filled at 1.16575 size 0.57 SL=1.16726 TP=1.16274,EURUSD
+2026-01-13 10:00:00,6780,exit,position 132 closed at 1.1673 (stop_loss),EURUSD
+2026-01-13 13:00:00,6783,entry,order 133 (market sell @ 1.16547) filled at 1.16543 size 0.59 SL=1.16685 TP=1.16259,EURUSD
+2026-01-13 13:00:00,6783,exit,position 133 closed at 1.16689 (stop_loss),EURUSD
+2026-01-14 19:00:00,6813,entry,order 134 (market sell @ 1.16377) filled at 1.16373 size 0.57 SL=1.16519 TP=1.16081,EURUSD
+2026-01-15 13:00:00,6831,exit,position 134 closed at 1.16085 (take_profit),EURUSD
+2026-01-16 16:00:00,6858,entry,order 135 (market sell @ 1.15935) filled at 1.15931 size 0.54 SL=1.16088 TP=1.15617,EURUSD
+2026-01-18 23:00:00,6865,exit,position 135 closed at 1.16092 (stop_loss),EURUSD
+2026-01-22 14:00:00,6952,entry,order 136 (market buy @ 1.17137) filled at 1.17141 size 0.47 SL=1.16962 TP=1.17498,EURUSD
+2026-01-22 16:00:00,6954,exit,position 136 closed at 1.17494 (take_profit),EURUSD
+2026-01-29 03:00:00,7061,entry,order 137 (market buy @ 1.19726) filled at 1.1973 size 0.24 SL=1.19382 TP=1.20425,EURUSD
+2026-01-29 11:00:00,7069,exit,position 137 closed at 1.19378 (stop_loss),EURUSD
+2026-01-29 23:00:00,7081,entry,order 138 (market buy @ 1.19684) filled at 1.19688 size 0.27 SL=1.19374 TP=1.20316,EURUSD
+2026-01-30 00:00:00,7082,exit,position 138 closed at 1.1937 (stop_loss),EURUSD
+2026-02-04 16:00:00,7170,entry,order 139 (market sell @ 1.17962) filled at 1.17958 size 0.38 SL=1.18179 TP=1.17515,EURUSD
+2026-02-05 14:00:00,7192,exit,position 139 closed at 1.18183 (stop_loss),EURUSD
+2026-02-11 04:00:00,7278,entry,order 140 (market buy @ 1.19109) filled at 1.19113 size 0.47 SL=1.18935 TP=1.19468,EURUSD
+2026-02-11 13:00:00,7287,exit,position 140 closed at 1.18931 (stop_loss),EURUSD
+2026-02-12 16:00:00,7314,entry,order 141 (market buy @ 1.18855) filled at 1.18859 size 0.43 SL=1.18666 TP=1.19244,EURUSD
+2026-02-12 16:00:00,7314,exit,position 141 closed at 1.18662 (stop_loss),EURUSD
+2026-02-13 19:00:00,7341,entry,order 142 (market buy @ 1.18733) filled at 1.18737 size 0.43 SL=1.18546 TP=1.19119,EURUSD
+2026-02-16 12:00:00,7358,exit,position 142 closed at 1.18542 (stop_loss),EURUSD
+2026-02-18 08:00:00,7402,entry,order 143 (market sell @ 1.18346) filled at 1.18342 size 0.65 SL=1.18467 TP=1.18093,EURUSD
+2026-02-18 12:00:00,7406,exit,position 143 closed at 1.18471 (stop_loss),EURUSD
+2026-02-23 16:00:00,7482,entry,order 144 (market sell @ 1.17941) filled at 1.17937 size 0.37 SL=1.18155 TP=1.17501,EURUSD
+2026-02-25 23:00:00,7537,exit,position 144 closed at 1.18159 (stop_loss),EURUSD
+2026-02-26 16:00:00,7554,entry,order 145 (market sell @ 1.17982) filled at 1.17978 size 0.46 SL=1.18151 TP=1.17632,EURUSD
+2026-02-27 07:00:00,7569,exit,position 145 closed at 1.18155 (stop_loss),EURUSD
+2026-02-27 14:00:00,7576,entry,order 146 (market sell @ 1.17923) filled at 1.17919 size 0.45 SL=1.18092 TP=1.17573,EURUSD
+2026-02-27 14:00:00,7576,exit,position 146 closed at 1.18096 (stop_loss),EURUSD
+2026-02-27 17:00:00,7579,entry,order 147 (market buy @ 1.18216) filled at 1.1822 size 0.38 SL=1.18017 TP=1.18626,EURUSD
+2026-03-01 22:00:00,7584,exit,position 147 closed at 1.17626 (stop_loss),EURUSD
+2026-03-01 23:00:00,7585,entry,order 148 (market sell @ 1.1775) filled at 1.17746 size 0.32 SL=1.17977 TP=1.17284,EURUSD
+2026-03-02 07:00:00,7593,exit,position 148 closed at 1.17288 (take_profit),EURUSD
+2026-03-05 05:00:00,7663,entry,order 149 (market sell @ 1.16079) filled at 1.16075 size 0.32 SL=1.16314 TP=1.15598,EURUSD
+2026-03-05 09:00:00,7667,exit,position 149 closed at 1.16318 (stop_loss),EURUSD
+2026-03-06 10:00:00,7692,entry,order 150 (market sell @ 1.1574) filled at 1.15736 size 0.31 SL=1.15977 TP=1.15254,EURUSD
+2026-03-06 16:00:00,7698,exit,position 150 closed at 1.15981 (stop_loss),EURUSD
+2026-03-08 22:00:00,7705,entry,order 151 (market sell @ 1.15472) filled at 1.15468 size 0.22 SL=1.15811 TP=1.14782,EURUSD
+2026-03-09 13:00:00,7720,exit,position 151 closed at 1.15815 (stop_loss),EURUSD
+2026-03-10 23:00:00,7754,entry,order 152 (market sell @ 1.16047) filled at 1.16043 size 0.26 SL=1.16323 TP=1.15484,EURUSD
+2026-03-11 04:00:00,7759,exit,position 152 closed at 1.16327 (stop_loss),EURUSD
+2026-03-11 09:00:00,7764,entry,order 153 (market sell @ 1.1612) filled at 1.16116 size 0.3 SL=1.16359 TP=1.1563,EURUSD
+2026-03-11 16:00:00,7771,exit,position 153 closed at 1.15634 (take_profit),EURUSD
+2026-03-18 14:00:00,7889,entry,order 154 (market sell @ 1.15145) filled at 1.15141 size 0.32 SL=1.15376 TP=1.14671,EURUSD
+2026-03-18 20:00:00,7895,exit,position 154 closed at 1.14675 (take_profit),EURUSD
+2026-03-23 13:00:00,7960,entry,order 155 (market buy @ 1.16122) filled at 1.16126 size 0.16 SL=1.1567 TP=1.17038,EURUSD
+2026-03-24 17:00:00,7988,exit,position 155 closed at 1.15666 (stop_loss),EURUSD
+2026-03-24 21:00:00,7992,entry,order 156 (market buy @ 1.16046) filled at 1.1605 size 0.22 SL=1.15706 TP=1.16739,EURUSD
+2026-03-25 14:00:00,8009,exit,position 156 closed at 1.15702 (stop_loss),EURUSD
+2026-04-06 08:00:00,8195,entry,order 157 (market buy @ 1.15644) filled at 1.15648 size 0.4 SL=1.15459 TP=1.16025,EURUSD
+2026-04-06 10:00:00,8197,exit,position 157 closed at 1.15455 (stop_loss),EURUSD
+2026-04-07 02:00:00,8213,entry,order 158 (market sell @ 1.153) filled at 1.15296 size 0.47 SL=1.15453 TP=1.14982,EURUSD
+2026-04-07 07:00:00,8218,exit,position 158 closed at 1.15457 (stop_loss),EURUSD
+2026-04-07 08:00:00,8219,entry,order 159 (market buy @ 1.15422) filled at 1.15426 size 0.5 SL=1.15278 TP=1.15722,EURUSD
+2026-04-07 08:00:00,8219,exit,position 159 closed at 1.15718 (take_profit),EURUSD
+2026-04-09 05:00:00,8264,entry,order 160 (market buy @ 1.16663) filled at 1.16667 size 0.34 SL=1.16447 TP=1.17107,EURUSD
+2026-04-09 16:00:00,8275,exit,position 160 closed at 1.17103 (take_profit),EURUSD
+2026-04-13 15:00:00,8322,entry,order 161 (market buy @ 1.17098) filled at 1.17102 size 0.36 SL=1.16892 TP=1.17522,EURUSD
+2026-04-13 18:00:00,8325,exit,position 161 closed at 1.17518 (take_profit),EURUSD
+2026-04-15 14:00:00,8369,entry,order 162 (market buy @ 1.17876) filled at 1.1788 size 0.46 SL=1.17711 TP=1.18218,EURUSD
+2026-04-16 03:00:00,8382,exit,position 162 closed at 1.18214 (take_profit),EURUSD
+2026-04-17 10:00:00,8413,entry,order 163 (market buy @ 1.1793) filled at 1.17934 size 0.62 SL=1.17805 TP=1.18193,EURUSD
+2026-04-17 12:00:00,8415,exit,position 163 closed at 1.18189 (take_profit),EURUSD
+2026-04-20 16:00:00,8443,entry,order 164 (market buy @ 1.17837) filled at 1.17841 size 0.39 SL=1.17632 TP=1.18258,EURUSD
+2026-04-21 07:00:00,8458,exit,position 164 closed at 1.17628 (stop_loss),EURUSD
+2026-04-27 21:00:00,8568,entry,order 165 (market sell @ 1.17192) filled at 1.17188 size 0.54 SL=1.17337 TP=1.16889,EURUSD
+2026-04-28 06:00:00,8577,exit,position 165 closed at 1.16893 (take_profit),EURUSD
+2026-04-29 05:00:00,8600,entry,order 166 (market sell @ 1.1705) filled at 1.17046 size 0.64 SL=1.17174 TP=1.16791,EURUSD
+2026-04-29 18:00:00,8613,exit,position 166 closed at 1.16795 (take_profit),EURUSD
+2026-04-30 11:00:00,8630,entry,order 167 (market buy @ 1.17145) filled at 1.17149 size 0.4 SL=1.16943 TP=1.1756,EURUSD
+2026-04-30 12:00:00,8631,exit,position 167 closed at 1.16939 (stop_loss),EURUSD
+2026-05-03 22:00:00,8665,entry,order 168 (market buy @ 1.17408) filled at 1.17412 size 0.37 SL=1.17192 TP=1.17852,EURUSD
+2026-05-04 07:00:00,8674,exit,position 168 closed at 1.17188 (stop_loss),EURUSD
+2026-05-08 10:00:00,8773,entry,order 169 (market buy @ 1.17684) filled at 1.17688 size 0.49 SL=1.17521 TP=1.18022,EURUSD
+2026-05-10 21:00:00,8784,exit,position 169 closed at 1.17481 (stop_loss),EURUSD
+2026-05-11 08:00:00,8795,entry,order 170 (market buy @ 1.17716) filled at 1.1772 size 0.51 SL=1.17561 TP=1.18038,EURUSD
+2026-05-12 03:00:00,8814,exit,position 170 closed at 1.17557 (stop_loss),EURUSD
+2026-05-19 07:00:00,8938,entry,order 171 (market sell @ 1.16362) filled at 1.16358 size 0.52 SL=1.16513 TP=1.16048,EURUSD
+2026-05-19 13:00:00,8944,exit,position 171 closed at 1.16052 (take_profit),EURUSD
+2026-05-21 12:00:00,8991,entry,order 172 (market sell @ 1.15987) filled at 1.15983 size 0.38 SL=1.16196 TP=1.15557,EURUSD
+2026-05-21 17:00:00,8996,exit,position 172 closed at 1.162 (stop_loss),EURUSD
+2026-05-22 07:00:00,9010,entry,order 173 (market sell @ 1.16095) filled at 1.16091 size 0.51 SL=1.1625 TP=1.15772,EURUSD
+2026-05-24 21:00:00,9024,exit,position 173 closed at 1.16254 (stop_loss),EURUSD
+2026-05-26 04:00:00,9055,entry,order 174 (market sell @ 1.16354) filled at 1.1635 size 0.76 SL=1.16455 TP=1.16141,EURUSD
+2026-05-27 06:00:00,9081,exit,position 174 closed at 1.16459 (stop_loss),EURUSD
+2026-05-27 16:00:00,9091,entry,order 175 (market sell @ 1.163) filled at 1.16296 size 0.5 SL=1.16453 TP=1.15983,EURUSD
+2026-05-28 03:00:00,9102,exit,position 175 closed at 1.15987 (take_profit),EURUSD
+2026-06-01 07:00:00,9154,entry,order 176 (market buy @ 1.1664) filled at 1.16644 size 0.58 SL=1.16505 TP=1.16921,EURUSD
+2026-06-01 09:00:00,9156,exit,position 176 closed at 1.16501 (stop_loss),EURUSD
+2026-06-02 07:00:00,9178,entry,order 177 (market buy @ 1.16501) filled at 1.16505 size 0.65 SL=1.16383 TP=1.16749,EURUSD
+2026-06-02 10:00:00,9181,exit,position 177 closed at 1.16379 (stop_loss),EURUSD
+2026-06-02 17:00:00,9188,entry,order 178 (market sell @ 1.16282) filled at 1.16278 size 0.57 SL=1.16417 TP=1.16001,EURUSD
+2026-06-03 12:00:00,9207,exit,position 178 closed at 1.16005 (take_profit),EURUSD
+2026-06-04 22:00:00,9241,entry,order 179 (market sell @ 1.16135) filled at 1.16131 size 0.65 SL=1.16255 TP=1.15882,EURUSD
+2026-06-05 07:00:00,9250,exit,position 179 closed at 1.16259 (stop_loss),EURUSD
+2026-06-05 08:00:00,9251,entry,order 180 (market buy @ 1.16315) filled at 1.16319 size 0.75 SL=1.16213 TP=1.16532,EURUSD
+2026-06-05 12:00:00,9255,exit,position 180 closed at 1.16209 (stop_loss),EURUSD
+2026-06-05 14:00:00,9257,entry,order 181 (market sell @ 1.15714) filled at 1.1571 size 0.44 SL=1.1589 TP=1.1535,EURUSD
+2026-06-05 15:00:00,9258,exit,position 181 closed at 1.15354 (take_profit),EURUSD
+2026-06-09 22:00:00,9313,entry,order 182 (market sell @ 1.15388) filled at 1.15384 size 0.47 SL=1.15556 TP=1.15041,EURUSD
+2026-06-10 06:00:00,9321,exit,position 182 closed at 1.1556 (stop_loss),EURUSD
+2026-06-10 20:00:00,9335,entry,order 183 (market sell @ 1.15409) filled at 1.15405 size 0.42 SL=1.15595 TP=1.15025,EURUSD
+2026-06-11 17:00:00,9356,exit,position 183 closed at 1.15599 (stop_loss),EURUSD
+2026-06-11 20:00:00,9359,entry,order 184 (market buy @ 1.15782) filled at 1.15786 size 0.3 SL=1.15521 TP=1.16316,EURUSD
+2026-06-17 18:00:00,9453,exit,position 184 closed at 1.15517 (stop_loss),EURUSD
+2026-06-22 04:00:00,9511,entry,order 185 (market sell @ 1.14561) filled at 1.14557 size 0.49 SL=1.14716 TP=1.14239,EURUSD
+2026-06-22 18:00:00,9525,exit,position 185 closed at 1.14243 (take_profit),EURUSD
+2026-06-25 11:00:00,9590,entry,order 186 (market sell @ 1.13455) filled at 1.13451 size 0.46 SL=1.13623 TP=1.13108,EURUSD
+2026-06-25 12:00:00,9591,exit,position 186 closed at 1.13627 (stop_loss),EURUSD
+2026-06-29 04:00:00,9631,entry,order 187 (market sell @ 1.13829) filled at 1.13825 size 0.47 SL=1.13991 TP=1.13494,EURUSD
+2026-06-29 06:00:00,9633,exit,position 187 closed at 1.13995 (stop_loss),EURUSD
+2026-06-30 05:00:00,9656,entry,order 188 (market sell @ 1.13891) filled at 1.13887 size 0.58 SL=1.1402 TP=1.1362,EURUSD
+2026-06-30 06:00:00,9657,exit,position 188 closed at 1.14024 (stop_loss),EURUSD
+2026-06-30 15:00:00,9666,entry,order 189 (market buy @ 1.14324) filled at 1.14328 size 0.38 SL=1.14127 TP=1.1473,EURUSD
+2026-06-30 16:00:00,9667,exit,position 189 closed at 1.14123 (stop_loss),EURUSD
+2026-07-01 04:00:00,9679,entry,order 190 (market sell @ 1.1404) filled at 1.14036 size 0.53 SL=1.14181 TP=1.13746,EURUSD
+2026-07-01 12:00:00,9687,exit,position 190 closed at 1.1375 (take_profit),EURUSD
+2026-07-06 19:00:00,9766,entry,order 191 (market buy @ 1.14423) filled at 1.14427 size 0.57 SL=1.14289 TP=1.14703,EURUSD
+2026-07-07 05:00:00,9776,exit,position 191 closed at 1.14285 (stop_loss),EURUSD
+2026-07-07 14:00:00,9785,entry,order 192 (market buy @ 1.14361) filled at 1.14365 size 0.59 SL=1.14235 TP=1.14625,EURUSD
+2026-07-07 14:00:00,9785,exit,position 192 closed at 1.14231 (stop_loss),EURUSD
+2026-07-07 16:00:00,9787,entry,order 193 (market sell @ 1.14226) filled at 1.14222 size 0.54 SL=1.14362 TP=1.13942,EURUSD
+2026-07-08 11:00:00,9806,exit,position 193 closed at 1.13946 (take_profit),EURUSD
+2026-07-08 20:00:00,9815,entry,order 194 (market buy @ 1.14271) filled at 1.14275 size 0.41 SL=1.14087 TP=1.1465,EURUSD
+2026-07-12 21:00:00,9864,exit,position 194 closed at 1.13993 (stop_loss),EURUSD
+2026-07-13 10:00:00,9877,entry,order 195 (market buy @ 1.14314) filled at 1.14318 size 0.42 SL=1.14136 TP=1.14682,EURUSD
+2026-07-13 14:00:00,9881,exit,position 195 closed at 1.14132 (stop_loss),EURUSD
+2026-07-13 16:00:00,9883,entry,order 196 (market sell @ 1.14013) filled at 1.14009 size 0.4 SL=1.14198 TP=1.13632,EURUSD
+2026-07-14 12:00:00,9903,exit,position 196 closed at 1.14202 (stop_loss),EURUSD
+2026-07-15 12:00:00,9927,entry,order 197 (market sell @ 1.14116) filled at 1.14112 size 0.5 SL=1.14262 TP=1.13812,EURUSD
+2026-07-15 12:00:00,9927,exit,position 197 closed at 1.14266 (stop_loss),EURUSD
+2026-07-15 14:00:00,9929,entry,order 198 (market buy @ 1.14301) filled at 1.14305 size 0.45 SL=1.14139 TP=1.14637,EURUSD
+2026-07-15 17:00:00,9932,exit,position 198 closed at 1.14633 (take_profit),EURUSD
+2026-07-20 05:00:00,9992,entry,order 199 (market buy @ 1.14438) filled at 1.14442 size 0.7 SL=1.14334 TP=1.14658,EURUSD
+2026-07-20 09:00:00,9996,exit,position 199 closed at 1.1433 (stop_loss),EURUSD
+2026-07-20 10:00:00,9997,entry,order 200 (market sell @ 1.14297) filled at 1.14293 size 0.62 SL=1.14414 TP=1.14051,EURUSD
+2026-07-20 14:00:00,10001,exit,position 200 closed at 1.14055 (take_profit),EURUSD
+2026-07-23 12:00:00,10071,entry,order 201 (market sell @ 1.1394) filled at 1.13936 size 0.57 SL=1.14069 TP=1.1367,EURUSD
+2026-07-23 14:00:00,10073,exit,position 201 closed at 1.13674 (take_profit),EURUSD
+2026-07-27 14:00:00,10121,entry,order 202 (market sell @ 1.13739) filled at 1.13735 size 0.51 SL=1.13888 TP=1.1343,EURUSD
+2026-07-28 15:00:00,10146,exit,position 202 closed at 1.13892 (stop_loss),EURUSD
+2026-07-28 16:00:00,10147,entry,order 203 (market buy @ 1.14001) filled at 1.14005 size 0.52 SL=1.13856 TP=1.14302,EURUSD
+2026-07-28 20:00:00,10151,exit,position 203 closed at 1.13852 (stop_loss),EURUSD
+2026-07-29 15:00:00,10170,entry,order 204 (market sell @ 1.13804) filled at 1.138 size 0.55 SL=1.13938 TP=1.13524,EURUSD
+2026-07-29 17:00:00,10172,exit,position 204 closed at 1.13942 (stop_loss),EURUSD
+2026-07-31 17:00:00,10220,entry,order 205 (market buy @ 1.15168) filled at 1.15172 size 0.29 SL=1.14914 TP=1.15689,EURUSD
+2026-08-07 12:00:00,10335,exit,position 205 closed at 1.15685 (take_profit),EURUSD
+2026-08-07 13:00:00,10336,entry,order 206 (market buy @ 1.15722) filled at 1.15726 size 0.54 SL=1.15583 TP=1.16011,EURUSD
+2026-08-07 13:00:00,10336,exit,position 206 closed at 1.15579 (stop_loss),EURUSD
+2026-08-12 00:00:00,10395,entry,order 207 (market buy @ 1.1543) filled at 1.15434 size 0.89 SL=1.15348 TP=1.15606,EURUSD
+2026-08-12 03:00:00,10398,exit,position 207 closed at 1.15344 (stop_loss),EURUSD
+2026-08-12 13:00:00,10408,entry,order 208 (market buy @ 1.15589) filled at 1.15593 size 0.63 SL=1.15474 TP=1.15831,EURUSD
+2026-08-12 13:00:00,10408,exit,position 208 closed at 1.1547 (stop_loss),EURUSD
+2026-08-13 12:00:00,10431,entry,order 209 (market buy @ 1.15337) filled at 1.15341 size 0.66 SL=1.15228 TP=1.15566,EURUSD
+2026-08-14 08:00:00,10451,exit,position 209 closed at 1.15562 (take_profit),EURUSD
+2026-08-19 03:00:00,10518,entry,order 210 (market buy @ 1.15821) filled at 1.15825 size 0.72 SL=1.15719 TP=1.16038,EURUSD
+2026-08-19 08:00:00,10523,exit,position 210 closed at 1.16034 (take_profit),EURUSD
+2026-08-25 14:00:00,10625,entry,order 211 (market buy @ 1.16735) filled at 1.16739 size 0.69 SL=1.16627 TP=1.16963,EURUSD
+2026-08-26 04:00:00,10639,exit,position 211 closed at 1.16623 (stop_loss),EURUSD
+2026-08-28 00:00:00,10683,entry,order 212 (market buy @ 1.16531) filled at 1.16535 size 0.84 SL=1.16443 TP=1.16718,EURUSD
+2026-08-28 05:00:00,10688,exit,position 212 closed at 1.16439 (stop_loss),EURUSD
+2026-09-01 07:00:00,10738,entry,order 213 (market sell @ 1.16044) filled at 1.1604 size 0.74 SL=1.16143 TP=1.15834,EURUSD
+2026-09-02 00:00:00,10755,exit,position 213 closed at 1.15838 (take_profit),EURUSD
+2026-09-04 13:00:00,10816,entry,order 214 (market sell @ 1.16009) filled at 1.16005 size 0.54 SL=1.1615 TP=1.15715,EURUSD
+2026-09-04 13:00:00,10816,exit,position 214 closed at 1.16154 (stop_loss),EURUSD
+2026-09-07 08:00:00,10835,entry,order 215 (market buy @ 1.16232) filled at 1.16236 size 0.64 SL=1.16116 TP=1.16476,EURUSD
+2026-09-08 07:00:00,10858,exit,position 215 closed at 1.16112 (stop_loss),EURUSD
+2026-09-08 08:00:00,10859,entry,order 216 (market sell @ 1.16126) filled at 1.16122 size 0.72 SL=1.16228 TP=1.1591,EURUSD
+2026-09-08 13:00:00,10864,exit,position 216 closed at 1.16232 (stop_loss),EURUSD
+2026-09-08 16:00:00,10867,entry,order 217 (market buy @ 1.16258) filled at 1.16262 size 0.63 SL=1.16142 TP=1.16502,EURUSD
+2026-09-09 12:00:00,10887,exit,position 217 closed at 1.16498 (take_profit),EURUSD
+2026-09-16 11:00:00,11006,entry,order 218 (market sell @ 1.15377) filled at 1.15373 size 0.71 SL=1.15481 TP=1.15158,EURUSD
+2026-09-16 18:00:00,11013,exit,position 218 closed at 1.15162 (take_profit),EURUSD
+2026-09-18 11:00:00,11054,entry,order 219 (market sell @ 1.14735) filled at 1.14731 size 0.61 SL=1.14859 TP=1.14476,EURUSD
+2026-09-18 19:00:00,11062,exit,position 219 closed at 1.14863 (stop_loss),EURUSD
+2026-09-21 06:00:00,11073,entry,order 220 (market sell @ 1.14729) filled at 1.14725 size 0.7 SL=1.14836 TP=1.14502,EURUSD
+2026-09-21 08:00:00,11075,exit,position 220 closed at 1.1484 (stop_loss),EURUSD
+2026-09-21 16:00:00,11083,entry,order 221 (market sell @ 1.14678) filled at 1.14674 size 0.61 SL=1.148 TP=1.14423,EURUSD
+2026-09-22 08:00:00,11099,exit,position 221 closed at 1.14427 (take_profit),EURUSD
+2026-09-28 00:00:00,11187,entry,order 222 (market sell @ 1.13778) filled at 1.13774 size 0.51 SL=1.13927 TP=1.13468,EURUSD
+2026-09-29 07:00:00,11218,exit,position 222 closed at 1.13472 (take_profit),EURUSD
+2026-09-30 18:00:00,11253,entry,order 223 (market sell @ 1.1335) filled at 1.13346 size 0.43 SL=1.13532 TP=1.12974,EURUSD
+2026-10-01 08:00:00,11267,exit,position 223 closed at 1.12978 (take_profit),EURUSD
+2026-10-02 19:00:00,11302,entry,order 224 (market sell @ 1.12514) filled at 1.1251 size 0.33 SL=1.12756 TP=1.12019,EURUSD
+2026-10-05 02:00:00,11309,exit,position 224 closed at 1.12023 (take_profit),EURUSD
+2026-10-06 07:00:00,11338,entry,order 225 (market sell @ 1.12099) filled at 1.12095 size 0.46 SL=1.12275 TP=1.11735,EURUSD
+2026-10-06 07:00:00,11338,exit,position 225 closed at 1.12279 (stop_loss),EURUSD
+2026-10-07 05:00:00,11360,entry,order 226 (market sell @ 1.12326) filled at 1.12322 size 0.53 SL=1.12477 TP=1.12012,EURUSD
+2026-10-07 07:00:00,11362,exit,position 226 closed at 1.12016 (take_profit),EURUSD
+2026-10-09 13:00:00,11416,entry,order 227 (market sell @ 1.11978) filled at 1.11974 size 0.48 SL=1.12147 TP=1.11627,EURUSD
+2026-10-12 01:00:00,11428,exit,position 227 closed at 1.12151 (stop_loss),EURUSD
+2026-10-12 08:00:00,11435,entry,order 228 (market sell @ 1.12025) filled at 1.12021 size 0.58 SL=1.12164 TP=1.11735,EURUSD
+2026-10-12 11:00:00,11438,exit,position 228 closed at 1.11739 (take_profit),EURUSD
+2026-10-14 13:00:00,11488,entry,order 229 (market sell @ 1.11287) filled at 1.11283 size 0.46 SL=1.11464 TP=1.1092,EURUSD
+2026-10-14 18:00:00,11493,exit,position 229 closed at 1.11468 (stop_loss),EURUSD
+2026-10-18 22:00:00,11545,entry,order 230 (market sell @ 1.11948) filled at 1.11944 size 0.33 SL=1.12196 TP=1.1144,EURUSD
+2026-10-18 22:00:00,11545,exit,position 230 closed at 1.122 (stop_loss),EURUSD
+2026-10-20 04:00:00,11575,entry,order 231 (market buy @ 1.12293) filled at 1.12297 size 0.55 SL=1.12146 TP=1.12599,EURUSD
+2026-10-20 09:00:00,11580,exit,position 231 closed at 1.12142 (stop_loss),EURUSD
+2026-10-20 11:00:00,11582,entry,order 232 (market sell @ 1.1207) filled at 1.12066 size 0.51 SL=1.12225 TP=1.11747,EURUSD
+2026-10-20 12:00:00,11583,exit,position 232 closed at 1.12229 (stop_loss),EURUSD
+2026-10-20 14:00:00,11585,entry,order 233 (market buy @ 1.12342) filled at 1.12346 size 0.47 SL=1.12175 TP=1.12689,EURUSD
+2026-10-21 06:00:00,11601,exit,position 233 closed at 1.12171 (stop_loss),EURUSD
+2026-10-21 13:00:00,11608,entry,order 234 (market buy @ 1.1231) filled at 1.12314 size 0.58 SL=1.12176 TP=1.12591,EURUSD
+2026-10-21 15:00:00,11610,exit,position 234 closed at 1.12172 (stop_loss),EURUSD
+2026-10-21 16:00:00,11611,entry,order 235 (market sell @ 1.12183) filled at 1.12179 size 0.55 SL=1.12322 TP=1.11893,EURUSD
+2026-10-21 16:00:00,11611,exit,position 235 closed at 1.12326 (stop_loss),EURUSD
+2026-10-21 17:00:00,11612,entry,order 236 (market buy @ 1.12322) filled at 1.12326 size 0.52 SL=1.12175 TP=1.12629,EURUSD
+2026-10-21 19:00:00,11614,exit,position 236 closed at 1.12171 (stop_loss),EURUSD
+2026-10-22 11:00:00,11630,entry,order 237 (market sell @ 1.12136) filled at 1.12132 size 0.45 SL=1.12303 TP=1.11789,EURUSD
+2026-10-22 17:00:00,11636,exit,position 237 closed at 1.12307 (stop_loss),EURUSD
+2026-10-26 11:00:00,11678,entry,order 238 (market sell @ 1.11987) filled at 1.11983 size 0.54 SL=1.12125 TP=1.11699,EURUSD
+2026-10-27 01:00:00,11692,exit,position 238 closed at 1.11703 (take_profit),EURUSD
+2026-10-29 10:00:00,11749,entry,order 239 (market sell @ 1.11338) filled at 1.11334 size 0.42 SL=1.1152 TP=1.10961,EURUSD
+2026-10-29 14:00:00,11753,exit,position 239 closed at 1.11524 (stop_loss),EURUSD
+2026-10-30 15:00:00,11778,entry,order 240 (market sell @ 1.11554) filled at 1.1155 size 0.33 SL=1.11784 TP=1.11082,EURUSD
+2026-11-02 05:00:00,11791,exit,position 240 closed at 1.11788 (stop_loss),EURUSD
+2026-11-02 06:00:00,11792,entry,order 241 (market buy @ 1.11822) filled at 1.11826 size 0.42 SL=1.11642 TP=1.12194,EURUSD
+2026-11-02 08:00:00,11794,exit,position 241 closed at 1.1219 (take_profit),EURUSD
+2026-11-03 08:00:00,11818,entry,order 242 (market buy @ 1.11975) filled at 1.11979 size 0.46 SL=1.11809 TP=1.1232,EURUSD
+2026-11-03 11:00:00,11821,exit,position 242 closed at 1.11805 (stop_loss),EURUSD
+2026-11-03 16:00:00,11826,entry,order 243 (market buy @ 1.11936) filled at 1.1194 size 0.4 SL=1.11746 TP=1.12328,EURUSD
+2026-11-04 01:00:00,11835,exit,position 243 closed at 1.12324 (take_profit),EURUSD
+2026-11-10 15:00:00,11945,entry,order 244 (market sell @ 1.11779) filled at 1.11775 size 0.4 SL=1.11972 TP=1.11381,EURUSD
+2026-11-11 09:00:00,11963,exit,position 244 closed at 1.11385 (take_profit),EURUSD
+2026-11-18 00:00:00,12074,entry,order 245 (market sell @ 1.09924) filled at 1.0992 size 0.52 SL=1.10076 TP=1.09607,EURUSD
+2026-11-18 08:00:00,12082,exit,position 245 closed at 1.09611 (take_profit),EURUSD
+2026-11-19 21:00:00,12119,entry,order 246 (market sell @ 1.09755) filled at 1.09751 size 0.5 SL=1.09916 TP=1.09421,EURUSD
+2026-11-20 13:00:00,12135,exit,position 246 closed at 1.0992 (stop_loss),EURUSD
+2026-11-20 19:00:00,12141,entry,order 247 (market sell @ 1.09684) filled at 1.0968 size 0.43 SL=1.09868 TP=1.09303,EURUSD
+2026-11-23 02:00:00,12148,exit,position 247 closed at 1.09872 (stop_loss),EURUSD
+2026-11-23 12:00:00,12158,entry,order 248 (market sell @ 1.09603) filled at 1.09599 size 0.5 SL=1.09761 TP=1.09276,EURUSD
+2026-11-23 13:00:00,12159,exit,position 248 closed at 1.0928 (take_profit),EURUSD
+2026-11-25 07:00:00,12201,entry,order 249 (market sell @ 1.0936) filled at 1.09356 size 0.57 SL=1.095 TP=1.09068,EURUSD
+2026-11-25 12:00:00,12206,exit,position 249 closed at 1.09504 (stop_loss),EURUSD
+2026-11-27 01:00:00,12243,entry,order 250 (market sell @ 1.09623) filled at 1.09619 size 0.68 SL=1.09739 TP=1.09379,EURUSD
+2026-11-27 02:00:00,12244,exit,position 250 closed at 1.09743 (stop_loss),EURUSD
+2026-11-27 10:00:00,12252,entry,order 251 (market sell @ 1.0961) filled at 1.09606 size 0.54 SL=1.09754 TP=1.09311,EURUSD
+2026-11-27 21:00:00,12263,exit,position 251 closed at 1.09315 (take_profit),EURUSD
+2026-12-01 16:00:00,12306,entry,order 252 (market sell @ 1.08727) filled at 1.08723 size 0.46 SL=1.08901 TP=1.08367,EURUSD
+2026-12-02 16:00:00,12330,exit,position 252 closed at 1.08371 (take_profit),EURUSD
+2026-12-08 11:00:00,12421,entry,order 253 (market sell @ 1.08548) filled at 1.08544 size 0.52 SL=1.08704 TP=1.08225,EURUSD
+2026-12-08 13:00:00,12423,exit,position 253 closed at 1.08503 (end_of_data),EURUSD
+2024-12-23 12:00:00,254,entry,order 1 (market sell @ 1.25325) filled at 1.2532 size 0.36 SL=1.25596 TP=1.24768,GBPUSD
+2024-12-24 12:00:00,278,exit,position 1 closed at 1.25601 (stop_loss),GBPUSD
+2024-12-24 18:00:00,284,entry,order 2 (market sell @ 1.25184) filled at 1.25179 size 0.42 SL=1.2541 TP=1.24717,GBPUSD
+2024-12-24 21:00:00,287,exit,position 2 closed at 1.25415 (stop_loss),GBPUSD
+2024-12-26 08:00:00,298,entry,order 3 (market sell @ 1.25303) filled at 1.25298 size 0.54 SL=1.25478 TP=1.24937,GBPUSD
+2024-12-27 11:00:00,325,exit,position 3 closed at 1.25483 (stop_loss),GBPUSD
+2024-12-30 16:00:00,354,entry,order 4 (market sell @ 1.25119) filled at 1.25114 size 0.32 SL=1.25415 TP=1.24512,GBPUSD
+2024-12-30 17:00:00,355,exit,position 4 closed at 1.2542 (stop_loss),GBPUSD
+2025-01-07 18:00:00,476,entry,order 5 (market sell @ 1.24992) filled at 1.24987 size 0.3 SL=1.25306 TP=1.2435,GBPUSD
+2025-01-08 11:00:00,493,exit,position 5 closed at 1.24355 (take_profit),GBPUSD
+2025-01-14 13:00:00,591,entry,order 6 (market sell @ 1.2163) filled at 1.21625 size 0.27 SL=1.21978 TP=1.20919,GBPUSD
+2025-01-14 15:00:00,593,exit,position 6 closed at 1.21983 (stop_loss),GBPUSD
+2025-01-16 06:00:00,632,entry,order 7 (market sell @ 1.22088) filled at 1.22083 size 0.32 SL=1.22384 TP=1.2148,GBPUSD
+2025-01-16 15:00:00,641,exit,position 7 closed at 1.22389 (stop_loss),GBPUSD
+2025-01-17 07:00:00,657,entry,order 8 (market sell @ 1.22159) filled at 1.22154 size 0.39 SL=1.22394 TP=1.21674,GBPUSD
+2025-01-17 07:00:00,657,exit,position 8 closed at 1.21679 (take_profit),GBPUSD
+2025-01-21 10:00:00,708,entry,order 9 (market sell @ 1.2248) filled at 1.22475 size 0.22 SL=1.2291 TP=1.21605,GBPUSD
+2025-01-21 14:00:00,712,exit,position 9 closed at 1.22915 (stop_loss),GBPUSD
+2025-01-21 16:00:00,714,entry,order 10 (market buy @ 1.22992) filled at 1.22997 size 0.22 SL=1.22567 TP=1.23857,GBPUSD
+2025-01-24 02:00:00,772,exit,position 10 closed at 1.23852 (take_profit),GBPUSD
+2025-01-29 05:00:00,847,entry,order 11 (market buy @ 1.24526) filled at 1.24531 size 0.47 SL=1.24322 TP=1.24949,GBPUSD
+2025-01-29 09:00:00,851,exit,position 11 closed at 1.24317 (stop_loss),GBPUSD
+2025-01-29 20:00:00,862,entry,order 12 (market buy @ 1.2444) filled at 1.24445 size 0.32 SL=1.24141 TP=1.25053,GBPUSD
+2025-01-30 20:00:00,886,exit,position 12 closed at 1.24136 (stop_loss),GBPUSD
+2025-01-31 18:00:00,908,entry,order 13 (market buy @ 1.24536) filled at 1.24541 size 0.29 SL=1.24207 TP=1.25208,GBPUSD
+2025-01-31 18:00:00,908,exit,position 13 closed at 1.24202 (stop_loss),GBPUSD
+2025-01-31 19:00:00,909,entry,order 14 (market sell @ 1.23964) filled at 1.23959 size 0.24 SL=1.24345 TP=1.23188,GBPUSD
+2025-02-02 22:00:00,912,exit,position 14 closed at 1.23044 (take_profit),GBPUSD
+2025-02-03 16:00:00,930,entry,order 15 (market buy @ 1.24112) filled at 1.24117 size 0.18 SL=1.23596 TP=1.25159,GBPUSD
+2025-02-05 09:00:00,971,exit,position 15 closed at 1.25154 (take_profit),GBPUSD
+2025-02-07 10:00:00,1020,entry,order 16 (market buy @ 1.24588) filled at 1.24593 size 0.39 SL=1.24341 TP=1.25097,GBPUSD
+2025-02-07 13:00:00,1023,exit,position 16 closed at 1.24336 (stop_loss),GBPUSD
+2025-02-07 17:00:00,1027,entry,order 17 (market sell @ 1.23923) filled at 1.23918 size 0.25 SL=1.24311 TP=1.23133,GBPUSD
+2025-02-11 19:00:00,1077,exit,position 17 closed at 1.24316 (stop_loss),GBPUSD
+2025-02-12 15:00:00,1097,entry,order 18 (market sell @ 1.24037) filled at 1.24032 size 0.34 SL=1.24318 TP=1.23459,GBPUSD
+2025-02-12 15:00:00,1097,exit,position 18 closed at 1.24323 (stop_loss),GBPUSD
+2025-02-12 16:00:00,1098,entry,order 19 (market buy @ 1.24333) filled at 1.24338 size 0.29 SL=1.24009 TP=1.24997,GBPUSD
+2025-02-13 07:00:00,1113,exit,position 19 closed at 1.24992 (take_profit),GBPUSD
+2025-02-18 08:00:00,1186,entry,order 20 (market buy @ 1.26138) filled at 1.26143 size 0.55 SL=1.25964 TP=1.26501,GBPUSD
+2025-02-18 10:00:00,1188,exit,position 20 closed at 1.25959 (stop_loss),GBPUSD
+2025-02-18 17:00:00,1195,entry,order 21 (market buy @ 1.2611) filled at 1.26115 size 0.46 SL=1.25903 TP=1.2654,GBPUSD
+2025-02-19 10:00:00,1212,exit,position 21 closed at 1.25898 (stop_loss),GBPUSD
+2025-02-20 09:00:00,1235,entry,order 22 (market buy @ 1.26077) filled at 1.26082 size 0.48 SL=1.25884 TP=1.26479,GBPUSD
+2025-02-20 16:00:00,1242,exit,position 22 closed at 1.26474 (take_profit),GBPUSD
+2025-02-24 01:00:00,1275,entry,order 23 (market buy @ 1.26659) filled at 1.26664 size 0.4 SL=1.26423 TP=1.27146,GBPUSD
+2025-02-24 07:00:00,1281,exit,position 23 closed at 1.26418 (stop_loss),GBPUSD
+2025-02-25 13:00:00,1311,entry,order 24 (market buy @ 1.26565) filled at 1.2657 size 0.43 SL=1.26343 TP=1.27024,GBPUSD
+2025-02-26 16:00:00,1338,exit,position 24 closed at 1.27019 (take_profit),GBPUSD
+2025-02-27 10:00:00,1356,entry,order 25 (market buy @ 1.26781) filled at 1.26786 size 0.5 SL=1.2659 TP=1.27178,GBPUSD
+2025-02-27 13:00:00,1359,exit,position 25 closed at 1.26585 (stop_loss),GBPUSD
+2025-03-10 13:00:00,1528,entry,order 26 (market buy @ 1.29331) filled at 1.29336 size 0.31 SL=1.29025 TP=1.29958,GBPUSD
+2025-03-10 15:00:00,1530,exit,position 26 closed at 1.2902 (stop_loss),GBPUSD
+2025-03-11 09:00:00,1548,entry,order 27 (market buy @ 1.29293) filled at 1.29298 size 0.34 SL=1.29012 TP=1.29869,GBPUSD
+2025-03-12 12:00:00,1575,exit,position 27 closed at 1.29864 (take_profit),GBPUSD
+2025-03-17 09:00:00,1644,entry,order 28 (market buy @ 1.29417) filled at 1.29422 size 0.52 SL=1.29233 TP=1.298,GBPUSD
+2025-03-17 13:00:00,1648,exit,position 28 closed at 1.29795 (take_profit),GBPUSD
+2025-03-18 16:00:00,1675,entry,order 29 (market buy @ 1.29837) filled at 1.29842 size 0.42 SL=1.29604 TP=1.30319,GBPUSD
+2025-03-19 07:00:00,1690,exit,position 29 closed at 1.29599 (stop_loss),GBPUSD
+2025-03-19 20:00:00,1703,entry,order 30 (market buy @ 1.29964) filled at 1.29969 size 0.39 SL=1.29714 TP=1.3048,GBPUSD
+2025-03-20 07:00:00,1714,exit,position 30 closed at 1.29709 (stop_loss),GBPUSD
+2025-03-24 08:00:00,1763,entry,order 31 (market buy @ 1.29472) filled at 1.29477 size 0.4 SL=1.29232 TP=1.29966,GBPUSD
+2025-03-24 13:00:00,1768,exit,position 31 closed at 1.29227 (stop_loss),GBPUSD
+2025-03-24 16:00:00,1771,entry,order 32 (market sell @ 1.29114) filled at 1.29109 size 0.34 SL=1.29393 TP=1.28542,GBPUSD
+2025-03-25 10:00:00,1789,exit,position 32 closed at 1.29398 (stop_loss),GBPUSD
+2025-03-25 11:00:00,1790,entry,order 33 (market buy @ 1.29506) filled at 1.29511 size 0.43 SL=1.29289 TP=1.29955,GBPUSD
+2025-03-26 01:00:00,1804,exit,position 33 closed at 1.29284 (stop_loss),GBPUSD
+2025-03-26 06:00:00,1809,entry,order 34 (market sell @ 1.2931) filled at 1.29305 size 0.55 SL=1.29478 TP=1.2896,GBPUSD
+2025-03-26 08:00:00,1811,exit,position 34 closed at 1.28965 (take_profit),GBPUSD
+2025-03-30 22:00:00,1873,entry,order 35 (market sell @ 1.29299) filled at 1.29294 size 0.4 SL=1.29535 TP=1.28812,GBPUSD
+2025-03-31 00:00:00,1875,exit,position 35 closed at 1.2954 (stop_loss),GBPUSD
+2025-03-31 01:00:00,1876,entry,order 36 (market buy @ 1.29591) filled at 1.29596 size 0.4 SL=1.29353 TP=1.30082,GBPUSD
+2025-03-31 08:00:00,1883,exit,position 36 closed at 1.29348 (stop_loss),GBPUSD
+2025-03-31 12:00:00,1887,entry,order 37 (market buy @ 1.29518) filled at 1.29523 size 0.37 SL=1.29269 TP=1.30031,GBPUSD
+2025-03-31 13:00:00,1888,exit,position 37 closed at 1.29264 (stop_loss),GBPUSD
+2025-04-02 01:00:00,1924,entry,order 38 (market sell @ 1.29104) filled at 1.29099 size 0.43 SL=1.29317 TP=1.28662,GBPUSD
+2025-04-02 09:00:00,1932,exit,position 38 closed at 1.29322 (stop_loss),GBPUSD
+2025-04-02 10:00:00,1933,entry,order 39 (market buy @ 1.29466) filled at 1.29471 size 0.45 SL=1.29262 TP=1.29889,GBPUSD
+2025-04-02 20:00:00,1943,exit,position 39 closed at 1.29884 (take_profit),GBPUSD
+2025-04-09 15:00:00,2058,entry,order 40 (market sell @ 1.27575) filled at 1.2757 size 0.18 SL=1.28081 TP=1.26547,GBPUSD
+2025-04-09 17:00:00,2060,exit,position 40 closed at 1.28086 (stop_loss),GBPUSD
+2025-04-17 13:00:00,2200,entry,order 41 (market buy @ 1.32489) filled at 1.32494 size 0.33 SL=1.3221 TP=1.33063,GBPUSD
+2025-04-20 23:00:00,2234,exit,position 41 closed at 1.33058 (take_profit),GBPUSD
+2025-04-24 10:00:00,2317,entry,order 42 (market buy @ 1.33036) filled at 1.33041 size 0.35 SL=1.32764 TP=1.33595,GBPUSD
+2025-04-25 05:00:00,2336,exit,position 42 closed at 1.32759 (stop_loss),GBPUSD
+2025-04-25 13:00:00,2344,entry,order 43 (market buy @ 1.33224) filled at 1.33229 size 0.34 SL=1.32948 TP=1.33791,GBPUSD
+2025-04-27 21:00:00,2352,exit,position 43 closed at 1.32934 (stop_loss),GBPUSD
+2025-04-28 09:00:00,2364,entry,order 44 (market buy @ 1.33286) filled at 1.33291 size 0.33 SL=1.33008 TP=1.33857,GBPUSD
+2025-04-28 14:00:00,2369,exit,position 44 closed at 1.33852 (take_profit),GBPUSD
+2025-05-02 12:00:00,2463,entry,order 45 (market sell @ 1.32934) filled at 1.32929 size 0.33 SL=1.33215 TP=1.32358,GBPUSD
+2025-05-02 13:00:00,2464,exit,position 45 closed at 1.3322 (stop_loss),GBPUSD
+2025-05-02 14:00:00,2465,entry,order 46 (market buy @ 1.33195) filled at 1.332 size 0.28 SL=1.32865 TP=1.33871,GBPUSD
+2025-05-02 15:00:00,2466,exit,position 46 closed at 1.3286 (stop_loss),GBPUSD
+2025-05-02 17:00:00,2468,entry,order 47 (market sell @ 1.32833) filled at 1.32828 size 0.26 SL=1.33188 TP=1.32108,GBPUSD
+2025-05-05 11:00:00,2486,exit,position 47 closed at 1.33193 (stop_loss),GBPUSD
+2025-05-05 18:00:00,2493,entry,order 48 (market sell @ 1.32774) filled at 1.32769 size 0.33 SL=1.3305 TP=1.32206,GBPUSD
+2025-05-06 04:00:00,2503,exit,position 48 closed at 1.33055 (stop_loss),GBPUSD
+2025-05-07 13:00:00,2536,entry,order 49 (market buy @ 1.33664) filled at 1.33669 size 0.32 SL=1.33381 TP=1.34244,GBPUSD
+2025-05-07 15:00:00,2538,exit,position 49 closed at 1.33376 (stop_loss),GBPUSD
+2025-05-12 08:00:00,2603,entry,order 50 (market sell @ 1.31687) filled at 1.31682 size 0.23 SL=1.32073 TP=1.309,GBPUSD
+2025-05-12 13:00:00,2608,exit,position 50 closed at 1.32078 (stop_loss),GBPUSD
+2025-05-14 19:00:00,2662,entry,order 51 (market sell @ 1.32645) filled at 1.3264 size 0.3 SL=1.32945 TP=1.32031,GBPUSD
+2025-05-15 06:00:00,2673,exit,position 51 closed at 1.3295 (stop_loss),GBPUSD
+2025-05-15 11:00:00,2678,entry,order 52 (market buy @ 1.32901) filled at 1.32906 size 0.31 SL=1.3262 TP=1.33478,GBPUSD
+2025-05-16 14:00:00,2705,exit,position 52 closed at 1.32615 (stop_loss),GBPUSD
+2025-05-19 01:00:00,2716,entry,order 53 (market buy @ 1.33122) filled at 1.33127 size 0.35 SL=1.32877 TP=1.33627,GBPUSD
+2025-05-19 07:00:00,2722,exit,position 53 closed at 1.33622 (take_profit),GBPUSD
+2025-05-22 19:00:00,2806,entry,order 54 (market buy @ 1.34224) filled at 1.34229 size 0.32 SL=1.33949 TP=1.34789,GBPUSD
+2025-05-23 07:00:00,2818,exit,position 54 closed at 1.34784 (take_profit),GBPUSD
+2025-05-29 13:00:00,2920,entry,order 55 (market buy @ 1.35011) filled at 1.35016 size 0.3 SL=1.34715 TP=1.35618,GBPUSD
+2025-05-30 02:00:00,2933,exit,position 55 closed at 1.3471 (stop_loss),GBPUSD
+2025-06-02 02:00:00,2957,entry,order 56 (market buy @ 1.34891) filled at 1.34896 size 0.33 SL=1.3462 TP=1.35448,GBPUSD
+2025-06-02 07:00:00,2962,exit,position 56 closed at 1.35443 (take_profit),GBPUSD
+2025-06-04 00:00:00,3003,entry,order 57 (market buy @ 1.35304) filled at 1.35309 size 0.44 SL=1.35097 TP=1.35734,GBPUSD
+2025-06-04 05:00:00,3008,exit,position 57 closed at 1.35092 (stop_loss),GBPUSD
+2025-06-04 08:00:00,3011,entry,order 58 (market buy @ 1.35282) filled at 1.35287 size 0.38 SL=1.35047 TP=1.35766,GBPUSD
+2025-06-04 14:00:00,3017,exit,position 58 closed at 1.35761 (take_profit),GBPUSD
+2025-06-09 04:00:00,3079,entry,order 59 (market buy @ 1.35512) filled at 1.35517 size 0.41 SL=1.3529 TP=1.3597,GBPUSD
+2025-06-09 13:00:00,3088,exit,position 59 closed at 1.35285 (stop_loss),GBPUSD
+2025-06-13 17:00:00,3188,entry,order 60 (market buy @ 1.35941) filled at 1.35946 size 0.26 SL=1.35594 TP=1.3665,GBPUSD
+2025-06-13 18:00:00,3189,exit,position 60 closed at 1.35589 (stop_loss),GBPUSD
+2025-06-15 22:00:00,3193,entry,order 61 (market sell @ 1.35469) filled at 1.35464 size 0.26 SL=1.35814 TP=1.34763,GBPUSD
+2025-06-16 06:00:00,3201,exit,position 61 closed at 1.35819 (stop_loss),GBPUSD
+2025-06-16 07:00:00,3202,entry,order 62 (market buy @ 1.35852) filled at 1.35857 size 0.29 SL=1.35541 TP=1.3649,GBPUSD
+2025-06-17 07:00:00,3226,exit,position 62 closed at 1.35536 (stop_loss),GBPUSD
+2025-06-20 20:00:00,3311,entry,order 63 (market sell @ 1.34457) filled at 1.34452 size 0.33 SL=1.34723 TP=1.33909,GBPUSD
+2025-06-22 21:00:00,3312,exit,position 63 closed at 1.3391 (take_profit),GBPUSD
+2025-06-23 16:00:00,3331,entry,order 64 (market buy @ 1.34894) filled at 1.34899 size 0.23 SL=1.34497 TP=1.35703,GBPUSD
+2025-06-24 04:00:00,3343,exit,position 64 closed at 1.35698 (take_profit),GBPUSD
+2025-06-30 06:00:00,3441,entry,order 65 (market buy @ 1.3728) filled at 1.37285 size 0.35 SL=1.37021 TP=1.37814,GBPUSD
+2025-06-30 07:00:00,3442,exit,position 65 closed at 1.37016 (stop_loss),GBPUSD
+2025-06-30 20:00:00,3455,entry,order 66 (market buy @ 1.3725) filled at 1.37255 size 0.33 SL=1.36973 TP=1.37819,GBPUSD
+2025-07-01 08:00:00,3467,exit,position 66 closed at 1.37814 (take_profit),GBPUSD
+2025-07-01 21:00:00,3480,entry,order 67 (market buy @ 1.37432) filled at 1.37437 size 0.38 SL=1.37186 TP=1.37939,GBPUSD
+2025-07-02 07:00:00,3490,exit,position 67 closed at 1.37181 (stop_loss),GBPUSD
+2025-07-04 00:00:00,3531,entry,order 68 (market buy @ 1.3665) filled at 1.36655 size 0.33 SL=1.36375 TP=1.37215,GBPUSD
+2025-07-04 12:00:00,3543,exit,position 68 closed at 1.3637 (stop_loss),GBPUSD
+2025-07-04 13:00:00,3544,entry,order 69 (market sell @ 1.36348) filled at 1.36343 size 0.39 SL=1.36579 TP=1.35872,GBPUSD
+2025-07-07 08:00:00,3563,exit,position 69 closed at 1.35877 (take_profit),GBPUSD
+2025-07-08 10:00:00,3589,entry,order 70 (market sell @ 1.35953) filled at 1.35948 size 0.36 SL=1.36209 TP=1.35426,GBPUSD
+2025-07-08 13:00:00,3592,exit,position 70 closed at 1.35431 (take_profit),GBPUSD
+2025-07-09 11:00:00,3614,entry,order 71 (market sell @ 1.35826) filled at 1.35821 size 0.34 SL=1.36105 TP=1.35254,GBPUSD
+2025-07-09 12:00:00,3615,exit,position 71 closed at 1.3611 (stop_loss),GBPUSD
+2025-07-09 16:00:00,3619,entry,order 72 (market sell @ 1.3583) filled at 1.35825 size 0.3 SL=1.36145 TP=1.35185,GBPUSD
+2025-07-10 06:00:00,3633,exit,position 72 closed at 1.3615 (stop_loss),GBPUSD
+2025-07-10 13:00:00,3640,entry,order 73 (market sell @ 1.35599) filled at 1.35594 size 0.4 SL=1.35831 TP=1.35119,GBPUSD
+2025-07-10 20:00:00,3647,exit,position 73 closed at 1.35836 (stop_loss),GBPUSD
+2025-07-17 03:00:00,3750,entry,order 74 (market sell @ 1.33877) filled at 1.33872 size 0.33 SL=1.34155 TP=1.33305,GBPUSD
+2025-07-17 15:00:00,3762,exit,position 74 closed at 1.3416 (stop_loss),GBPUSD
+2025-07-18 20:00:00,3791,entry,order 75 (market sell @ 1.3413) filled at 1.34125 size 0.42 SL=1.34345 TP=1.33685,GBPUSD
+2025-07-21 06:00:00,3801,exit,position 75 closed at 1.3435 (stop_loss),GBPUSD
+2025-07-30 13:00:00,3976,entry,order 76 (market sell @ 1.3309) filled at 1.33085 size 0.32 SL=1.33373 TP=1.32508,GBPUSD
+2025-07-30 18:00:00,3981,exit,position 76 closed at 1.32513 (take_profit),GBPUSD
+2025-08-05 08:00:00,4067,entry,order 77 (market sell @ 1.32723) filled at 1.32718 size 0.33 SL=1.32997 TP=1.32159,GBPUSD
+2025-08-05 15:00:00,4074,exit,position 77 closed at 1.33002 (stop_loss),GBPUSD
+2025-08-12 08:00:00,4187,entry,order 78 (market buy @ 1.34584) filled at 1.34589 size 0.44 SL=1.34377 TP=1.35013,GBPUSD
+2025-08-12 12:00:00,4191,exit,position 78 closed at 1.35008 (take_profit),GBPUSD
+2025-08-15 08:00:00,4259,entry,order 79 (market buy @ 1.35545) filled at 1.3555 size 0.54 SL=1.35375 TP=1.359,GBPUSD
+2025-08-18 08:00:00,4283,exit,position 79 closed at 1.3537 (stop_loss),GBPUSD
+2025-08-22 15:00:00,4386,entry,order 80 (market buy @ 1.3524) filled at 1.35245 size 0.34 SL=1.34971 TP=1.35793,GBPUSD
+2025-08-25 00:00:00,4395,exit,position 80 closed at 1.34966 (stop_loss),GBPUSD
+2025-08-26 13:00:00,4432,entry,order 81 (market buy @ 1.34781) filled at 1.34786 size 0.38 SL=1.34543 TP=1.35273,GBPUSD
+2025-08-27 04:00:00,4447,exit,position 81 closed at 1.34538 (stop_loss),GBPUSD
+2025-08-27 17:00:00,4460,entry,order 82 (market buy @ 1.34957) filled at 1.34962 size 0.38 SL=1.34724 TP=1.35438,GBPUSD
+2025-08-29 08:00:00,4499,exit,position 82 closed at 1.34719 (stop_loss),GBPUSD
+2025-08-29 18:00:00,4509,entry,order 83 (market buy @ 1.35029) filled at 1.35034 size 0.4 SL=1.34809 TP=1.35485,GBPUSD
+2025-09-01 14:00:00,4529,exit,position 83 closed at 1.3548 (take_profit),GBPUSD
+2025-09-04 18:00:00,4605,entry,order 84 (market sell @ 1.34214) filled at 1.34209 size 0.34 SL=1.34476 TP=1.33675,GBPUSD
+2025-09-05 00:00:00,4611,exit,position 84 closed at 1.34481 (stop_loss),GBPUSD
+2025-09-10 14:00:00,4697,entry,order 85 (market buy @ 1.35547) filled at 1.35552 size 0.35 SL=1.35288 TP=1.3608,GBPUSD
+2025-09-10 17:00:00,4700,exit,position 85 closed at 1.35283 (stop_loss),GBPUSD
+2025-09-11 14:00:00,4721,entry,order 86 (market buy @ 1.35521) filled at 1.35526 size 0.36 SL=1.35272 TP=1.36034,GBPUSD
+2025-09-12 12:00:00,4743,exit,position 86 closed at 1.35267 (stop_loss),GBPUSD
+2025-09-12 18:00:00,4749,entry,order 87 (market buy @ 1.35595) filled at 1.356 size 0.37 SL=1.35358 TP=1.36084,GBPUSD
+2025-09-14 21:00:00,4752,exit,position 87 closed at 1.35353 (stop_loss),GBPUSD
+2025-09-24 04:00:00,4927,entry,order 88 (market sell @ 1.35065) filled at 1.3506 size 0.46 SL=1.35251 TP=1.34678,GBPUSD
+2025-09-24 10:00:00,4933,exit,position 88 closed at 1.34683 (take_profit),GBPUSD
+2025-10-02 14:00:00,5081,entry,order 89 (market sell @ 1.34301) filled at 1.34296 size 0.36 SL=1.34544 TP=1.338,GBPUSD
+2025-10-03 07:00:00,5098,exit,position 89 closed at 1.34549 (stop_loss),GBPUSD
+2025-10-06 00:00:00,5115,entry,order 90 (market sell @ 1.34317) filled at 1.34312 size 0.34 SL=1.34572 TP=1.33793,GBPUSD
+2025-10-06 02:00:00,5117,exit,position 90 closed at 1.34577 (stop_loss),GBPUSD
+2025-10-06 15:00:00,5130,entry,order 91 (market buy @ 1.34797) filled at 1.34802 size 0.32 SL=1.3453 TP=1.35345,GBPUSD
+2025-10-07 06:00:00,5145,exit,position 91 closed at 1.34525 (stop_loss),GBPUSD
+2025-10-07 08:00:00,5147,entry,order 92 (market sell @ 1.34367) filled at 1.34362 size 0.43 SL=1.34564 TP=1.33958,GBPUSD
+2025-10-07 11:00:00,5150,exit,position 92 closed at 1.33963 (take_profit),GBPUSD
+2025-10-09 07:00:00,5194,entry,order 93 (market sell @ 1.33639) filled at 1.33634 size 0.38 SL=1.33868 TP=1.33166,GBPUSD
+2025-10-09 09:00:00,5196,exit,position 93 closed at 1.33873 (stop_loss),GBPUSD
+2025-10-13 15:00:00,5250,entry,order 94 (market sell @ 1.33265) filled at 1.3326 size 0.32 SL=1.33534 TP=1.32712,GBPUSD
+2025-10-14 07:00:00,5266,exit,position 94 closed at 1.32717 (take_profit),GBPUSD
+2025-10-20 02:00:00,5357,entry,order 95 (market buy @ 1.34323) filled at 1.34328 size 0.38 SL=1.34091 TP=1.34803,GBPUSD
+2025-10-20 07:00:00,5362,exit,position 95 closed at 1.34086 (stop_loss),GBPUSD
+2025-10-24 15:00:00,5466,entry,order 96 (market sell @ 1.32999) filled at 1.32994 size 0.3 SL=1.33293 TP=1.32396,GBPUSD
+2025-10-27 01:00:00,5476,exit,position 96 closed at 1.33298 (stop_loss),GBPUSD
+2025-10-28 10:00:00,5509,entry,order 97 (market sell @ 1.33169) filled at 1.33164 size 0.39 SL=1.33388 TP=1.32717,GBPUSD
+2025-10-28 13:00:00,5512,exit,position 97 closed at 1.32722 (take_profit),GBPUSD
+2025-11-03 08:00:00,5602,entry,order 98 (market sell @ 1.31377) filled at 1.31372 size 0.48 SL=1.31561 TP=1.30994,GBPUSD
+2025-11-03 17:00:00,5611,exit,position 98 closed at 1.31566 (stop_loss),GBPUSD
+2025-11-04 01:00:00,5619,entry,order 99 (market sell @ 1.31241) filled at 1.31236 size 0.45 SL=1.31436 TP=1.30836,GBPUSD
+2025-11-04 09:00:00,5627,exit,position 99 closed at 1.30841 (take_profit),GBPUSD
+2025-11-11 16:00:00,5754,entry,order 100 (market buy @ 1.31726) filled at 1.31731 size 0.34 SL=1.31462 TP=1.32268,GBPUSD
+2025-11-11 22:00:00,5760,exit,position 100 closed at 1.31457 (stop_loss),GBPUSD
+2025-11-11 23:00:00,5761,entry,order 101 (market sell @ 1.31502) filled at 1.31497 size 0.4 SL=1.31722 TP=1.31047,GBPUSD
+2025-11-12 13:00:00,5775,exit,position 101 closed at 1.31052 (take_profit),GBPUSD
+2025-11-13 09:00:00,5795,entry,order 102 (market buy @ 1.31672) filled at 1.31677 size 0.37 SL=1.31432 TP=1.32166,GBPUSD
+2025-11-13 09:00:00,5795,exit,position 102 closed at 1.31427 (stop_loss),GBPUSD
+2025-11-14 14:00:00,5824,entry,order 103 (market buy @ 1.31671) filled at 1.31676 size 0.23 SL=1.31288 TP=1.32451,GBPUSD
+2025-11-14 15:00:00,5825,exit,position 103 closed at 1.31283 (stop_loss),GBPUSD
+2025-11-14 16:00:00,5826,entry,order 104 (market sell @ 1.3139) filled at 1.31385 size 0.22 SL=1.31786 TP=1.30583,GBPUSD
+2025-11-17 08:00:00,5842,exit,position 104 closed at 1.31791 (stop_loss),GBPUSD
+2025-11-17 09:00:00,5843,entry,order 105 (market buy @ 1.31644) filled at 1.31649 size 0.32 SL=1.31376 TP=1.32195,GBPUSD
+2025-11-18 11:00:00,5869,exit,position 105 closed at 1.31371 (stop_loss),GBPUSD
+2025-11-20 22:00:00,5928,entry,order 106 (market sell @ 1.30715) filled at 1.3071 size 0.31 SL=1.3099 TP=1.30151,GBPUSD
+2025-11-21 08:00:00,5938,exit,position 106 closed at 1.30995 (stop_loss),GBPUSD
+2025-11-21 11:00:00,5941,entry,order 107 (market sell @ 1.30643) filled at 1.30638 size 0.33 SL=1.30905 TP=1.30103,GBPUSD
+2025-11-21 13:00:00,5943,exit,position 107 closed at 1.3091 (stop_loss),GBPUSD
+2025-11-28 17:00:00,6067,entry,order 108 (market buy @ 1.32355) filled at 1.3236 size 0.34 SL=1.32108 TP=1.32865,GBPUSD
+2025-12-01 06:00:00,6080,exit,position 108 closed at 1.32103 (stop_loss),GBPUSD
+2025-12-01 13:00:00,6087,entry,order 109 (market buy @ 1.32668) filled at 1.32673 size 0.33 SL=1.32412 TP=1.33195,GBPUSD
+2025-12-01 15:00:00,6089,exit,position 109 closed at 1.32407 (stop_loss),GBPUSD
+2025-12-03 01:00:00,6123,entry,order 110 (market buy @ 1.32213) filled at 1.32218 size 0.42 SL=1.32015 TP=1.32624,GBPUSD
+2025-12-03 08:00:00,6130,exit,position 110 closed at 1.32619 (take_profit),GBPUSD
+2025-12-05 07:00:00,6177,entry,order 111 (market buy @ 1.33483) filled at 1.33488 size 0.49 SL=1.33311 TP=1.33842,GBPUSD
+2025-12-05 11:00:00,6181,exit,position 111 closed at 1.33306 (stop_loss),GBPUSD
+2025-12-09 04:00:00,6222,entry,order 112 (market buy @ 1.33279) filled at 1.33284 size 0.52 SL=1.33119 TP=1.33614,GBPUSD
+2025-12-09 13:00:00,6231,exit,position 112 closed at 1.33114 (stop_loss),GBPUSD
+2025-12-10 09:00:00,6251,entry,order 113 (market buy @ 1.33181) filled at 1.33186 size 0.54 SL=1.33029 TP=1.33501,GBPUSD
+2025-12-10 11:00:00,6253,exit,position 113 closed at 1.33024 (stop_loss),GBPUSD
+2025-12-15 11:00:00,6325,entry,order 114 (market buy @ 1.33794) filled at 1.33799 size 0.42 SL=1.33599 TP=1.34199,GBPUSD
+2025-12-15 18:00:00,6332,exit,position 114 closed at 1.33594 (stop_loss),GBPUSD
+2025-12-16 00:00:00,6338,entry,order 115 (market buy @ 1.33786) filled at 1.33791 size 0.44 SL=1.33603 TP=1.34168,GBPUSD
+2025-12-16 06:00:00,6344,exit,position 115 closed at 1.33598 (stop_loss),GBPUSD
+2025-12-16 09:00:00,6347,entry,order 116 (market buy @ 1.33928) filled at 1.33933 size 0.44 SL=1.33747 TP=1.34305,GBPUSD
+2025-12-16 11:00:00,6349,exit,position 116 closed at 1.343 (take_profit),GBPUSD
+2025-12-18 14:00:00,6400,entry,order 117 (market buy @ 1.34272) filled at 1.34277 size 0.3 SL=1.34004 TP=1.34824,GBPUSD
+2025-12-18 15:00:00,6401,exit,position 117 closed at 1.33999 (stop_loss),GBPUSD
+2025-12-19 20:00:00,6430,entry,order 118 (market buy @ 1.33898) filled at 1.33903 size 0.38 SL=1.33688 TP=1.34334,GBPUSD
+2025-12-21 22:00:00,6432,exit,position 118 closed at 1.33683 (stop_loss),GBPUSD
+2025-12-26 01:00:00,6507,entry,order 119 (market buy @ 1.35099) filled at 1.35104 size 0.45 SL=1.34923 TP=1.35466,GBPUSD
+2025-12-26 05:00:00,6511,exit,position 119 closed at 1.34918 (stop_loss),GBPUSD
+2025-12-26 15:00:00,6521,entry,order 120 (market buy @ 1.3515) filled at 1.35155 size 0.39 SL=1.3495 TP=1.35566,GBPUSD
+2025-12-26 16:00:00,6522,exit,position 120 closed at 1.34945 (stop_loss),GBPUSD
+2025-12-29 01:00:00,6531,entry,order 121 (market buy @ 1.3507) filled at 1.35075 size 0.38 SL=1.34864 TP=1.35497,GBPUSD
+2025-12-29 05:00:00,6535,exit,position 121 closed at 1.34859 (stop_loss),GBPUSD
+2025-12-29 21:00:00,6551,entry,order 122 (market buy @ 1.35046) filled at 1.35051 size 0.33 SL=1.34808 TP=1.35537,GBPUSD
+2025-12-30 14:00:00,6568,exit,position 122 closed at 1.34803 (stop_loss),GBPUSD
+2026-01-01 22:00:00,6600,entry,order 123 (market buy @ 1.34562) filled at 1.34567 size 0.31 SL=1.34315 TP=1.35072,GBPUSD
+2026-01-05 02:00:00,6628,exit,position 123 closed at 1.3431 (stop_loss),GBPUSD
+2026-01-13 16:00:00,6786,entry,order 124 (market sell @ 1.34413) filled at 1.34408 size 0.33 SL=1.34642 TP=1.33941,GBPUSD
+2026-01-15 13:00:00,6831,exit,position 124 closed at 1.33946 (take_profit),GBPUSD
+2026-01-16 16:00:00,6858,entry,order 125 (market sell @ 1.33779) filled at 1.33774 size 0.38 SL=1.33982 TP=1.33358,GBPUSD
+2026-01-18 22:00:00,6864,exit,position 125 closed at 1.33363 (take_profit),GBPUSD
+2026-01-21 02:00:00,6916,entry,order 126 (market buy @ 1.34523) filled at 1.34528 size 0.34 SL=1.34291 TP=1.35002,GBPUSD
+2026-01-21 07:00:00,6921,exit,position 126 closed at 1.34286 (stop_loss),GBPUSD
+2026-01-22 10:00:00,6948,entry,order 127 (market buy @ 1.34436) filled at 1.34441 size 0.33 SL=1.34202 TP=1.34918,GBPUSD
+2026-01-22 11:00:00,6949,exit,position 127 closed at 1.34197 (stop_loss),GBPUSD
+2026-01-22 13:00:00,6951,entry,order 128 (market sell @ 1.34245) filled at 1.3424 size 0.28 SL=1.34524 TP=1.33672,GBPUSD
+2026-01-22 14:00:00,6952,exit,position 128 closed at 1.34529 (stop_loss),GBPUSD
+2026-01-22 15:00:00,6953,entry,order 129 (market buy @ 1.34463) filled at 1.34468 size 0.25 SL=1.3416 TP=1.35083,GBPUSD
+2026-01-23 07:00:00,6969,exit,position 129 closed at 1.35078 (take_profit),GBPUSD
+2026-02-03 06:00:00,7136,entry,order 130 (market buy @ 1.36891) filled at 1.36896 size 0.3 SL=1.36634 TP=1.3742,GBPUSD
+2026-02-03 10:00:00,7140,exit,position 130 closed at 1.36629 (stop_loss),GBPUSD
+2026-02-03 11:00:00,7141,entry,order 131 (market sell @ 1.3655) filled at 1.36545 size 0.28 SL=1.36823 TP=1.3599,GBPUSD
+2026-02-03 12:00:00,7142,exit,position 131 closed at 1.36828 (stop_loss),GBPUSD
+2026-02-03 16:00:00,7146,entry,order 132 (market buy @ 1.3703) filled at 1.37035 size 0.24 SL=1.36716 TP=1.37674,GBPUSD
+2026-02-04 15:00:00,7169,exit,position 132 closed at 1.36711 (stop_loss),GBPUSD
+2026-02-04 16:00:00,7170,entry,order 133 (market sell @ 1.36638) filled at 1.36633 size 0.26 SL=1.36931 TP=1.36038,GBPUSD
+2026-02-05 08:00:00,7186,exit,position 133 closed at 1.36043 (take_profit),GBPUSD
+2026-02-11 07:00:00,7281,entry,order 134 (market buy @ 1.36699) filled at 1.36704 size 0.36 SL=1.36487 TP=1.37138,GBPUSD
+2026-02-11 13:00:00,7287,exit,position 134 closed at 1.36482 (stop_loss),GBPUSD
+2026-02-11 16:00:00,7290,entry,order 135 (market sell @ 1.36331) filled at 1.36326 size 0.23 SL=1.36667 TP=1.35644,GBPUSD
+2026-02-11 17:00:00,7291,exit,position 135 closed at 1.36672 (stop_loss),GBPUSD
+2026-02-12 15:00:00,7313,entry,order 136 (market buy @ 1.3664) filled at 1.36645 size 0.27 SL=1.36359 TP=1.37216,GBPUSD
+2026-02-12 16:00:00,7314,exit,position 136 closed at 1.36354 (stop_loss),GBPUSD
+2026-02-12 18:00:00,7316,entry,order 137 (market sell @ 1.36185) filled at 1.3618 size 0.25 SL=1.36487 TP=1.35566,GBPUSD
+2026-02-13 17:00:00,7339,exit,position 137 closed at 1.36492 (stop_loss),GBPUSD
+2026-02-16 16:00:00,7362,entry,order 138 (market sell @ 1.36325) filled at 1.3632 size 0.37 SL=1.36525 TP=1.3591,GBPUSD
+2026-02-17 07:00:00,7377,exit,position 138 closed at 1.35915 (take_profit),GBPUSD
+2026-02-18 14:00:00,7408,entry,order 139 (market sell @ 1.35518) filled at 1.35513 size 0.36 SL=1.35731 TP=1.35078,GBPUSD
+2026-02-18 18:00:00,7412,exit,position 139 closed at 1.35083 (take_profit),GBPUSD
+2026-02-23 19:00:00,7485,entry,order 140 (market sell @ 1.3497) filled at 1.34965 size 0.27 SL=1.35254 TP=1.34386,GBPUSD
+2026-02-24 16:00:00,7506,exit,position 140 closed at 1.35259 (stop_loss),GBPUSD
+2026-02-26 11:00:00,7549,entry,order 141 (market sell @ 1.35351) filled at 1.35346 size 0.37 SL=1.35555 TP=1.34928,GBPUSD
+2026-02-26 13:00:00,7551,exit,position 141 closed at 1.3556 (stop_loss),GBPUSD
+2026-03-05 05:00:00,7663,entry,order 142 (market sell @ 1.33353) filled at 1.33348 size 0.24 SL=1.33674 TP=1.32696,GBPUSD
+2026-03-05 09:00:00,7667,exit,position 142 closed at 1.33679 (stop_loss),GBPUSD
+2026-03-06 11:00:00,7693,entry,order 143 (market sell @ 1.33401) filled at 1.33396 size 0.24 SL=1.33709 TP=1.3277,GBPUSD
+2026-03-06 13:00:00,7695,exit,position 143 closed at 1.33714 (stop_loss),GBPUSD
+2026-03-09 00:00:00,7707,entry,order 144 (market sell @ 1.33045) filled at 1.3304 size 0.17 SL=1.33482 TP=1.32156,GBPUSD
+2026-03-09 08:00:00,7715,exit,position 144 closed at 1.33487 (stop_loss),GBPUSD
+2026-03-11 03:00:00,7758,entry,order 145 (market buy @ 1.34458) filled at 1.34463 size 0.25 SL=1.34166 TP=1.35058,GBPUSD
+2026-03-11 08:00:00,7763,exit,position 145 closed at 1.34161 (stop_loss),GBPUSD
+2026-03-11 11:00:00,7766,entry,order 146 (market buy @ 1.34449) filled at 1.34454 size 0.24 SL=1.34149 TP=1.35064,GBPUSD
+2026-03-11 12:00:00,7767,exit,position 146 closed at 1.34144 (stop_loss),GBPUSD
+2026-03-18 14:00:00,7889,entry,order 147 (market sell @ 1.33251) filled at 1.33246 size 0.28 SL=1.33512 TP=1.32713,GBPUSD
+2026-03-18 20:00:00,7895,exit,position 147 closed at 1.32718 (take_profit),GBPUSD
+2026-03-19 14:00:00,7913,entry,order 148 (market buy @ 1.33502) filled at 1.33507 size 0.2 SL=1.33135 TP=1.34251,GBPUSD
+2026-03-19 19:00:00,7918,exit,position 148 closed at 1.34246 (take_profit),GBPUSD
+2026-03-20 15:00:00,7938,entry,order 149 (market sell @ 1.33078) filled at 1.33073 size 0.2 SL=1.33443 TP=1.32333,GBPUSD
+2026-03-20 15:00:00,7938,exit,position 149 closed at 1.33448 (stop_loss),GBPUSD
+2026-03-23 13:00:00,7960,entry,order 150 (market buy @ 1.34289) filled at 1.34294 size 0.12 SL=1.33676 TP=1.3553,GBPUSD
+2026-03-24 13:00:00,7984,exit,position 150 closed at 1.33671 (stop_loss),GBPUSD
+2026-03-24 22:00:00,7993,entry,order 151 (market buy @ 1.34109) filled at 1.34114 size 0.17 SL=1.33684 TP=1.34974,GBPUSD
+2026-03-25 14:00:00,8009,exit,position 151 closed at 1.33679 (stop_loss),GBPUSD
+2026-03-31 16:00:00,8107,entry,order 152 (market sell @ 1.31841) filled at 1.31836 size 0.18 SL=1.32233 TP=1.31041,GBPUSD
+2026-03-31 16:00:00,8107,exit,position 152 closed at 1.32238 (stop_loss),GBPUSD
+2026-04-02 03:00:00,8142,entry,order 153 (market sell @ 1.3245) filled at 1.32445 size 0.2 SL=1.32811 TP=1.31714,GBPUSD
+2026-04-07 08:00:00,8219,exit,position 153 closed at 1.32816 (stop_loss),GBPUSD
+2026-04-09 10:00:00,8269,entry,order 154 (market buy @ 1.34025) filled at 1.3403 size 0.26 SL=1.33753 TP=1.34583,GBPUSD
+2026-04-10 12:00:00,8295,exit,position 154 closed at 1.34578 (take_profit),GBPUSD
+2026-04-13 13:00:00,8320,entry,order 155 (market buy @ 1.34356) filled at 1.34361 size 0.3 SL=1.34118 TP=1.34847,GBPUSD
+2026-04-13 17:00:00,8324,exit,position 155 closed at 1.34842 (take_profit),GBPUSD
+2026-04-17 13:00:00,8416,entry,order 156 (market buy @ 1.35829) filled at 1.35834 size 0.31 SL=1.35593 TP=1.36317,GBPUSD
+2026-04-17 15:00:00,8418,exit,position 156 closed at 1.35588 (stop_loss),GBPUSD
+2026-04-20 14:00:00,8441,entry,order 157 (market buy @ 1.35322) filled at 1.35327 size 0.29 SL=1.35072 TP=1.35837,GBPUSD
+2026-04-20 14:00:00,8441,exit,position 157 closed at 1.35067 (stop_loss),GBPUSD
+2026-04-22 06:00:00,8481,entry,order 158 (market buy @ 1.35243) filled at 1.35248 size 0.29 SL=1.34991 TP=1.35763,GBPUSD
+2026-04-22 11:00:00,8486,exit,position 158 closed at 1.34986 (stop_loss),GBPUSD
+2026-04-22 14:00:00,8489,entry,order 159 (market buy @ 1.35177) filled at 1.35182 size 0.28 SL=1.34919 TP=1.35707,GBPUSD
+2026-04-23 00:00:00,8499,exit,position 159 closed at 1.34914 (stop_loss),GBPUSD
+2026-04-24 12:00:00,8535,entry,order 160 (market buy @ 1.34948) filled at 1.34953 size 0.36 SL=1.3475 TP=1.35358,GBPUSD
+2026-04-24 20:00:00,8543,exit,position 160 closed at 1.35353 (take_profit),GBPUSD
+2026-04-28 23:00:00,8594,entry,order 161 (market buy @ 1.35207) filled at 1.35212 size 0.4 SL=1.35028 TP=1.3558,GBPUSD
+2026-04-29 05:00:00,8600,exit,position 161 closed at 1.35023 (stop_loss),GBPUSD
+2026-04-29 06:00:00,8601,entry,order 162 (market sell @ 1.35041) filled at 1.35036 size 0.46 SL=1.35196 TP=1.34715,GBPUSD
+2026-04-29 14:00:00,8609,exit,position 162 closed at 1.3472 (take_profit),GBPUSD
+2026-04-30 11:00:00,8630,entry,order 163 (market buy @ 1.35284) filled at 1.35289 size 0.28 SL=1.35026 TP=1.35815,GBPUSD
+2026-04-30 12:00:00,8631,exit,position 163 closed at 1.35021 (stop_loss),GBPUSD
+2026-05-05 14:00:00,8705,entry,order 164 (market buy @ 1.35524) filled at 1.35529 size 0.34 SL=1.35309 TP=1.3597,GBPUSD
+2026-05-06 07:00:00,8722,exit,position 164 closed at 1.35965 (take_profit),GBPUSD
+2026-05-08 09:00:00,8772,entry,order 165 (market buy @ 1.3613) filled at 1.36135 size 0.32 SL=1.35901 TP=1.36603,GBPUSD
+2026-05-10 21:00:00,8784,exit,position 165 closed at 1.35486 (stop_loss),GBPUSD
+2026-05-11 12:00:00,8799,entry,order 166 (market buy @ 1.36068) filled at 1.36073 size 0.3 SL=1.3583 TP=1.3656,GBPUSD
+2026-05-12 01:00:00,8812,exit,position 166 closed at 1.35825 (stop_loss),GBPUSD
+2026-05-14 06:00:00,8865,entry,order 167 (market sell @ 1.3516) filled at 1.35155 size 0.41 SL=1.35334 TP=1.34798,GBPUSD
+2026-05-14 15:00:00,8874,exit,position 167 closed at 1.34803 (take_profit),GBPUSD
+2026-05-19 16:00:00,8947,entry,order 168 (market sell @ 1.33985) filled at 1.3398 size 0.28 SL=1.3424 TP=1.33461,GBPUSD
+2026-05-20 14:00:00,8969,exit,position 168 closed at 1.34245 (stop_loss),GBPUSD
+2026-05-21 14:00:00,8993,entry,order 169 (market sell @ 1.34062) filled at 1.34057 size 0.28 SL=1.34321 TP=1.33529,GBPUSD
+2026-05-21 17:00:00,8996,exit,position 169 closed at 1.34326 (stop_loss),GBPUSD
+2026-05-22 11:00:00,9014,entry,order 170 (market sell @ 1.34229) filled at 1.34224 size 0.37 SL=1.34419 TP=1.33834,GBPUSD
+2026-05-22 13:00:00,9016,exit,position 170 closed at 1.34424 (stop_loss),GBPUSD
+2026-05-29 10:00:00,9133,entry,order 171 (market sell @ 1.3417) filled at 1.34165 size 0.4 SL=1.34344 TP=1.33807,GBPUSD
+2026-05-29 12:00:00,9135,exit,position 171 closed at 1.34349 (stop_loss),GBPUSD
+2026-06-01 14:00:00,9161,entry,order 172 (market sell @ 1.34137) filled at 1.34132 size 0.31 SL=1.34358 TP=1.3368,GBPUSD
+2026-06-01 14:00:00,9161,exit,position 172 closed at 1.34363 (stop_loss),GBPUSD
+2026-06-01 18:00:00,9165,entry,order 173 (market buy @ 1.3464) filled at 1.34645 size 0.27 SL=1.34389 TP=1.35158,GBPUSD
+2026-06-03 06:00:00,9201,exit,position 173 closed at 1.34384 (stop_loss),GBPUSD
+2026-06-04 12:00:00,9231,entry,order 174 (market buy @ 1.34582) filled at 1.34587 size 0.39 SL=1.34407 TP=1.34948,GBPUSD
+2026-06-04 14:00:00,9233,exit,position 174 closed at 1.34402 (stop_loss),GBPUSD
+2026-06-04 19:00:00,9238,entry,order 175 (market sell @ 1.34245) filled at 1.3424 size 0.4 SL=1.34413 TP=1.33893,GBPUSD
+2026-06-05 07:00:00,9250,exit,position 175 closed at 1.34418 (stop_loss),GBPUSD
+2026-06-05 08:00:00,9251,entry,order 176 (market buy @ 1.34449) filled at 1.34454 size 0.5 SL=1.34317 TP=1.34728,GBPUSD
+2026-06-05 10:00:00,9253,exit,position 176 closed at 1.34723 (take_profit),GBPUSD
+2026-06-05 14:00:00,9257,entry,order 177 (market sell @ 1.33978) filled at 1.33973 size 0.3 SL=1.34204 TP=1.33511,GBPUSD
+2026-06-05 16:00:00,9259,exit,position 177 closed at 1.33516 (take_profit),GBPUSD
+2026-06-10 21:00:00,9336,entry,order 178 (market sell @ 1.33667) filled at 1.33662 size 0.3 SL=1.33901 TP=1.33185,GBPUSD
+2026-06-11 01:00:00,9340,exit,position 178 closed at 1.33906 (stop_loss),GBPUSD
+2026-06-11 20:00:00,9359,entry,order 179 (market buy @ 1.3416) filled at 1.34165 size 0.21 SL=1.33834 TP=1.34827,GBPUSD
+2026-06-12 07:00:00,9370,exit,position 179 closed at 1.33829 (stop_loss),GBPUSD
+2026-06-16 15:00:00,9426,entry,order 180 (market buy @ 1.34269) filled at 1.34274 size 0.35 SL=1.34073 TP=1.34676,GBPUSD
+2026-06-17 11:00:00,9446,exit,position 180 closed at 1.34068 (stop_loss),GBPUSD
+2026-06-19 16:00:00,9499,entry,order 181 (market sell @ 1.32199) filled at 1.32194 size 0.25 SL=1.32469 TP=1.31644,GBPUSD
+2026-06-22 10:00:00,9517,exit,position 181 closed at 1.32474 (stop_loss),GBPUSD
+2026-06-23 08:00:00,9539,entry,order 182 (market sell @ 1.32261) filled at 1.32256 size 0.31 SL=1.32474 TP=1.3182,GBPUSD
+2026-06-23 18:00:00,9549,exit,position 182 closed at 1.31825 (take_profit),GBPUSD
+2026-06-25 12:00:00,9591,entry,order 183 (market sell @ 1.3155) filled at 1.31545 size 0.32 SL=1.31761 TP=1.31114,GBPUSD
+2026-06-25 12:00:00,9591,exit,position 183 closed at 1.31766 (stop_loss),GBPUSD
+2026-06-28 22:00:00,9625,entry,order 184 (market sell @ 1.32045) filled at 1.3204 size 0.3 SL=1.32271 TP=1.31579,GBPUSD
+2026-06-29 06:00:00,9633,exit,position 184 closed at 1.32276 (stop_loss),GBPUSD
+2026-06-30 09:00:00,9660,entry,order 185 (market sell @ 1.32302) filled at 1.32297 size 0.39 SL=1.32471 TP=1.31949,GBPUSD
+2026-06-30 14:00:00,9665,exit,position 185 closed at 1.32476 (stop_loss),GBPUSD
+2026-06-30 15:00:00,9666,entry,order 186 (market buy @ 1.32717) filled at 1.32722 size 0.28 SL=1.32481 TP=1.33204,GBPUSD
+2026-06-30 16:00:00,9667,exit,position 186 closed at 1.32476 (stop_loss),GBPUSD
+2026-07-01 04:00:00,9679,entry,order 187 (market sell @ 1.32352) filled at 1.32347 size 0.37 SL=1.32527 TP=1.31988,GBPUSD
+2026-07-01 08:00:00,9683,exit,position 187 closed at 1.32532 (stop_loss),GBPUSD
+2026-07-01 10:00:00,9685,entry,order 188 (market buy @ 1.32464) filled at 1.32469 size 0.36 SL=1.32287 TP=1.32833,GBPUSD
+2026-07-01 13:00:00,9688,exit,position 188 closed at 1.32282 (stop_loss),GBPUSD
+2026-07-01 14:00:00,9689,entry,order 189 (market buy @ 1.32632) filled at 1.32637 size 0.27 SL=1.32399 TP=1.33113,GBPUSD
+2026-07-02 06:00:00,9705,exit,position 189 closed at 1.33108 (take_profit),GBPUSD
+2026-07-06 16:00:00,9763,entry,order 190 (market buy @ 1.33675) filled at 1.3368 size 0.35 SL=1.3349 TP=1.3406,GBPUSD
+2026-07-07 19:00:00,9790,exit,position 190 closed at 1.33485 (stop_loss),GBPUSD
+2026-07-08 17:00:00,9812,entry,order 191 (market buy @ 1.33846) filled at 1.33851 size 0.26 SL=1.33599 TP=1.34356,GBPUSD
+2026-07-10 01:00:00,9844,exit,position 191 closed at 1.34351 (take_profit),GBPUSD
+2026-07-14 12:00:00,9903,entry,order 192 (market buy @ 1.33836) filled at 1.33841 size 0.35 SL=1.33647 TP=1.3423,GBPUSD
+2026-07-14 12:00:00,9903,exit,position 192 closed at 1.34225 (take_profit),GBPUSD
+2026-07-20 05:00:00,9992,entry,order 193 (market buy @ 1.34657) filled at 1.34662 size 0.42 SL=1.34499 TP=1.34988,GBPUSD
+2026-07-20 12:00:00,9999,exit,position 193 closed at 1.34494 (stop_loss),GBPUSD
+2026-07-23 09:00:00,10068,entry,order 194 (market sell @ 1.33683) filled at 1.33678 size 0.44 SL=1.33835 TP=1.33365,GBPUSD
+2026-07-23 12:00:00,10071,exit,position 194 closed at 1.3337 (take_profit),GBPUSD
+2026-07-24 19:00:00,10102,entry,order 195 (market sell @ 1.3325) filled at 1.33245 size 0.34 SL=1.33447 TP=1.32841,GBPUSD
+2026-07-26 22:00:00,10105,exit,position 195 closed at 1.33452 (stop_loss),GBPUSD
+2026-07-27 11:00:00,10118,entry,order 196 (market sell @ 1.33185) filled at 1.3318 size 0.37 SL=1.33367 TP=1.32805,GBPUSD
+2026-07-28 09:00:00,10140,exit,position 196 closed at 1.3281 (take_profit),GBPUSD
+2026-07-29 13:00:00,10168,entry,order 197 (market sell @ 1.3284) filled at 1.32835 size 0.44 SL=1.32993 TP=1.32519,GBPUSD
+2026-07-29 14:00:00,10169,exit,position 197 closed at 1.32998 (stop_loss),GBPUSD
+2026-07-29 19:00:00,10174,entry,order 198 (market buy @ 1.33649) filled at 1.33654 size 0.28 SL=1.33406 TP=1.34149,GBPUSD
+2026-07-30 06:00:00,10185,exit,position 198 closed at 1.33401 (stop_loss),GBPUSD
+2026-07-31 15:00:00,10218,entry,order 199 (market buy @ 1.3456) filled at 1.34565 size 0.22 SL=1.34251 TP=1.35193,GBPUSD
+2026-08-03 15:00:00,10242,exit,position 199 closed at 1.34246 (stop_loss),GBPUSD
+2026-08-04 12:00:00,10263,entry,order 200 (market buy @ 1.34462) filled at 1.34467 size 0.42 SL=1.34306 TP=1.34789,GBPUSD
+2026-08-05 11:00:00,10286,exit,position 200 closed at 1.34784 (take_profit),GBPUSD
+2026-08-06 13:00:00,10312,entry,order 201 (market buy @ 1.3469) filled at 1.34695 size 0.48 SL=1.34549 TP=1.34987,GBPUSD
+2026-08-06 15:00:00,10314,exit,position 201 closed at 1.34544 (stop_loss),GBPUSD
+2026-08-07 13:00:00,10336,entry,order 202 (market buy @ 1.34996) filled at 1.35001 size 0.37 SL=1.34817 TP=1.35368,GBPUSD
+2026-08-09 21:00:00,10344,exit,position 202 closed at 1.34812 (stop_loss),GBPUSD
+2026-08-11 16:00:00,10387,entry,order 203 (market buy @ 1.35148) filled at 1.35153 size 0.45 SL=1.35001 TP=1.35458,GBPUSD
+2026-08-11 17:00:00,10388,exit,position 203 closed at 1.34996 (stop_loss),GBPUSD
+2026-08-13 15:00:00,10434,entry,order 204 (market buy @ 1.35066) filled at 1.35071 size 0.37 SL=1.3489 TP=1.35434,GBPUSD
+2026-08-13 16:00:00,10435,exit,position 204 closed at 1.34885 (stop_loss),GBPUSD
+2026-08-14 05:00:00,10448,entry,order 205 (market buy @ 1.34968) filled at 1.34973 size 0.5 SL=1.34841 TP=1.35237,GBPUSD
+2026-08-14 08:00:00,10451,exit,position 205 closed at 1.35232 (take_profit),GBPUSD
+2026-08-19 05:00:00,10520,entry,order 206 (market buy @ 1.35415) filled at 1.3542 size 0.52 SL=1.35289 TP=1.35682,GBPUSD
+2026-08-19 12:00:00,10527,exit,position 206 closed at 1.35677 (take_profit),GBPUSD
+2026-08-25 10:00:00,10621,entry,order 207 (market buy @ 1.36421) filled at 1.36426 size 0.48 SL=1.36282 TP=1.36713,GBPUSD
+2026-08-25 11:00:00,10622,exit,position 207 closed at 1.36277 (stop_loss),GBPUSD
+2026-08-28 00:00:00,10683,entry,order 208 (market buy @ 1.35965) filled at 1.3597 size 0.5 SL=1.35833 TP=1.36244,GBPUSD
+2026-08-28 07:00:00,10690,exit,position 208 closed at 1.35828 (stop_loss),GBPUSD
+2026-09-01 03:00:00,10734,entry,order 209 (market sell @ 1.35456) filled at 1.35451 size 0.48 SL=1.35592 TP=1.3517,GBPUSD
+2026-09-01 16:00:00,10747,exit,position 209 closed at 1.35175 (take_profit),GBPUSD
+2026-09-04 14:00:00,10817,entry,order 210 (market sell @ 1.3505) filled at 1.35045 size 0.31 SL=1.35269 TP=1.34598,GBPUSD
+2026-09-07 06:00:00,10833,exit,position 210 closed at 1.35274 (stop_loss),GBPUSD
+2026-09-08 09:00:00,10860,entry,order 211 (market sell @ 1.35252) filled at 1.35247 size 0.49 SL=1.35387 TP=1.34968,GBPUSD
+2026-09-08 11:00:00,10862,exit,position 211 closed at 1.35392 (stop_loss),GBPUSD
+2026-09-08 13:00:00,10864,entry,order 212 (market buy @ 1.35542) filled at 1.35547 size 0.41 SL=1.3538 TP=1.3588,GBPUSD
+2026-09-08 16:00:00,10867,exit,position 212 closed at 1.35375 (stop_loss),GBPUSD
+2026-09-10 11:00:00,10910,entry,order 213 (market sell @ 1.35388) filled at 1.35383 size 0.44 SL=1.35535 TP=1.35079,GBPUSD
+2026-09-10 12:00:00,10911,exit,position 213 closed at 1.35084 (take_profit),GBPUSD
+2026-09-14 03:00:00,10950,entry,order 214 (market sell @ 1.3512) filled at 1.35115 size 0.41 SL=1.35281 TP=1.34783,GBPUSD
+2026-09-14 09:00:00,10956,exit,position 214 closed at 1.34788 (take_profit),GBPUSD
+2026-09-15 01:00:00,10972,entry,order 215 (market sell @ 1.34949) filled at 1.34944 size 0.43 SL=1.35106 TP=1.34621,GBPUSD
+2026-09-16 11:00:00,11006,exit,position 215 closed at 1.34626 (take_profit),GBPUSD
+2026-09-21 16:00:00,11083,entry,order 216 (market sell @ 1.337) filled at 1.33695 size 0.44 SL=1.33858 TP=1.3337,GBPUSD
+2026-09-22 04:00:00,11095,exit,position 216 closed at 1.33863 (stop_loss),GBPUSD
+2026-09-22 08:00:00,11099,entry,order 217 (market sell @ 1.33539) filled at 1.33534 size 0.47 SL=1.33684 TP=1.33234,GBPUSD
+2026-09-22 09:00:00,11100,exit,position 217 closed at 1.33689 (stop_loss),GBPUSD
+2026-09-29 03:00:00,11214,entry,order 218 (market sell @ 1.32502) filled at 1.32497 size 0.39 SL=1.32673 TP=1.32145,GBPUSD
+2026-09-29 14:00:00,11225,exit,position 218 closed at 1.3215 (take_profit),GBPUSD
+2026-10-01 05:00:00,11264,entry,order 219 (market sell @ 1.32501) filled at 1.32496 size 0.41 SL=1.3267 TP=1.32148,GBPUSD
+2026-10-01 08:00:00,11267,exit,position 219 closed at 1.32153 (take_profit),GBPUSD
+2026-10-05 04:00:00,11311,entry,order 220 (market sell @ 1.31953) filled at 1.31948 size 0.3 SL=1.32188 TP=1.31468,GBPUSD
+2026-10-05 06:00:00,11313,exit,position 220 closed at 1.32193 (stop_loss),GBPUSD
+2026-10-06 03:00:00,11334,entry,order 221 (market sell @ 1.32139) filled at 1.32134 size 0.37 SL=1.32325 TP=1.31752,GBPUSD
+2026-10-06 07:00:00,11338,exit,position 221 closed at 1.3233 (stop_loss),GBPUSD
+2026-10-07 07:00:00,11362,entry,order 222 (market sell @ 1.32514) filled at 1.32509 size 0.45 SL=1.32666 TP=1.32195,GBPUSD
+2026-10-07 10:00:00,11365,exit,position 222 closed at 1.322 (take_profit),GBPUSD
+2026-10-09 14:00:00,11417,entry,order 223 (market sell @ 1.32259) filled at 1.32254 size 0.37 SL=1.32451 TP=1.31861,GBPUSD
+2026-10-12 00:00:00,11427,exit,position 223 closed at 1.32456 (stop_loss),GBPUSD
+2026-10-12 13:00:00,11440,entry,order 224 (market sell @ 1.32315) filled at 1.3231 size 0.45 SL=1.32468 TP=1.31993,GBPUSD
+2026-10-13 12:00:00,11463,exit,position 224 closed at 1.32473 (stop_loss),GBPUSD
+2026-10-14 13:00:00,11488,entry,order 225 (market sell @ 1.32037) filled at 1.32032 size 0.37 SL=1.32223 TP=1.31649,GBPUSD
+2026-10-14 14:00:00,11489,exit,position 225 closed at 1.31654 (take_profit),GBPUSD
+2026-10-15 03:00:00,11502,entry,order 226 (market buy @ 1.32541) filled at 1.32546 size 0.27 SL=1.32277 TP=1.33084,GBPUSD
+2026-10-16 06:00:00,11529,exit,position 226 closed at 1.33079 (take_profit),GBPUSD
+2026-10-20 04:00:00,11575,entry,order 227 (market buy @ 1.33307) filled at 1.33312 size 0.45 SL=1.33149 TP=1.33638,GBPUSD
+2026-10-20 12:00:00,11583,exit,position 227 closed at 1.33633 (take_profit),GBPUSD
+2026-10-22 19:00:00,11638,entry,order 228 (market buy @ 1.33999) filled at 1.34004 size 0.37 SL=1.33802 TP=1.34409,GBPUSD
+2026-10-23 07:00:00,11650,exit,position 228 closed at 1.33797 (stop_loss),GBPUSD
+2026-11-02 06:00:00,11792,entry,order 229 (market buy @ 1.33981) filled at 1.33986 size 0.41 SL=1.33806 TP=1.34345,GBPUSD
+2026-11-02 08:00:00,11794,exit,position 229 closed at 1.3434 (take_profit),GBPUSD
+2026-11-03 06:00:00,11816,entry,order 230 (market buy @ 1.3411) filled at 1.34115 size 0.42 SL=1.33936 TP=1.34473,GBPUSD
+2026-11-04 01:00:00,11835,exit,position 230 closed at 1.34468 (take_profit),GBPUSD
+2026-11-05 18:00:00,11876,entry,order 231 (market buy @ 1.34823) filled at 1.34828 size 0.31 SL=1.34577 TP=1.3533,GBPUSD
+2026-11-05 18:00:00,11876,exit,position 231 closed at 1.34572 (stop_loss),GBPUSD
+2026-11-09 09:00:00,11915,entry,order 232 (market buy @ 1.34089) filled at 1.34094 size 0.4 SL=1.33904 TP=1.34474,GBPUSD
+2026-11-10 04:00:00,11934,exit,position 232 closed at 1.34469 (take_profit),GBPUSD
+2026-11-10 14:00:00,11944,entry,order 233 (market sell @ 1.3392) filled at 1.33915 size 0.37 SL=1.34122 TP=1.33501,GBPUSD
+2026-11-10 15:00:00,11945,exit,position 233 closed at 1.33506 (take_profit),GBPUSD
+2026-11-18 06:00:00,12080,entry,order 234 (market sell @ 1.3192) filled at 1.31915 size 0.5 SL=1.32073 TP=1.316,GBPUSD
+2026-11-18 08:00:00,12082,exit,position 234 closed at 1.31605 (take_profit),GBPUSD
+2026-11-19 15:00:00,12113,entry,order 235 (market sell @ 1.31407) filled at 1.31402 size 0.37 SL=1.31618 TP=1.30971,GBPUSD
+2026-11-19 17:00:00,12115,exit,position 235 closed at 1.30976 (take_profit),GBPUSD
+2026-11-23 13:00:00,12159,entry,order 236 (market sell @ 1.30821) filled at 1.30816 size 0.36 SL=1.31043 TP=1.30361,GBPUSD
+2026-11-23 15:00:00,12161,exit,position 236 closed at 1.30366 (take_profit),GBPUSD
+2026-11-25 08:00:00,12202,entry,order 237 (market sell @ 1.30686) filled at 1.30681 size 0.47 SL=1.30859 TP=1.30326,GBPUSD
+2026-11-25 16:00:00,12210,exit,position 237 closed at 1.30864 (stop_loss),GBPUSD
+2026-11-27 01:00:00,12243,entry,order 238 (market sell @ 1.30957) filled at 1.30952 size 0.55 SL=1.31104 TP=1.30649,GBPUSD
+2026-11-27 01:00:00,12243,exit,position 238 closed at 1.31109 (stop_loss),GBPUSD
+2026-11-27 17:00:00,12259,entry,order 239 (market sell @ 1.31016) filled at 1.31011 size 0.43 SL=1.31203 TP=1.30626,GBPUSD
+2026-11-30 10:00:00,12276,exit,position 239 closed at 1.30631 (take_profit),GBPUSD
+2026-12-01 15:00:00,12305,entry,order 240 (market sell @ 1.30361) filled at 1.30356 size 0.42 SL=1.30555 TP=1.29958,GBPUSD
+2026-12-03 01:00:00,12339,exit,position 240 closed at 1.29963 (take_profit),GBPUSD
+2026-12-08 05:00:00,12415,entry,order 241 (market sell @ 1.29825) filled at 1.2982 size 0.52 SL=1.29984 TP=1.29491,GBPUSD
+2026-12-08 07:00:00,12417,exit,position 241 closed at 1.29989 (stop_loss),GBPUSD
+2024-12-23 08:00:00,250,entry,order 1 (market buy @ 156.792) filled at 156.797 size 0.43 SL=156.441 TP=157.51,USDJPY
+2024-12-26 11:00:00,301,exit,position 1 closed at 157.505 (take_profit),USDJPY
+2024-12-27 18:00:00,332,entry,order 2 (market buy @ 157.821) filled at 157.826 size 0.53 SL=157.532 TP=158.413,USDJPY
+2024-12-30 12:00:00,350,exit,position 2 closed at 157.527 (stop_loss),USDJPY
+2024-12-31 17:00:00,379,entry,order 3 (market buy @ 157.364) filled at 157.369 size 0.36 SL=156.938 TP=158.232,USDJPY
+2025-01-02 06:00:00,392,exit,position 3 closed at 156.933 (stop_loss),USDJPY
+2025-01-02 17:00:00,403,entry,order 4 (market buy @ 157.657) filled at 157.662 size 0.3 SL=157.158 TP=158.671,USDJPY
+2025-01-03 06:00:00,416,exit,position 4 closed at 157.153 (stop_loss),USDJPY
+2025-01-03 09:00:00,419,entry,order 5 (market buy @ 157.323) filled at 157.328 size 0.42 SL=156.967 TP=158.05,USDJPY
+2025-01-03 17:00:00,427,exit,position 5 closed at 156.962 (stop_loss),USDJPY
+2025-01-05 22:00:00,432,entry,order 6 (market buy @ 157.152) filled at 157.157 size 0.46 SL=156.832 TP=157.807,USDJPY
+2025-01-06 00:00:00,434,exit,position 6 closed at 157.802 (take_profit),USDJPY
+2025-01-06 13:00:00,447,entry,order 7 (market sell @ 156.784) filled at 156.779 size 0.38 SL=157.175 TP=155.988,USDJPY
+2025-01-06 14:00:00,448,exit,position 7 closed at 157.18 (stop_loss),USDJPY
+2025-01-06 19:00:00,453,entry,order 8 (market buy @ 157.533) filled at 157.538 size 0.32 SL=157.063 TP=158.488,USDJPY
+2025-01-08 11:00:00,493,exit,position 8 closed at 158.483 (take_profit),USDJPY
+2025-01-09 23:00:00,529,entry,order 9 (market buy @ 158.137) filled at 158.142 size 0.62 SL=157.893 TP=158.641,USDJPY
+2025-01-10 08:00:00,538,exit,position 9 closed at 157.888 (stop_loss),USDJPY
+2025-01-10 14:00:00,544,entry,order 10 (market buy @ 158.551) filled at 158.556 size 0.39 SL=158.164 TP=159.34,USDJPY
+2025-01-10 14:00:00,544,exit,position 10 closed at 158.159 (stop_loss),USDJPY
+2025-01-10 16:00:00,546,entry,order 11 (market sell @ 157.552) filled at 157.547 size 0.28 SL=158.075 TP=156.491,USDJPY
+2025-01-14 12:00:00,590,exit,position 11 closed at 158.08 (stop_loss),USDJPY
+2025-01-15 06:00:00,608,entry,order 12 (market sell @ 157.316) filled at 157.311 size 0.4 SL=157.686 TP=156.562,USDJPY
+2025-01-15 13:00:00,615,exit,position 12 closed at 156.567 (take_profit),USDJPY
+2025-01-20 15:00:00,689,entry,order 13 (market sell @ 155.547) filled at 155.542 size 0.36 SL=155.967 TP=154.693,USDJPY
+2025-01-20 17:00:00,691,exit,position 13 closed at 155.972 (stop_loss),USDJPY
+2025-01-21 15:00:00,713,entry,order 14 (market sell @ 155.578) filled at 155.573 size 0.31 SL=156.057 TP=154.605,USDJPY
+2025-01-22 07:00:00,729,exit,position 14 closed at 156.062 (stop_loss),USDJPY
+2025-01-23 16:00:00,762,entry,order 15 (market sell @ 156.165) filled at 156.16 size 0.44 SL=156.495 TP=155.489,USDJPY
+2025-01-24 03:00:00,773,exit,position 15 closed at 155.494 (take_profit),USDJPY
+2025-01-24 14:00:00,784,entry,order 16 (market buy @ 156.319) filled at 156.324 size 0.27 SL=155.766 TP=157.44,USDJPY
+2025-01-24 15:00:00,785,exit,position 16 closed at 155.761 (stop_loss),USDJPY
+2025-01-24 17:00:00,787,entry,order 17 (market sell @ 155.582) filled at 155.577 size 0.26 SL=156.157 TP=154.417,USDJPY
+2025-01-27 06:00:00,800,exit,position 17 closed at 156.162 (stop_loss),USDJPY
+2025-01-27 09:00:00,803,entry,order 18 (market sell @ 155.132) filled at 155.127 size 0.28 SL=155.648 TP=154.085,USDJPY
+2025-01-27 10:00:00,804,exit,position 18 closed at 154.09 (take_profit),USDJPY
+2025-01-29 06:00:00,848,entry,order 19 (market sell @ 155.012) filled at 155.007 size 0.4 SL=155.386 TP=154.249,USDJPY
+2025-01-29 07:00:00,849,exit,position 19 closed at 155.391 (stop_loss),USDJPY
+2025-02-03 12:00:00,926,entry,order 20 (market sell @ 154.608) filled at 154.603 size 0.31 SL=155.084 TP=153.641,USDJPY
+2025-02-03 23:00:00,937,exit,position 20 closed at 155.089 (stop_loss),USDJPY
+2025-02-04 01:00:00,939,entry,order 21 (market buy @ 155.31) filled at 155.315 size 0.29 SL=154.809 TP=156.328,USDJPY
+2025-02-04 15:00:00,953,exit,position 21 closed at 154.804 (stop_loss),USDJPY
+2025-02-04 16:00:00,954,entry,order 22 (market sell @ 154.672) filled at 154.667 size 0.34 SL=155.103 TP=153.796,USDJPY
+2025-02-05 01:00:00,963,exit,position 22 closed at 153.801 (take_profit),USDJPY
+2025-02-07 15:00:00,1025,entry,order 23 (market sell @ 151.532) filled at 151.527 size 0.3 SL=152.025 TP=150.531,USDJPY
+2025-02-10 01:00:00,1035,exit,position 23 closed at 152.03 (stop_loss),USDJPY
+2025-02-10 16:00:00,1050,entry,order 24 (market sell @ 151.605) filled at 151.6 size 0.36 SL=152.015 TP=150.771,USDJPY
+2025-02-10 18:00:00,1052,exit,position 24 closed at 152.02 (stop_loss),USDJPY
+2025-02-11 00:00:00,1058,entry,order 25 (market sell @ 151.788) filled at 151.783 size 0.43 SL=152.126 TP=151.098,USDJPY
+2025-02-11 10:00:00,1068,exit,position 25 closed at 152.131 (stop_loss),USDJPY
+2025-02-18 16:00:00,1194,entry,order 26 (market sell @ 151.651) filled at 151.646 size 0.49 SL=151.942 TP=151.054,USDJPY
+2025-02-18 17:00:00,1195,exit,position 26 closed at 151.947 (stop_loss),USDJPY
+2025-02-19 07:00:00,1209,entry,order 27 (market sell @ 151.632) filled at 151.627 size 0.46 SL=151.942 TP=150.997,USDJPY
+2025-02-19 11:00:00,1213,exit,position 27 closed at 151.947 (stop_loss),USDJPY
+2025-02-21 16:00:00,1266,entry,order 28 (market sell @ 149.547) filled at 149.542 size 0.31 SL=150.001 TP=148.624,USDJPY
+2025-02-25 00:00:00,1298,exit,position 28 closed at 150.006 (stop_loss),USDJPY
+2025-02-25 08:00:00,1306,entry,order 29 (market sell @ 149.28) filled at 149.275 size 0.34 SL=149.695 TP=148.435,USDJPY
+2025-02-25 09:00:00,1307,exit,position 29 closed at 149.7 (stop_loss),USDJPY
+2025-02-25 14:00:00,1312,entry,order 30 (market sell @ 149.43) filled at 149.425 size 0.31 SL=149.88 TP=148.514,USDJPY
+2025-02-26 15:00:00,1337,exit,position 30 closed at 149.885 (stop_loss),USDJPY
+2025-02-26 18:00:00,1340,entry,order 31 (market sell @ 149.145) filled at 149.14 size 0.3 SL=149.597 TP=148.225,USDJPY
+2025-02-27 08:00:00,1354,exit,position 31 closed at 149.602 (stop_loss),USDJPY
+2025-02-28 04:00:00,1374,entry,order 32 (market sell @ 149.601) filled at 149.596 size 0.27 SL=150.1 TP=148.587,USDJPY
+2025-02-28 06:00:00,1376,exit,position 32 closed at 150.105 (stop_loss),USDJPY
+2025-03-03 09:00:00,1403,entry,order 33 (market sell @ 150.112) filled at 150.107 size 0.3 SL=150.554 TP=149.213,USDJPY
+2025-03-03 10:00:00,1404,exit,position 33 closed at 150.559 (stop_loss),USDJPY
+2025-03-03 11:00:00,1405,entry,order 34 (market buy @ 150.832) filled at 150.837 size 0.27 SL=150.35 TP=151.81,USDJPY
+2025-03-03 15:00:00,1409,exit,position 34 closed at 150.345 (stop_loss),USDJPY
+2025-03-03 18:00:00,1412,entry,order 35 (market sell @ 150.179) filled at 150.174 size 0.26 SL=150.683 TP=149.157,USDJPY
+2025-03-03 20:00:00,1414,exit,position 35 closed at 149.162 (take_profit),USDJPY
+2025-03-05 14:00:00,1456,entry,order 36 (market sell @ 149.018) filled at 149.013 size 0.23 SL=149.59 TP=147.858,USDJPY
+2025-03-06 09:00:00,1475,exit,position 36 closed at 147.863 (take_profit),USDJPY
+2025-03-09 23:00:00,1514,entry,order 37 (market sell @ 147.481) filled at 147.476 size 0.22 SL=148.088 TP=146.252,USDJPY
+2025-03-11 13:00:00,1552,exit,position 37 closed at 148.093 (stop_loss),USDJPY
+2025-03-13 02:00:00,1589,entry,order 38 (market sell @ 148.116) filled at 148.111 size 0.3 SL=148.563 TP=147.208,USDJPY
+2025-03-14 05:00:00,1616,exit,position 38 closed at 148.568 (stop_loss),USDJPY
+2025-03-19 01:00:00,1684,entry,order 39 (market buy @ 149.604) filled at 149.609 size 0.4 SL=149.273 TP=150.282,USDJPY
+2025-03-19 02:00:00,1685,exit,position 39 closed at 149.268 (stop_loss),USDJPY
+2025-03-19 05:00:00,1688,entry,order 40 (market buy @ 149.53) filled at 149.535 size 0.38 SL=149.184 TP=150.236,USDJPY
+2025-03-19 07:00:00,1690,exit,position 40 closed at 149.179 (stop_loss),USDJPY
+2025-03-19 20:00:00,1703,entry,order 41 (market sell @ 148.84) filled at 148.835 size 0.27 SL=149.332 TP=147.841,USDJPY
+2025-03-21 04:00:00,1735,exit,position 41 closed at 149.337 (stop_loss),USDJPY
+2025-03-21 17:00:00,1748,entry,order 42 (market buy @ 149.234) filled at 149.239 size 0.33 SL=148.841 TP=150.036,USDJPY
+2025-03-24 13:00:00,1768,exit,position 42 closed at 150.031 (take_profit),USDJPY
+2025-03-26 04:00:00,1807,entry,order 43 (market buy @ 150.427) filled at 150.432 size 0.46 SL=150.138 TP=151.02,USDJPY
+2025-03-26 08:00:00,1811,exit,position 43 closed at 150.133 (stop_loss),USDJPY
+2025-03-27 08:00:00,1835,entry,order 44 (market buy @ 150.53) filled at 150.535 size 0.39 SL=150.197 TP=151.21,USDJPY
+2025-03-28 14:00:00,1865,exit,position 44 closed at 150.192 (stop_loss),USDJPY
+2025-03-31 17:00:00,1892,entry,order 45 (market buy @ 149.892) filled at 149.897 size 0.27 SL=149.421 TP=150.85,USDJPY
+2025-04-01 10:00:00,1909,exit,position 45 closed at 149.416 (stop_loss),USDJPY
+2025-04-01 23:00:00,1922,entry,order 46 (market buy @ 149.818) filled at 149.823 size 0.33 SL=149.432 TP=150.605,USDJPY
+2025-04-02 09:00:00,1932,exit,position 46 closed at 149.427 (stop_loss),USDJPY
+2025-04-02 11:00:00,1934,entry,order 47 (market sell @ 149.401) filled at 149.396 size 0.4 SL=149.72 TP=148.747,USDJPY
+2025-04-02 14:00:00,1937,exit,position 47 closed at 149.725 (stop_loss),USDJPY
+2025-04-02 17:00:00,1940,entry,order 48 (market buy @ 150.189) filled at 150.194 size 0.33 SL=149.803 TP=150.976,USDJPY
+2025-04-02 20:00:00,1943,exit,position 48 closed at 149.798 (stop_loss),USDJPY
+2025-04-02 22:00:00,1945,entry,order 49 (market sell @ 148.694) filled at 148.689 size 0.24 SL=149.212 TP=147.643,USDJPY
+2025-04-03 01:00:00,1948,exit,position 49 closed at 147.648 (take_profit),USDJPY
+2025-04-06 23:00:00,1994,entry,order 50 (market sell @ 145.166) filled at 145.161 size 0.12 SL=146.191 TP=143.1,USDJPY
+2025-04-07 01:00:00,1996,exit,position 50 closed at 146.196 (stop_loss),USDJPY
+2025-04-07 05:00:00,2000,entry,order 51 (market sell @ 145.876) filled at 145.871 size 0.13 SL=146.862 TP=143.89,USDJPY
+2025-04-07 12:00:00,2007,exit,position 51 closed at 146.867 (stop_loss),USDJPY
+2025-04-08 12:00:00,2031,entry,order 52 (market sell @ 146.904) filled at 146.899 size 0.18 SL=147.574 TP=145.549,USDJPY
+2025-04-08 14:00:00,2033,exit,position 52 closed at 147.579 (stop_loss),USDJPY
+2025-04-09 19:00:00,2062,entry,order 53 (market buy @ 147.444) filled at 147.449 size 0.11 SL=146.35 TP=149.646,USDJPY
+2025-04-10 07:00:00,2074,exit,position 53 closed at 146.345 (stop_loss),USDJPY
+2025-04-10 11:00:00,2078,entry,order 54 (market sell @ 145.554) filled at 145.549 size 0.15 SL=146.351 TP=143.945,USDJPY
+2025-04-10 23:00:00,2090,exit,position 54 closed at 143.95 (take_profit),USDJPY
+2025-04-14 16:00:00,2131,entry,order 55 (market sell @ 142.971) filled at 142.966 size 0.16 SL=143.733 TP=141.433,USDJPY
+2025-04-21 00:00:00,2235,exit,position 55 closed at 141.438 (take_profit),USDJPY
+2025-04-24 11:00:00,2318,entry,order 56 (market sell @ 142.487) filled at 142.482 size 0.27 SL=142.951 TP=141.544,USDJPY
+2025-04-25 00:00:00,2331,exit,position 56 closed at 142.956 (stop_loss),USDJPY
+2025-05-04 22:00:00,2473,entry,order 57 (market buy @ 144.889) filled at 144.894 size 0.23 SL=144.356 TP=145.97,USDJPY
+2025-05-05 01:00:00,2476,exit,position 57 closed at 144.351 (stop_loss),USDJPY
+2025-05-11 21:00:00,2592,entry,order 58 (market buy @ 145.984) filled at 145.989 size 0.34 SL=145.618 TP=146.732,USDJPY
+2025-05-12 07:00:00,2602,exit,position 58 closed at 146.727 (take_profit),USDJPY
+2025-05-16 15:00:00,2706,entry,order 59 (market buy @ 145.95) filled at 145.955 size 0.29 SL=145.511 TP=146.844,USDJPY
+2025-05-18 21:00:00,2712,exit,position 59 closed at 145.228 (stop_loss),USDJPY
+2025-05-18 23:00:00,2714,entry,order 60 (market sell @ 145.161) filled at 145.156 size 0.29 SL=145.59 TP=144.288,USDJPY
+2025-05-20 07:00:00,2746,exit,position 60 closed at 144.293 (take_profit),USDJPY
+2025-05-23 04:00:00,2815,entry,order 61 (market sell @ 143.43) filled at 143.425 size 0.32 SL=143.824 TP=142.626,USDJPY
+2025-05-23 11:00:00,2822,exit,position 61 closed at 142.631 (take_profit),USDJPY
+2025-05-26 19:00:00,2854,entry,order 62 (market sell @ 142.758) filled at 142.753 size 0.48 SL=143.028 TP=142.204,USDJPY
+2025-05-27 01:00:00,2860,exit,position 62 closed at 142.209 (take_profit),USDJPY
+2025-06-04 15:00:00,3018,entry,order 63 (market sell @ 143.131) filled at 143.126 size 0.26 SL=143.634 TP=142.111,USDJPY
+2025-06-05 12:00:00,3039,exit,position 63 closed at 143.639 (stop_loss),USDJPY
+2025-06-09 14:00:00,3089,entry,order 64 (market buy @ 144.663) filled at 144.668 size 0.39 SL=144.326 TP=145.351,USDJPY
+2025-06-11 12:00:00,3135,exit,position 64 closed at 144.321 (stop_loss),USDJPY
+2025-06-13 10:00:00,3181,entry,order 65 (market buy @ 144.108) filled at 144.113 size 0.28 SL=143.643 TP=145.053,USDJPY
+2025-06-17 00:00:00,3219,exit,position 65 closed at 145.048 (take_profit),USDJPY
+2025-06-18 22:00:00,3265,entry,order 66 (market buy @ 145.09) filled at 145.095 size 0.36 SL=144.724 TP=145.838,USDJPY
+2025-06-20 14:00:00,3305,exit,position 66 closed at 145.833 (take_profit),USDJPY
+2025-06-25 09:00:00,3372,entry,order 67 (market buy @ 145.471) filled at 145.476 size 0.38 SL=145.118 TP=146.192,USDJPY
+2025-06-25 19:00:00,3382,exit,position 67 closed at 145.113 (stop_loss),USDJPY
+2025-06-25 22:00:00,3385,entry,order 68 (market sell @ 145.203) filled at 145.198 size 0.4 SL=145.535 TP=144.524,USDJPY
+2025-06-26 06:00:00,3393,exit,position 68 closed at 144.529 (take_profit),USDJPY
+2025-06-30 02:00:00,3437,entry,order 69 (market sell @ 144.326) filled at 144.321 size 0.35 SL=144.718 TP=143.528,USDJPY
+2025-07-01 01:00:00,3460,exit,position 69 closed at 143.533 (take_profit),USDJPY
+2025-07-02 21:00:00,3504,entry,order 70 (market sell @ 143.441) filled at 143.436 size 0.38 SL=143.81 TP=142.688,USDJPY
+2025-07-03 03:00:00,3510,exit,position 70 closed at 143.815 (stop_loss),USDJPY
+2025-07-04 07:00:00,3538,entry,order 71 (market sell @ 144.242) filled at 144.237 size 0.42 SL=144.569 TP=143.574,USDJPY
+2025-07-04 19:00:00,3550,exit,position 71 closed at 144.574 (stop_loss),USDJPY
+2025-07-04 20:00:00,3551,entry,order 72 (market buy @ 144.558) filled at 144.563 size 0.63 SL=144.344 TP=145.001,USDJPY
+2025-07-06 21:00:00,3552,exit,position 72 closed at 144.324 (stop_loss),USDJPY
+2025-07-06 22:00:00,3553,entry,order 73 (market sell @ 144.484) filled at 144.479 size 0.61 SL=144.704 TP=144.029,USDJPY
+2025-07-07 02:00:00,3557,exit,position 73 closed at 144.709 (stop_loss),USDJPY
+2025-07-07 03:00:00,3558,entry,order 74 (market buy @ 144.812) filled at 144.817 size 0.48 SL=144.537 TP=145.377,USDJPY
+2025-07-07 09:00:00,3564,exit,position 74 closed at 145.372 (take_profit),USDJPY
+2025-07-10 14:00:00,3641,entry,order 75 (market buy @ 146.575) filled at 146.58 size 0.4 SL=146.234 TP=147.271,USDJPY
+2025-07-10 18:00:00,3645,exit,position 75 closed at 146.229 (stop_loss),USDJPY
+2025-07-11 01:00:00,3652,entry,order 76 (market buy @ 146.551) filled at 146.556 size 0.46 SL=146.259 TP=147.151,USDJPY
+2025-07-11 04:00:00,3655,exit,position 76 closed at 147.146 (take_profit),USDJPY
+2025-07-17 06:00:00,3753,entry,order 77 (market buy @ 148.479) filled at 148.484 size 0.32 SL=148.048 TP=149.356,USDJPY
+2025-07-20 21:00:00,3792,exit,position 77 closed at 147.841 (stop_loss),USDJPY
+2025-07-30 13:00:00,3976,entry,order 78 (market buy @ 148.849) filled at 148.854 size 0.36 SL=148.477 TP=149.607,USDJPY
+2025-07-31 07:00:00,3994,exit,position 78 closed at 149.602 (take_profit),USDJPY
+2025-08-06 06:00:00,4089,entry,order 79 (market sell @ 147.447) filled at 147.442 size 0.47 SL=147.739 TP=146.847,USDJPY
+2025-08-06 08:00:00,4091,exit,position 79 closed at 147.744 (stop_loss),USDJPY
+2025-08-06 14:00:00,4097,entry,order 80 (market sell @ 147.243) filled at 147.238 size 0.45 SL=147.546 TP=146.622,USDJPY
+2025-08-06 15:00:00,4098,exit,position 80 closed at 147.551 (stop_loss),USDJPY
+2025-08-07 06:00:00,4113,entry,order 81 (market sell @ 147.272) filled at 147.267 size 0.41 SL=147.601 TP=146.599,USDJPY
+2025-08-08 08:00:00,4139,exit,position 81 closed at 147.606 (stop_loss),USDJPY
+2025-08-11 05:00:00,4160,entry,order 82 (market sell @ 147.48) filled at 147.475 size 0.49 SL=147.75 TP=146.925,USDJPY
+2025-08-11 11:00:00,4166,exit,position 82 closed at 147.755 (stop_loss),USDJPY
+2025-08-12 16:00:00,4195,entry,order 83 (market sell @ 147.802) filled at 147.797 size 0.35 SL=148.179 TP=147.034,USDJPY
+2025-08-14 00:00:00,4227,exit,position 83 closed at 147.039 (take_profit),USDJPY
+2025-08-15 06:00:00,4257,entry,order 84 (market sell @ 147.149) filled at 147.144 size 0.45 SL=147.445 TP=146.543,USDJPY
+2025-08-18 00:00:00,4275,exit,position 84 closed at 147.45 (stop_loss),USDJPY
+2025-08-22 15:00:00,4386,entry,order 85 (market sell @ 146.852) filled at 146.847 size 0.31 SL=147.283 TP=145.975,USDJPY
+2025-08-24 23:00:00,4394,exit,position 85 closed at 147.288 (stop_loss),USDJPY
+2025-08-26 13:00:00,4432,entry,order 86 (market sell @ 147.539) filled at 147.534 size 0.39 SL=147.873 TP=146.855,USDJPY
+2025-08-27 04:00:00,4447,exit,position 86 closed at 147.878 (stop_loss),USDJPY
+2025-08-27 18:00:00,4461,entry,order 87 (market sell @ 147.352) filled at 147.347 size 0.44 SL=147.645 TP=146.751,USDJPY
+2025-08-28 17:00:00,4484,exit,position 87 closed at 146.756 (take_profit),USDJPY
+2025-08-29 16:00:00,4507,entry,order 88 (market sell @ 146.901) filled at 146.896 size 0.45 SL=147.197 TP=146.293,USDJPY
+2025-09-01 00:00:00,4515,exit,position 88 closed at 147.202 (stop_loss),USDJPY
+2025-09-01 04:00:00,4519,entry,order 89 (market sell @ 146.889) filled at 146.884 size 0.48 SL=147.164 TP=146.323,USDJPY
+2025-09-01 07:00:00,4522,exit,position 89 closed at 147.169 (stop_loss),USDJPY
+2025-09-04 10:00:00,4597,entry,order 90 (market buy @ 148.315) filled at 148.32 size 0.41 SL=147.999 TP=148.961,USDJPY
+2025-09-05 12:00:00,4623,exit,position 90 closed at 147.994 (stop_loss),USDJPY
+2025-09-08 00:00:00,4635,entry,order 91 (market buy @ 148.314) filled at 148.319 size 0.32 SL=147.906 TP=149.144,USDJPY
+2025-09-08 06:00:00,4641,exit,position 91 closed at 147.901 (stop_loss),USDJPY
+2025-09-08 09:00:00,4644,entry,order 92 (market sell @ 147.683) filled at 147.678 size 0.33 SL=148.07 TP=146.895,USDJPY
+2025-09-09 05:00:00,4664,exit,position 92 closed at 146.9 (take_profit),USDJPY
+2025-09-10 21:00:00,4704,entry,order 93 (market sell @ 147.273) filled at 147.268 size 0.47 SL=147.549 TP=146.707,USDJPY
+2025-09-11 05:00:00,4712,exit,position 93 closed at 147.554 (stop_loss),USDJPY
+2025-09-11 16:00:00,4723,entry,order 94 (market sell @ 147.166) filled at 147.161 size 0.4 SL=147.486 TP=146.51,USDJPY
+2025-09-12 04:00:00,4735,exit,position 94 closed at 147.491 (stop_loss),USDJPY
+2025-09-15 04:00:00,4759,entry,order 95 (market sell @ 147.426) filled at 147.421 size 0.56 SL=147.655 TP=146.954,USDJPY
+2025-09-16 05:00:00,4784,exit,position 95 closed at 146.959 (take_profit),USDJPY
+2025-09-24 04:00:00,4927,entry,order 96 (market buy @ 147.869) filled at 147.874 size 0.6 SL=147.654 TP=148.314,USDJPY
+2025-09-24 09:00:00,4932,exit,position 96 closed at 148.309 (take_profit),USDJPY
+2025-10-13 13:00:00,5248,entry,order 97 (market buy @ 152.208) filled at 152.213 size 0.34 SL=151.815 TP=153.01,USDJPY
+2025-10-14 04:00:00,5263,exit,position 97 closed at 151.81 (stop_loss),USDJPY
+2025-10-16 14:00:00,5321,entry,order 98 (market sell @ 151.098) filled at 151.093 size 0.36 SL=151.466 TP=150.347,USDJPY
+2025-10-16 16:00:00,5323,exit,position 98 closed at 150.352 (take_profit),USDJPY
+2025-10-27 14:00:00,5489,entry,order 99 (market buy @ 153.105) filled at 153.11 size 0.42 SL=152.785 TP=153.761,USDJPY
+2025-10-27 18:00:00,5493,exit,position 99 closed at 152.78 (stop_loss),USDJPY
+2025-10-29 09:00:00,5532,entry,order 100 (market buy @ 152.332) filled at 152.337 size 0.36 SL=151.961 TP=153.089,USDJPY
+2025-10-29 13:00:00,5536,exit,position 100 closed at 151.956 (stop_loss),USDJPY
+2025-10-29 15:00:00,5538,entry,order 101 (market sell @ 152.032) filled at 152.027 size 0.36 SL=152.393 TP=151.294,USDJPY
+2025-10-29 18:00:00,5541,exit,position 101 closed at 152.398 (stop_loss),USDJPY
+2025-11-05 13:00:00,5655,entry,order 102 (market buy @ 153.705) filled at 153.71 size 0.42 SL=153.399 TP=154.333,USDJPY
+2025-11-05 16:00:00,5658,exit,position 102 closed at 154.328 (take_profit),USDJPY
+2025-11-07 10:00:00,5700,entry,order 103 (market buy @ 153.49) filled at 153.495 size 0.47 SL=153.21 TP=154.066,USDJPY
+2025-11-07 11:00:00,5701,exit,position 103 closed at 153.205 (stop_loss),USDJPY
+2025-11-07 12:00:00,5702,entry,order 104 (market sell @ 153.126) filled at 153.121 size 0.44 SL=153.422 TP=152.518,USDJPY
+2025-11-07 14:00:00,5704,exit,position 104 closed at 153.427 (stop_loss),USDJPY
+2025-11-07 21:00:00,5711,entry,order 105 (market buy @ 153.416) filled at 153.421 size 0.38 SL=153.076 TP=154.111,USDJPY
+2025-11-10 07:00:00,5721,exit,position 105 closed at 154.106 (take_profit),USDJPY
+2025-11-12 01:00:00,5763,entry,order 106 (market buy @ 154.294) filled at 154.299 size 0.58 SL=154.067 TP=154.763,USDJPY
+2025-11-12 05:00:00,5767,exit,position 106 closed at 154.758 (take_profit),USDJPY
+2025-11-13 12:00:00,5798,entry,order 107 (market buy @ 154.737) filled at 154.742 size 0.49 SL=154.463 TP=155.3,USDJPY
+2025-11-13 14:00:00,5800,exit,position 107 closed at 154.458 (stop_loss),USDJPY
+2025-11-14 08:00:00,5818,entry,order 108 (market buy @ 154.678) filled at 154.683 size 0.46 SL=154.39 TP=155.269,USDJPY
+2025-11-14 12:00:00,5822,exit,position 108 closed at 154.385 (stop_loss),USDJPY
+2025-11-14 13:00:00,5823,entry,order 109 (market sell @ 153.806) filled at 153.801 size 0.38 SL=154.151 TP=153.1,USDJPY
+2025-11-14 14:00:00,5824,exit,position 109 closed at 154.156 (stop_loss),USDJPY
+2025-11-14 20:00:00,5830,entry,order 110 (market buy @ 154.555) filled at 154.56 size 0.38 SL=154.212 TP=155.257,USDJPY
+2025-11-17 15:00:00,5849,exit,position 110 closed at 155.252 (take_profit),USDJPY
+2025-11-24 12:00:00,5966,entry,order 111 (market buy @ 156.829) filled at 156.834 size 0.45 SL=156.529 TP=157.443,USDJPY
+2025-11-25 07:00:00,5985,exit,position 111 closed at 156.524 (stop_loss),USDJPY
+2025-11-26 10:00:00,6012,entry,order 112 (market buy @ 156.449) filled at 156.454 size 0.37 SL=156.094 TP=157.173,USDJPY
+2025-11-27 00:00:00,6026,exit,position 112 closed at 156.089 (stop_loss),USDJPY
+2025-11-27 01:00:00,6027,entry,order 113 (market sell @ 156.034) filled at 156.029 size 0.43 SL=156.336 TP=155.414,USDJPY
+2025-11-27 08:00:00,6034,exit,position 113 closed at 156.341 (stop_loss),USDJPY
+2025-11-27 13:00:00,6039,entry,order 114 (market buy @ 156.375) filled at 156.38 size 0.46 SL=156.091 TP=156.958,USDJPY
+2025-11-28 12:00:00,6062,exit,position 114 closed at 156.086 (stop_loss),USDJPY
+2025-12-03 02:00:00,6124,entry,order 115 (market sell @ 155.656) filled at 155.651 size 0.55 SL=155.889 TP=155.174,USDJPY
+2025-12-03 16:00:00,6138,exit,position 115 closed at 155.179 (take_profit),USDJPY
+2025-12-05 05:00:00,6175,entry,order 116 (market sell @ 154.919) filled at 154.914 size 0.45 SL=155.21 TP=154.323,USDJPY
+2025-12-05 11:00:00,6181,exit,position 116 closed at 155.215 (stop_loss),USDJPY
+2025-12-08 04:00:00,6198,entry,order 117 (market sell @ 155.1) filled at 155.095 size 0.48 SL=155.37 TP=154.545,USDJPY
+2025-12-08 08:00:00,6202,exit,position 117 closed at 155.375 (stop_loss),USDJPY
+2025-12-15 03:00:00,6317,entry,order 118 (market sell @ 155.426) filled at 155.421 size 0.47 SL=155.701 TP=154.861,USDJPY
+2025-12-15 11:00:00,6325,exit,position 118 closed at 154.866 (take_profit),USDJPY
+2025-12-19 02:00:00,6412,entry,order 119 (market buy @ 155.736) filled at 155.741 size 0.51 SL=155.481 TP=156.261,USDJPY
+2025-12-19 06:00:00,6416,exit,position 119 closed at 156.256 (take_profit),USDJPY
+2025-12-26 01:00:00,6507,entry,order 120 (market buy @ 156.405) filled at 156.41 size 0.43 SL=156.092 TP=157.045,USDJPY
+2025-12-26 03:00:00,6509,exit,position 120 closed at 156.087 (stop_loss),USDJPY
+2025-12-30 16:00:00,6570,entry,order 121 (market buy @ 156.323) filled at 156.328 size 0.48 SL=156.046 TP=156.891,USDJPY
+2025-12-31 14:00:00,6592,exit,position 121 closed at 156.886 (take_profit),USDJPY
+2026-01-06 17:00:00,6667,entry,order 122 (market buy @ 156.7) filled at 156.705 size 0.46 SL=156.406 TP=157.303,USDJPY
+2026-01-07 05:00:00,6679,exit,position 122 closed at 156.401 (stop_loss),USDJPY
+2026-01-07 06:00:00,6680,entry,order 123 (market sell @ 156.383) filled at 156.378 size 0.58 SL=156.611 TP=155.913,USDJPY
+2026-01-07 15:00:00,6689,exit,position 123 closed at 156.616 (stop_loss),USDJPY
+2026-01-07 17:00:00,6691,entry,order 124 (market buy @ 156.73) filled at 156.735 size 0.56 SL=156.495 TP=157.214,USDJPY
+2026-01-07 22:00:00,6696,exit,position 124 closed at 156.49 (stop_loss),USDJPY
+2026-01-08 08:00:00,6706,entry,order 125 (market sell @ 156.461) filled at 156.456 size 0.57 SL=156.689 TP=155.99,USDJPY
+2026-01-08 08:00:00,6706,exit,position 125 closed at 156.694 (stop_loss),USDJPY
+2026-01-08 09:00:00,6707,entry,order 126 (market buy @ 156.703) filled at 156.708 size 0.54 SL=156.464 TP=157.195,USDJPY
+2026-01-09 02:00:00,6724,exit,position 126 closed at 157.19 (take_profit),USDJPY
+2026-01-15 14:00:00,6832,entry,order 127 (market buy @ 158.822) filled at 158.827 size 0.41 SL=158.497 TP=159.486,USDJPY
+2026-01-15 15:00:00,6833,exit,position 127 closed at 158.492 (stop_loss),USDJPY
+2026-01-15 21:00:00,6839,entry,order 128 (market buy @ 158.629) filled at 158.634 size 0.47 SL=158.353 TP=159.196,USDJPY
+2026-01-16 02:00:00,6844,exit,position 128 closed at 158.348 (stop_loss),USDJPY
+2026-01-19 17:00:00,6883,entry,order 129 (market buy @ 158.071) filled at 158.076 size 0.45 SL=157.785 TP=158.657,USDJPY
+2026-01-20 08:00:00,6898,exit,position 129 closed at 157.78 (stop_loss),USDJPY
+2026-01-20 10:00:00,6900,entry,order 130 (market sell @ 157.726) filled at 157.721 size 0.37 SL=158.07 TP=157.024,USDJPY
+2026-01-20 14:00:00,6904,exit,position 130 closed at 158.075 (stop_loss),USDJPY
+2026-01-20 20:00:00,6910,entry,order 131 (market buy @ 158.285) filled at 158.29 size 0.36 SL=157.93 TP=159.009,USDJPY
+2026-01-21 01:00:00,6915,exit,position 131 closed at 157.925 (stop_loss),USDJPY
+2026-01-21 09:00:00,6923,entry,order 132 (market sell @ 157.868) filled at 157.863 size 0.4 SL=158.178 TP=157.233,USDJPY
+2026-01-21 15:00:00,6929,exit,position 132 closed at 158.183 (stop_loss),USDJPY
+2026-01-21 16:00:00,6930,entry,order 133 (market buy @ 158.21) filled at 158.215 size 0.41 SL=157.905 TP=158.835,USDJPY
+2026-01-22 06:00:00,6944,exit,position 133 closed at 158.83 (take_profit),USDJPY
+2026-01-23 02:00:00,6964,entry,order 134 (market buy @ 158.635) filled at 158.64 size 0.49 SL=158.378 TP=159.164,USDJPY
+2026-01-23 07:00:00,6969,exit,position 134 closed at 158.373 (stop_loss),USDJPY
+2026-01-23 09:00:00,6971,entry,order 135 (market sell @ 158.135) filled at 158.13 size 0.26 SL=158.613 TP=157.164,USDJPY
+2026-01-23 17:00:00,6979,exit,position 135 closed at 157.169 (take_profit),USDJPY
+2026-01-27 10:00:00,7020,entry,order 136 (market sell @ 153.742) filled at 153.737 size 0.21 SL=154.342 TP=152.527,USDJPY
+2026-01-27 20:00:00,7030,exit,position 136 closed at 152.532 (take_profit),USDJPY
+2026-01-29 05:00:00,7063,entry,order 137 (market sell @ 152.972) filled at 152.967 size 0.25 SL=153.485 TP=151.931,USDJPY
+2026-01-29 11:00:00,7069,exit,position 137 closed at 153.49 (stop_loss),USDJPY
+2026-01-29 16:00:00,7074,entry,order 138 (market sell @ 152.808) filled at 152.803 size 0.25 SL=153.313 TP=151.783,USDJPY
+2026-01-30 00:00:00,7082,exit,position 138 closed at 153.318 (stop_loss),USDJPY
+2026-02-06 10:00:00,7212,entry,order 139 (market buy @ 157.049) filled at 157.054 size 0.45 SL=156.763 TP=157.636,USDJPY
+2026-02-08 23:00:00,7225,exit,position 139 closed at 157.631 (take_profit),USDJPY
+2026-02-12 15:00:00,7313,entry,order 140 (market sell @ 153.026) filled at 153.021 size 0.23 SL=153.594 TP=151.876,USDJPY
+2026-02-13 08:00:00,7330,exit,position 140 closed at 153.599 (stop_loss),USDJPY
+2026-02-13 17:00:00,7339,entry,order 141 (market sell @ 152.785) filled at 152.78 size 0.28 SL=153.246 TP=151.848,USDJPY
+2026-02-16 07:00:00,7353,exit,position 141 closed at 153.251 (stop_loss),USDJPY
+2026-02-17 03:00:00,7373,entry,order 142 (market sell @ 153.13) filled at 153.125 size 0.45 SL=153.41 TP=152.555,USDJPY
+2026-02-17 14:00:00,7384,exit,position 142 closed at 153.415 (stop_loss),USDJPY
+2026-02-24 01:00:00,7491,entry,order 143 (market buy @ 154.862) filled at 154.867 size 0.38 SL=154.534 TP=155.533,USDJPY
+2026-02-24 07:00:00,7497,exit,position 143 closed at 155.528 (take_profit),USDJPY
+2026-02-26 18:00:00,7556,entry,order 144 (market buy @ 156.389) filled at 156.394 size 0.37 SL=156.041 TP=157.1,USDJPY
+2026-02-26 22:00:00,7560,exit,position 144 closed at 156.036 (stop_loss),USDJPY
+2026-02-27 14:00:00,7576,entry,order 145 (market buy @ 156.173) filled at 156.178 size 0.41 SL=155.861 TP=156.811,USDJPY
+2026-03-02 05:00:00,7591,exit,position 145 closed at 156.806 (take_profit),USDJPY
+2026-03-05 10:00:00,7668,entry,order 146 (market buy @ 157.153) filled at 157.158 size 0.34 SL=156.77 TP=157.935,USDJPY
+2026-03-06 11:00:00,7693,exit,position 146 closed at 157.93 (take_profit),USDJPY
+2026-03-10 21:00:00,7752,entry,order 147 (market buy @ 158.029) filled at 158.034 size 0.36 SL=157.662 TP=158.778,USDJPY
+2026-03-11 15:00:00,7770,exit,position 147 closed at 158.773 (take_profit),USDJPY
+2026-03-17 03:00:00,7854,entry,order 148 (market buy @ 159.364) filled at 159.369 size 0.49 SL=159.088 TP=159.93,USDJPY
+2026-03-17 08:00:00,7859,exit,position 148 closed at 159.083 (stop_loss),USDJPY
+2026-03-18 13:00:00,7888,entry,order 149 (market buy @ 159.438) filled at 159.443 size 0.45 SL=159.144 TP=160.041,USDJPY
+2026-03-19 08:00:00,7907,exit,position 149 closed at 159.139 (stop_loss),USDJPY
+2026-03-20 10:00:00,7933,entry,order 150 (market buy @ 158.828) filled at 158.833 size 0.4 SL=158.497 TP=159.506,USDJPY
+2026-03-23 00:00:00,7947,exit,position 150 closed at 159.501 (take_profit),USDJPY
+2026-03-23 13:00:00,7960,entry,order 151 (market sell @ 158.508) filled at 158.503 size 0.28 SL=158.993 TP=157.522,USDJPY
+2026-03-24 17:00:00,7988,exit,position 151 closed at 158.998 (stop_loss),USDJPY
+2026-03-25 01:00:00,7996,entry,order 152 (market sell @ 158.645) filled at 158.64 size 0.37 SL=159.005 TP=157.909,USDJPY
+2026-03-25 05:00:00,8000,exit,position 152 closed at 159.01 (stop_loss),USDJPY
+2026-03-31 01:00:00,8092,entry,order 153 (market buy @ 159.878) filled at 159.883 size 0.51 SL=159.621 TP=160.408,USDJPY
+2026-03-31 02:00:00,8093,exit,position 153 closed at 159.616 (stop_loss),USDJPY
+2026-04-02 02:00:00,8141,entry,order 154 (market buy @ 159.281) filled at 159.286 size 0.33 SL=158.889 TP=160.08,USDJPY
+2026-04-07 22:00:00,8233,exit,position 154 closed at 158.884 (stop_loss),USDJPY
+2026-04-15 08:00:00,8363,entry,order 155 (market sell @ 158.928) filled at 158.923 size 0.63 SL=159.132 TP=158.505,USDJPY
+2026-04-15 12:00:00,8367,exit,position 155 closed at 159.137 (stop_loss),USDJPY
+2026-04-15 22:00:00,8377,entry,order 156 (market sell @ 158.953) filled at 158.948 size 0.54 SL=159.19 TP=158.465,USDJPY
+2026-04-16 03:00:00,8382,exit,position 156 closed at 158.47 (take_profit),USDJPY
+2026-04-17 13:00:00,8416,entry,order 157 (market sell @ 158.406) filled at 158.401 size 0.47 SL=158.682 TP=157.839,USDJPY
+2026-04-17 14:00:00,8417,exit,position 157 closed at 157.844 (take_profit),USDJPY
+2026-04-20 14:00:00,8441,entry,order 158 (market sell @ 158.632) filled at 158.627 size 0.43 SL=158.942 TP=157.997,USDJPY
+2026-04-21 00:00:00,8451,exit,position 158 closed at 158.947 (stop_loss),USDJPY
+2026-04-27 20:00:00,8567,entry,order 159 (market buy @ 159.411) filled at 159.416 size 0.7 SL=159.223 TP=159.801,USDJPY
+2026-04-28 03:00:00,8574,exit,position 159 closed at 159.218 (stop_loss),USDJPY
+2026-04-28 05:00:00,8576,entry,order 160 (market sell @ 159.08) filled at 159.075 size 0.6 SL=159.296 TP=158.633,USDJPY
+2026-04-28 06:00:00,8577,exit,position 160 closed at 159.301 (stop_loss),USDJPY
+2026-04-28 09:00:00,8580,entry,order 161 (market buy @ 159.471) filled at 159.476 size 0.5 SL=159.215 TP=159.999,USDJPY
+2026-04-29 13:00:00,8608,exit,position 161 closed at 159.994 (take_profit),USDJPY
+2026-04-30 10:00:00,8629,entry,order 162 (market sell @ 159.339) filled at 159.334 size 0.35 SL=159.72 TP=158.562,USDJPY
+2026-04-30 10:00:00,8629,exit,position 162 closed at 158.567 (take_profit),USDJPY
+2026-05-04 04:00:00,8671,entry,order 163 (market sell @ 156.201) filled at 156.196 size 0.23 SL=156.783 TP=155.022,USDJPY
+2026-05-04 04:00:00,8671,exit,position 163 closed at 156.788 (stop_loss),USDJPY
+2026-05-06 05:00:00,8720,entry,order 164 (market sell @ 155.929) filled at 155.924 size 0.25 SL=156.465 TP=154.842,USDJPY
+2026-05-06 07:00:00,8722,exit,position 164 closed at 156.47 (stop_loss),USDJPY
+2026-05-08 14:00:00,8777,entry,order 165 (market sell @ 156.515) filled at 156.51 size 0.52 SL=156.769 TP=155.992,USDJPY
+2026-05-08 19:00:00,8782,exit,position 165 closed at 156.774 (stop_loss),USDJPY
+2026-05-20 09:00:00,8964,entry,order 166 (market buy @ 159.039) filled at 159.044 size 0.64 SL=158.837 TP=159.458,USDJPY
+2026-05-20 14:00:00,8969,exit,position 166 closed at 158.832 (stop_loss),USDJPY
+2026-05-21 06:00:00,8985,entry,order 167 (market buy @ 159.006) filled at 159.011 size 0.72 SL=158.829 TP=159.375,USDJPY
+2026-05-21 17:00:00,8996,exit,position 167 closed at 158.824 (stop_loss),USDJPY
+2026-05-22 01:00:00,9004,entry,order 168 (market buy @ 159.089) filled at 159.094 size 0.65 SL=158.892 TP=159.498,USDJPY
+2026-05-24 21:00:00,9024,exit,position 168 closed at 158.773 (stop_loss),USDJPY
+2026-05-26 03:00:00,9054,entry,order 169 (market buy @ 158.941) filled at 158.946 size 1.24 SL=158.842 TP=159.153,USDJPY
+2026-05-26 07:00:00,9058,exit,position 169 closed at 159.148 (take_profit),USDJPY
+2026-05-31 23:00:00,9146,entry,order 170 (market buy @ 159.386) filled at 159.391 size 0.97 SL=159.256 TP=159.661,USDJPY
+2026-06-01 13:00:00,9160,exit,position 170 closed at 159.656 (take_profit),USDJPY
+2026-06-03 13:00:00,9208,entry,order 171 (market buy @ 159.909) filled at 159.914 size 0.74 SL=159.733 TP=160.275,USDJPY
+2026-06-04 04:00:00,9223,exit,position 171 closed at 159.728 (stop_loss),USDJPY
+2026-06-04 16:00:00,9235,entry,order 172 (market buy @ 159.969) filled at 159.974 size 0.85 SL=159.818 TP=160.285,USDJPY
+2026-06-05 13:00:00,9256,exit,position 172 closed at 159.813 (stop_loss),USDJPY
+2026-06-08 20:00:00,9287,entry,order 173 (market buy @ 160.209) filled at 160.214 size 0.74 SL=160.038 TP=160.567,USDJPY
+2026-06-08 21:00:00,9288,exit,position 173 closed at 160.033 (stop_loss),USDJPY
+2026-06-15 16:00:00,9403,entry,order 174 (market buy @ 160.195) filled at 160.2 size 0.81 SL=160.04 TP=160.521,USDJPY
+2026-06-17 19:00:00,9454,exit,position 174 closed at 160.516 (take_profit),USDJPY
+2026-06-17 20:00:00,9455,entry,order 175 (market buy @ 160.718) filled at 160.723 size 0.73 SL=160.543 TP=161.083,USDJPY
+2026-06-17 21:00:00,9456,exit,position 175 closed at 160.534 (stop_loss),USDJPY
+2026-06-23 18:00:00,9549,entry,order 176 (market buy @ 161.556) filled at 161.561 size 0.69 SL=161.371 TP=161.941,USDJPY
+2026-06-25 11:00:00,9590,exit,position 176 closed at 161.936 (take_profit),USDJPY
+2026-06-25 18:00:00,9597,entry,order 177 (market buy @ 161.775) filled at 161.78 size 0.82 SL=161.617 TP=162.106,USDJPY
+2026-06-25 21:00:00,9600,exit,position 177 closed at 161.612 (stop_loss),USDJPY
+2026-06-26 18:00:00,9621,entry,order 178 (market buy @ 161.766) filled at 161.771 size 0.87 SL=161.619 TP=162.075,USDJPY
+2026-06-30 00:00:00,9651,exit,position 178 closed at 162.07 (take_profit),USDJPY
+2026-07-07 21:00:00,9792,entry,order 179 (market buy @ 162.057) filled at 162.062 size 0.64 SL=161.854 TP=162.478,USDJPY
+2026-07-08 08:00:00,9803,exit,position 179 closed at 162.473 (take_profit),USDJPY
+2026-07-09 12:00:00,9831,entry,order 180 (market buy @ 162.47) filled at 162.475 size 0.81 SL=162.306 TP=162.812,USDJPY
+2026-07-09 13:00:00,9832,exit,position 180 closed at 162.301 (stop_loss),USDJPY
+2026-07-13 01:00:00,9868,entry,order 181 (market buy @ 162.089) filled at 162.094 size 0.48 SL=161.813 TP=162.656,USDJPY
+2026-07-14 12:00:00,9903,exit,position 181 closed at 161.808 (stop_loss),USDJPY
+2026-07-15 08:00:00,9923,entry,order 182 (market buy @ 162.263) filled at 162.268 size 0.7 SL=162.077 TP=162.65,USDJPY
+2026-07-15 15:00:00,9930,exit,position 182 closed at 162.072 (stop_loss),USDJPY
+2026-07-16 12:00:00,9951,entry,order 183 (market buy @ 162.154) filled at 162.159 size 0.78 SL=161.989 TP=162.499,USDJPY
+2026-07-16 16:00:00,9955,exit,position 183 closed at 162.494 (take_profit),USDJPY
+2026-07-20 11:00:00,9998,entry,order 184 (market buy @ 162.399) filled at 162.404 size 1.03 SL=162.272 TP=162.668,USDJPY
+2026-07-20 11:00:00,9998,exit,position 184 closed at 162.267 (stop_loss),USDJPY
+2026-07-20 14:00:00,10001,entry,order 185 (market buy @ 162.474) filled at 162.479 size 0.92 SL=162.333 TP=162.771,USDJPY
+2026-07-21 12:00:00,10023,exit,position 185 closed at 162.766 (take_profit),USDJPY
+2026-07-27 15:00:00,10122,entry,order 186 (market buy @ 163.705) filled at 163.71 size 0.92 SL=163.561 TP=164.008,USDJPY
+2026-07-29 03:00:00,10158,exit,position 186 closed at 163.556 (stop_loss),USDJPY
+2026-07-29 15:00:00,10170,entry,order 187 (market buy @ 163.886) filled at 163.891 size 0.74 SL=163.708 TP=164.258,USDJPY
+2026-07-29 18:00:00,10173,exit,position 187 closed at 163.703 (stop_loss),USDJPY
+2026-07-29 19:00:00,10174,entry,order 188 (market sell @ 163.315) filled at 163.31 size 0.62 SL=163.527 TP=162.876,USDJPY
+2026-07-29 20:00:00,10175,exit,position 188 closed at 163.532 (stop_loss),USDJPY
+2026-07-30 09:00:00,10188,entry,order 189 (market buy @ 163.644) filled at 163.649 size 0.64 SL=163.444 TP=164.06,USDJPY
+2026-07-30 09:00:00,10188,exit,position 189 closed at 163.439 (stop_loss),USDJPY
+2026-07-30 10:00:00,10189,entry,order 190 (market sell @ 163.305) filled at 163.3 size 0.57 SL=163.53 TP=162.84,USDJPY
+2026-07-30 10:00:00,10189,exit,position 190 closed at 162.845 (take_profit),USDJPY
+2026-08-05 04:00:00,10279,entry,order 191 (market sell @ 157.418) filled at 157.413 size 0.36 SL=157.779 TP=156.681,USDJPY
+2026-08-05 08:00:00,10283,exit,position 191 closed at 157.784 (stop_loss),USDJPY
+2026-08-05 15:00:00,10290,entry,order 192 (market sell @ 157.491) filled at 157.486 size 0.39 SL=157.825 TP=156.808,USDJPY
+2026-08-06 06:00:00,10305,exit,position 192 closed at 157.83 (stop_loss),USDJPY
+2026-08-07 13:00:00,10336,entry,order 193 (market sell @ 157.378) filled at 157.373 size 0.35 SL=157.741 TP=156.636,USDJPY
+2026-08-07 13:00:00,10336,exit,position 193 closed at 157.746 (stop_loss),USDJPY
+2026-08-12 12:00:00,10407,entry,order 194 (market sell @ 159.095) filled at 159.09 size 0.59 SL=159.31 TP=158.649,USDJPY
+2026-08-12 16:00:00,10411,exit,position 194 closed at 159.315 (stop_loss),USDJPY
+2026-08-12 18:00:00,10413,entry,order 195 (market buy @ 159.493) filled at 159.498 size 0.46 SL=159.219 TP=160.056,USDJPY
+2026-08-13 04:00:00,10423,exit,position 195 closed at 159.214 (stop_loss),USDJPY
+2026-08-13 17:00:00,10436,entry,order 196 (market buy @ 159.476) filled at 159.481 size 0.52 SL=159.237 TP=159.968,USDJPY
+2026-08-14 05:00:00,10448,exit,position 196 closed at 159.232 (stop_loss),USDJPY
+2026-08-14 20:00:00,10463,entry,order 197 (market buy @ 159.359) filled at 159.364 size 0.57 SL=159.144 TP=159.804,USDJPY
+2026-08-16 23:00:00,10466,exit,position 197 closed at 159.139 (stop_loss),USDJPY
+2026-08-17 14:00:00,10481,entry,order 198 (market buy @ 159.261) filled at 159.266 size 0.59 SL=159.055 TP=159.688,USDJPY
+2026-08-18 04:00:00,10495,exit,position 198 closed at 159.683 (take_profit),USDJPY
+2026-08-21 09:00:00,10572,entry,order 199 (market sell @ 158.523) filled at 158.518 size 0.42 SL=158.82 TP=157.914,USDJPY
+2026-08-21 12:00:00,10575,exit,position 199 closed at 158.825 (stop_loss),USDJPY
+2026-08-26 14:00:00,10649,entry,order 200 (market buy @ 159.391) filled at 159.396 size 0.62 SL=159.192 TP=159.803,USDJPY
+2026-08-26 20:00:00,10655,exit,position 200 closed at 159.187 (stop_loss),USDJPY
+2026-09-01 04:00:00,10735,entry,order 201 (market buy @ 159.803) filled at 159.808 size 0.7 SL=159.629 TP=160.166,USDJPY
+2026-09-01 12:00:00,10743,exit,position 201 closed at 160.161 (take_profit),USDJPY
+2026-09-11 12:00:00,10935,entry,order 202 (market sell @ 154.025) filled at 154.02 size 0.35 SL=154.379 TP=153.303,USDJPY
+2026-09-11 12:00:00,10935,exit,position 202 closed at 154.384 (stop_loss),USDJPY
+2026-09-21 05:00:00,11072,entry,order 203 (market buy @ 157.017) filled at 157.022 size 0.29 SL=156.597 TP=157.871,USDJPY
+2026-09-23 08:00:00,11123,exit,position 203 closed at 157.866 (take_profit),USDJPY
+2026-09-29 05:00:00,11216,entry,order 204 (market buy @ 157.539) filled at 157.544 size 0.35 SL=157.185 TP=158.261,USDJPY
+2026-09-29 11:00:00,11222,exit,position 204 closed at 157.18 (stop_loss),USDJPY
+2026-09-29 12:00:00,11223,entry,order 205 (market sell @ 157.16) filled at 157.155 size 0.33 SL=157.54 TP=156.385,USDJPY
+2026-09-29 14:00:00,11225,exit,position 205 closed at 157.545 (stop_loss),USDJPY
+2026-09-29 15:00:00,11226,entry,order 206 (market buy @ 157.571) filled at 157.576 size 0.31 SL=157.179 TP=158.369,USDJPY
+2026-09-29 18:00:00,11229,exit,position 206 closed at 157.174 (stop_loss),USDJPY
+2026-09-29 19:00:00,11230,entry,order 207 (market sell @ 157.215) filled at 157.21 size 0.33 SL=157.589 TP=156.453,USDJPY
+2026-09-30 02:00:00,11237,exit,position 207 closed at 156.458 (take_profit),USDJPY
+2026-09-30 18:00:00,11253,entry,order 208 (market buy @ 157.303) filled at 157.308 size 0.34 SL=156.936 TP=158.052,USDJPY
+2026-10-01 01:00:00,11260,exit,position 208 closed at 158.047 (take_profit),USDJPY
+2026-10-04 22:00:00,11305,entry,order 209 (market buy @ 157.842) filled at 157.847 size 0.34 SL=157.474 TP=158.593,USDJPY
+2026-10-05 01:00:00,11308,exit,position 209 closed at 157.469 (stop_loss),USDJPY
+2026-10-05 03:00:00,11310,entry,order 210 (market buy @ 157.994) filled at 157.999 size 0.31 SL=157.596 TP=158.805,USDJPY
+2026-10-05 08:00:00,11315,exit,position 210 closed at 157.591 (stop_loss),USDJPY
+2026-10-06 03:00:00,11334,entry,order 211 (market buy @ 157.999) filled at 158.004 size 0.45 SL=157.725 TP=158.561,USDJPY
+2026-10-08 00:00:00,11379,exit,position 211 closed at 157.72 (stop_loss),USDJPY
+2026-10-08 06:00:00,11385,entry,order 212 (market buy @ 158.209) filled at 158.214 size 0.46 SL=157.945 TP=158.752,USDJPY
+2026-10-08 17:00:00,11396,exit,position 212 closed at 157.94 (stop_loss),USDJPY
+2026-10-08 18:00:00,11397,entry,order 213 (market sell @ 157.722) filled at 157.717 size 0.43 SL=158.005 TP=157.141,USDJPY
+2026-10-08 23:00:00,11402,exit,position 213 closed at 158.01 (stop_loss),USDJPY
+2026-10-09 06:00:00,11409,entry,order 214 (market buy @ 158.152) filled at 158.157 size 0.46 SL=157.889 TP=158.692,USDJPY
+2026-10-12 14:00:00,11441,exit,position 214 closed at 158.687 (take_profit),USDJPY
+2026-10-13 23:00:00,11474,entry,order 215 (market buy @ 158.339) filled at 158.344 size 0.64 SL=158.147 TP=158.737,USDJPY
+2026-10-14 04:00:00,11479,exit,position 215 closed at 158.142 (stop_loss),USDJPY
+2026-10-14 09:00:00,11484,entry,order 216 (market buy @ 158.459) filled at 158.464 size 0.6 SL=158.257 TP=158.879,USDJPY
+2026-10-14 13:00:00,11488,exit,position 216 closed at 158.874 (take_profit),USDJPY
+2026-10-15 19:00:00,11518,entry,order 217 (market buy @ 158.128) filled at 158.133 size 0.37 SL=157.789 TP=158.821,USDJPY
+2026-10-15 21:00:00,11520,exit,position 217 closed at 157.784 (stop_loss),USDJPY
+2026-10-16 04:00:00,11527,entry,order 218 (market sell @ 157.884) filled at 157.879 size 0.42 SL=158.174 TP=157.289,USDJPY
+2026-10-16 16:00:00,11539,exit,position 218 closed at 158.179 (stop_loss),USDJPY
+2026-10-16 17:00:00,11540,entry,order 219 (market buy @ 158.241) filled at 158.246 size 0.39 SL=157.934 TP=158.871,USDJPY
+2026-10-18 21:00:00,11544,exit,position 219 closed at 157.912 (stop_loss),USDJPY
+2026-10-18 23:00:00,11546,entry,order 220 (market sell @ 157.901) filled at 157.896 size 0.44 SL=158.176 TP=157.337,USDJPY
+2026-10-19 08:00:00,11555,exit,position 220 closed at 158.181 (stop_loss),USDJPY
+2026-10-20 07:00:00,11578,entry,order 221 (market sell @ 158.137) filled at 158.132 size 0.62 SL=158.329 TP=157.738,USDJPY
+2026-10-21 00:00:00,11595,exit,position 221 closed at 158.334 (stop_loss),USDJPY
+2026-10-21 05:00:00,11600,entry,order 222 (market sell @ 158.097) filled at 158.092 size 0.62 SL=158.285 TP=157.706,USDJPY
+2026-10-21 18:00:00,11613,exit,position 222 closed at 158.29 (stop_loss),USDJPY
+2026-10-21 20:00:00,11615,entry,order 223 (market buy @ 158.189) filled at 158.194 size 0.57 SL=157.986 TP=158.61,USDJPY
+2026-10-21 21:00:00,11616,exit,position 223 closed at 157.981 (stop_loss),USDJPY
+2026-10-22 01:00:00,11620,entry,order 224 (market buy @ 158.161) filled at 158.166 size 0.57 SL=157.961 TP=158.577,USDJPY
+2026-10-22 02:00:00,11621,exit,position 224 closed at 157.956 (stop_loss),USDJPY
+2026-10-26 03:00:00,11670,entry,order 225 (market sell @ 156.731) filled at 156.726 size 0.31 SL=157.102 TP=155.974,USDJPY
+2026-10-26 06:00:00,11673,exit,position 225 closed at 157.107 (stop_loss),USDJPY
+2026-10-28 22:00:00,11737,entry,order 226 (market sell @ 157.667) filled at 157.662 size 0.45 SL=157.915 TP=157.156,USDJPY
+2026-10-29 00:00:00,11739,exit,position 226 closed at 157.92 (stop_loss),USDJPY
+2026-10-29 11:00:00,11750,entry,order 227 (market buy @ 158.012) filled at 158.017 size 0.45 SL=157.767 TP=158.518,USDJPY
+2026-10-29 13:00:00,11752,exit,position 227 closed at 157.762 (stop_loss),USDJPY
+2026-10-29 18:00:00,11757,entry,order 228 (market buy @ 157.898) filled at 157.903 size 0.43 SL=157.642 TP=158.425,USDJPY
+2026-10-29 20:00:00,11759,exit,position 228 closed at 157.637 (stop_loss),USDJPY
+2026-10-29 21:00:00,11760,entry,order 229 (market sell @ 157.692) filled at 157.687 size 0.42 SL=157.953 TP=157.155,USDJPY
+2026-10-30 03:00:00,11766,exit,position 229 closed at 157.16 (take_profit),USDJPY
+2026-11-04 03:00:00,11837,entry,order 230 (market sell @ 157.695) filled at 157.69 size 0.34 SL=158.024 TP=157.021,USDJPY
+2026-11-04 05:00:00,11839,exit,position 230 closed at 158.029 (stop_loss),USDJPY
+2026-11-04 11:00:00,11845,entry,order 231 (market buy @ 158.536) filled at 158.541 size 0.32 SL=158.188 TP=159.248,USDJPY
+2026-11-04 17:00:00,11851,exit,position 231 closed at 158.183 (stop_loss),USDJPY
+2026-11-05 12:00:00,11870,entry,order 232 (market buy @ 158.375) filled at 158.38 size 0.39 SL=158.093 TP=158.954,USDJPY
+2026-11-05 14:00:00,11872,exit,position 232 closed at 158.088 (stop_loss),USDJPY
+2026-11-05 16:00:00,11874,entry,order 233 (market sell @ 157.873) filled at 157.868 size 0.33 SL=158.205 TP=157.194,USDJPY
+2026-11-06 09:00:00,11891,exit,position 233 closed at 158.21 (stop_loss),USDJPY
+2026-11-09 08:00:00,11914,entry,order 234 (market sell @ 157.955) filled at 157.95 size 0.37 SL=158.244 TP=157.361,USDJPY
+2026-11-10 12:00:00,11942,exit,position 234 closed at 158.249 (stop_loss),USDJPY
+2026-11-17 23:00:00,12073,entry,order 235 (market buy @ 159.431) filled at 159.436 size 0.45 SL=159.197 TP=159.913,USDJPY
+2026-11-18 04:00:00,12078,exit,position 235 closed at 159.192 (stop_loss),USDJPY
+2026-11-18 13:00:00,12087,entry,order 236 (market buy @ 159.447) filled at 159.452 size 0.43 SL=159.203 TP=159.949,USDJPY
+2026-11-18 14:00:00,12088,exit,position 236 closed at 159.198 (stop_loss),USDJPY
+2026-11-19 01:00:00,12099,entry,order 237 (market buy @ 159.403) filled at 159.408 size 0.49 SL=159.193 TP=159.838,USDJPY
+2026-11-19 09:00:00,12107,exit,position 237 closed at 159.833 (take_profit),USDJPY
+2026-11-23 23:00:00,12169,entry,order 238 (market sell @ 159.002) filled at 158.997 size 0.42 SL=159.257 TP=158.477,USDJPY
+2026-11-24 06:00:00,12176,exit,position 238 closed at 159.262 (stop_loss),USDJPY
+2026-11-24 07:00:00,12177,entry,order 239 (market buy @ 159.346) filled at 159.351 size 0.4 SL=159.082 TP=159.89,USDJPY
+2026-11-24 12:00:00,12182,exit,position 239 closed at 159.077 (stop_loss),USDJPY
+2026-11-25 17:00:00,12211,entry,order 240 (market sell @ 158.705) filled at 158.7 size 0.32 SL=159.025 TP=158.051,USDJPY
+2026-11-25 18:00:00,12212,exit,position 240 closed at 159.03 (stop_loss),USDJPY
+2026-11-26 10:00:00,12228,entry,order 241 (market buy @ 159.223) filled at 159.228 size 0.43 SL=158.986 TP=159.712,USDJPY
+2026-11-30 06:00:00,12272,exit,position 241 closed at 159.707 (take_profit),USDJPY
+2026-12-03 06:00:00,12344,entry,order 242 (market buy @ 160.919) filled at 160.924 size 0.42 SL=160.672 TP=161.428,USDJPY
+2026-12-03 08:00:00,12346,exit,position 242 closed at 160.667 (stop_loss),USDJPY
+2026-12-03 21:00:00,12359,entry,order 243 (market buy @ 160.855) filled at 160.86 size 0.35 SL=160.563 TP=161.454,USDJPY
+2026-12-04 13:00:00,12375,exit,position 243 closed at 160.558 (stop_loss),USDJPY
+2026-12-07 03:00:00,12389,entry,order 244 (market buy @ 160.968) filled at 160.973 size 0.4 SL=160.712 TP=161.495,USDJPY
+2026-12-07 06:00:00,12392,exit,position 244 closed at 160.707 (stop_loss),USDJPY
+2026-12-08 08:00:00,12418,entry,order 245 (market buy @ 160.534) filled at 160.539 size 0.47 SL=160.317 TP=160.984,USDJPY
+2026-12-08 14:00:00,12424,exit,position 245 closed at 160.587 (end_of_data),USDJPY

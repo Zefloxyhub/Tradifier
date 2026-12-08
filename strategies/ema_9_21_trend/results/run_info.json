@@ -1,0 +1,153 @@
+{
+  "run_at_utc": "2026-12-08 14:05:17",
+  "engine_version": "1.0.0",
+  "engine_fingerprint": "35231d287ce086d9",
+  "git_commit": "915e0b5",
+  "strategy_file_sha256": "1156af58ef4eb5b593eb9b46c4fdba51b4c177620606b011596f86e8d972e327",
+  "strategy_class": "Ema921Trend",
+  "params": {
+    "fast": 9,
+    "slow": 21,
+    "trend": 200,
+    "atr_len": 14,
+    "atr_stop": 1.5,
+    "rr": 2.0,
+    "adx_len": 14,
+    "adx_min": 20,
+    "htf": "4h",
+    "htf_ema": 50,
+    "be_at_r": 1.0
+  },
+  "overrides": [],
+  "datasets": [
+    {
+      "symbol": "EURUSD",
+      "path": "data/mt5/EURUSD_H1.csv",
+      "sha256": "eaa6c98b7379e89ee0b65cbb271f7e1a9a059ddc113628aa46e59adce4336db8",
+      "timeframe": "1h",
+      "bars": 12424,
+      "start": "2024-12-08 22:00:00",
+      "end": "2026-12-08 13:00:00",
+      "warnings": [
+        "108 gaps longer than 20x the normal bar spacing (largest 2 days 02:00:00)"
+      ],
+      "lookahead_check": {
+        "passed": true,
+        "checked_bars": 30,
+        "leaky_columns": {}
+      }
+    },
+    {
+      "symbol": "GBPUSD",
+      "path": "data/mt5/GBPUSD_H1.csv",
+      "sha256": "33b49a737321960616fd721f33d9e92319fef6d980294c933fb78feedc4d0973",
+      "timeframe": "1h",
+      "bars": 12424,
+      "start": "2024-12-08 22:00:00",
+      "end": "2026-12-08 13:00:00",
+      "warnings": [
+        "108 gaps longer than 20x the normal bar spacing (largest 2 days 02:00:00)"
+      ],
+      "lookahead_check": {
+        "passed": true,
+        "checked_bars": 30,
+        "leaky_columns": {}
+      }
+    },
+    {
+      "symbol": "USDJPY",
+      "path": "data/mt5/USDJPY_H1.csv",
+      "sha256": "ebb360b38ee789b3b2c026cfd345bb937891b77a148ceaf9036e11e4794f4450",
+      "timeframe": "1h",
+      "bars": 12425,
+      "start": "2024-12-08 22:00:00",
+      "end": "2026-12-08 14:00:00",
+      "warnings": [
+        "108 gaps longer than 20x the normal bar spacing (largest 2 days 02:00:00)"
+      ],
+      "lookahead_check": {
+        "passed": true,
+        "checked_bars": 30,
+        "leaky_columns": {}
+      }
+    }
+  ],
+  "config": {
+    "name": "ema_9_21_trend",
+    "description": "EMA 9/21 crossover with EMA 200 trend filter, 1.5 ATR stop, 2R target (H1)",
+    "data": [
+      {
+        "path": "data/mt5/EURUSD_H1.csv",
+        "symbol": "EURUSD",
+        "costs": {
+          "spread": 8e-05
+        },
+        "contract": {
+          "multiplier": 100000
+        }
+      },
+      {
+        "path": "data/mt5/GBPUSD_H1.csv",
+        "symbol": "GBPUSD",
+        "costs": {
+          "spread": 0.0001
+        },
+        "contract": {
+          "multiplier": 100000
+        }
+      },
+      {
+        "path": "data/mt5/USDJPY_H1.csv",
+        "symbol": "USDJPY",
+        "costs": {
+          "spread": 0.01
+        },
+        "contract": {
+          "multiplier": 649.54
+        }
+      }
+    ],
+    "start": null,
+    "end": null,
+    "dayfirst": false,
+    "capital": 10000,
+    "sizing": {
+      "mode": "risk_percent",
+      "value": 1.0,
+      "max_leverage": 100,
+      "size_step": 0.01,
+      "min_size": 0.01
+    },
+    "costs": {
+      "commission_pct": 0.0,
+      "commission_per_unit": 0.0,
+      "commission_per_order": 0.0,
+      "spread": 0.0,
+      "slippage": 0.0,
+      "slippage_pct": 0.0
+    },
+    "contract": {
+      "multiplier": 1
+    },
+    "execution": {
+      "intrabar": "worst",
+      "close_at_end": true,
+      "oco": true
+    },
+    "params": {},
+    "analysis": {
+      "oos_fraction": 0.25,
+      "monte_carlo_runs": 2000,
+      "lookahead_check": true,
+      "lookahead_samples": 25,
+      "seed": 42
+    },
+    "pass_criteria": {
+      "min_trades": 30,
+      "min_profit_factor": 1.2,
+      "min_expectancy_r": 0.1,
+      "max_drawdown_pct": 30,
+      "min_oos_expectancy_r": 0.0
+    }
+  }
+}

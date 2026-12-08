@@ -13,7 +13,7 @@ data:
   - path: data/mt5/USDJPY_H1.csv
     symbol: USDJPY
     costs: {spread: 0.010}
-    contract: {multiplier: 622.47}
+    contract: {multiplier: 649.54}
 
 capital: 10000
 
@@ -41,6 +41,9 @@ execution:
   oco: true
 
 params: {}
+
+analysis:
+  oos_fraction: 0.25   # last 6 of 24 months reported separately
 
 pass_criteria:
   min_trades: 30
