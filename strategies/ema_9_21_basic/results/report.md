@@ -4,7 +4,7 @@ _EMA 9/21 crossover with EMA 200 trend filter, 1.5 ATR stop, 2R target (H1) - or
 
 **Verdict: ❌ NOT PROVEN (fails criteria)**
 
-Period **2024-12-08 22:00 → 2026-12-08 14:00** (2.00 years) · Data: EURUSD (1h), GBPUSD (1h), USDJPY (1h) · Run 2026-12-08 14:05:15 UTC · engine 1.0.0 (35231d287ce086d9)
+Period **2024-12-08 22:00 → 2026-12-08 14:00** (2.00 years) · Data: EURUSD (1h), GBPUSD (1h), USDJPY (1h) · Run 2026-12-10 18:02:33 UTC · engine 1.0.0 (1c9648853b174563)
 
 ![equity](equity.svg)
 
@@ -64,6 +64,8 @@ _Multiple datasets: each symbol trades its own sub-account of 10,000.00; combine
 | Gross loss | -44,160.52 |
 | Long trades | 390 |
 | Short trades | 349 |
+| Average stop distance (pips) | – |
+| Average target distance (pips) | – |
 | Average bars in trade | 10.70 |
 | Average holding time | 0 days 16:05:46 |
 | Average MFE (best open profit, R) | +1.06R |
@@ -103,6 +105,21 @@ _Multiple datasets: each symbol trades its own sub-account of 10,000.00; combine
 | EURUSD | 253 | 32.81% | -1,542.57 | 0.90 | -0.06R | -14.67R |
 | GBPUSD | 241 | 32.37% | -1,440.66 | 0.90 | -0.06R | -13.64R |
 | USDJPY | 245 | 29.39% | -3,179.16 | 0.79 | -0.15R | -36.65R |
+
+
+## By quarter (sequential periods — walk-forward view with fixed rules)
+
+| period | trades | win_rate_pct | profit_factor | expectancy_r | total_r | net_profit |
+|---|---|---|---|---|---|---|
+| 2024Q4 | 12 | 16.67% | 0.38 | -0.52R | -6.27R | -616.46 |
+| 2025Q1 | 103 | 27.18% | 0.73 | -0.20R | -20.26R | -1,973.98 |
+| 2025Q2 | 89 | 33.71% | 0.96 | -0.02R | -1.69R | -223.69 |
+| 2025Q3 | 77 | 33.77% | 0.96 | -0.01R | -0.94R | -168.42 |
+| 2025Q4 | 91 | 27.47% | 0.73 | -0.20R | -17.93R | -1,580.42 |
+| 2026Q1 | 89 | 26.97% | 0.70 | -0.23R | -20.45R | -1,668.53 |
+| 2026Q2 | 92 | 32.61% | 0.90 | -0.07R | -6.76R | -506.66 |
+| 2026Q3 | 94 | 36.17% | 1.05 | +0.05R | +4.93R | 219.11 |
+| 2026Q4 | 92 | 36.96% | 1.08 | +0.05R | +4.40R | 356.66 |
 
 
 ## Stability: first part vs last part of the period

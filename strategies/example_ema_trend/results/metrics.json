@@ -233,5 +233,80 @@
       "expectancy_r": 2.0,
       "total_r": 106.0
     }
-  ]
+  ],
+  "by_quarter": [
+    {
+      "period": "2020Q1",
+      "trades": 21,
+      "win_rate_pct": 19.047619047619047,
+      "profit_factor": 0.4716812106523803,
+      "expectancy_r": -0.42857142857142855,
+      "total_r": -9.0,
+      "net_profit": -875.7117842813832
+    },
+    {
+      "period": "2020Q2",
+      "trades": 16,
+      "win_rate_pct": 50.0,
+      "profit_factor": 1.9653980581842845,
+      "expectancy_r": 0.5,
+      "total_r": 8.0,
+      "net_profit": 740.3673512159073
+    },
+    {
+      "period": "2020Q3",
+      "trades": 19,
+      "win_rate_pct": 26.31578947368421,
+      "profit_factor": 0.6991362712041165,
+      "expectancy_r": -0.21052631578947367,
+      "total_r": -4.0,
+      "net_profit": -402.817540477339
+    },
+    {
+      "period": "2020Q4",
+      "trades": 21,
+      "win_rate_pct": 42.857142857142854,
+      "profit_factor": 1.477725676307744,
+      "expectancy_r": 0.2857142857142857,
+      "total_r": 6.0,
+      "net_profit": 561.2002827590198
+    },
+    {
+      "period": "2021Q1",
+      "trades": 23,
+      "win_rate_pct": 30.434782608695656,
+      "profit_factor": 0.8545537212642687,
+      "expectancy_r": -0.08695652173913043,
+      "total_r": -2.0,
+      "net_profit": -219.9321391732203
+    },
+    {
+      "period": "2021Q2",
+      "trades": 20,
+      "win_rate_pct": 30.0,
+      "profit_factor": 0.8472916630768839,
+      "expectancy_r": -0.1,
+      "total_r": -2.0,
+      "net_profit": -212.24816695382964
+    },
+    {
+      "period": "2021Q3",
+      "trades": 12,
+      "win_rate_pct": 41.66666666666667,
+      "profit_factor": 1.4102038430210422,
+      "expectancy_r": 0.25,
+      "total_r": 3.0,
+      "net_profit": 278.8585885927759
+    },
+    {
+      "period": "2021Q4",
+      "trades": 17,
+      "win_rate_pct": 52.94117647058824,
+      "profit_factor": 2.201200813408635,
+      "expectancy_r": 0.5882352941176471,
+      "total_r": 10.0,
+      "net_profit": 1014.2646534001888
+    }
+  ],
+  "strategy_counters": {}
 }

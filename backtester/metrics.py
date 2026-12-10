@@ -101,6 +101,9 @@ def trade_stats(tr: pd.DataFrame, zero_tol: float = 1e-9) -> dict:
         "long_trades": int((tr["direction"] == "long").sum()),
         "short_trades": int((tr["direction"] == "short").sum()),
     })
+    for col, key in (("stop_pips", "avg_stop_pips"), ("target_pips", "avg_target_pips")):
+        if col in tr and tr[col].notna().any():
+            out[key] = float(tr[col].mean())
     hold = (pd.to_datetime(tr["exit_time"]) - pd.to_datetime(tr["entry_time"]))
     out["avg_holding_time"] = str(hold.mean().round("s")) if n else ""
     return out
@@ -195,6 +198,22 @@ def breakdown(tr: pd.DataFrame, by: str) -> pd.DataFrame:
         rows.append({by: key, "trades": s["trades"], "win_rate_pct": s["win_rate_pct"],
                      "net_profit": s["net_profit"], "profit_factor": s["profit_factor"],
                      "expectancy_r": s["expectancy_r"], "total_r": s["total_r"]})
+    return pd.DataFrame(rows)
+
+
+def period_table(tr: pd.DataFrame, freq: str = "QE") -> pd.DataFrame:
+    """Trade stats per calendar period (by exit time): each period is unseen by the others,
+    so with fixed rules this is the walk-forward view of consistency."""
+    if tr.empty:
+        return pd.DataFrame()
+    t = tr.copy()
+    t["_p"] = pd.to_datetime(t["exit_time"]).dt.to_period(freq.replace("E", ""))
+    rows = []
+    for p, g in t.groupby("_p"):
+        s = trade_stats(g)
+        rows.append({"period": str(p), "trades": s["trades"], "win_rate_pct": s["win_rate_pct"],
+                     "profit_factor": s["profit_factor"], "expectancy_r": s["expectancy_r"],
+                     "total_r": s["total_r"], "net_profit": s["net_profit"]})
     return pd.DataFrame(rows)
 
 

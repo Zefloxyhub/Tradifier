@@ -26,7 +26,7 @@ def _equal(a, b) -> bool:
 
 
 def check_lookahead(make_strategy, df: pd.DataFrame, samples: int = 25, seed: int = 42) -> dict:
-    base = df[["open", "high", "low", "close", "volume"]]
+    base = df
     full = make_strategy().prepare(base.copy())
     cols = list(full.columns)
     n = len(base)

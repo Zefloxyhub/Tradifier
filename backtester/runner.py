@@ -17,8 +17,8 @@ from .data import load_csv, resolve_data_entries, slice_dates
 from .engine import Engine, RunResult
 from .loader import ROOT, load_strategy_class, resolve_strategy_dir
 from .lookahead import check_lookahead
-from .metrics import (breakdown, equity_stats, monte_carlo, monthly_table, split_stats, trade_stats,
-                      trades_frame, verdict)
+from .metrics import (breakdown, equity_stats, monte_carlo, monthly_table, period_table, split_stats,
+                      trade_stats, trades_frame, verdict)
 
 
 def file_sha256(path: Path) -> str:
@@ -72,6 +72,8 @@ class Backtest:
     by_direction: pd.DataFrame
     by_exit: pd.DataFrame
     by_symbol: pd.DataFrame
+    by_quarter: pd.DataFrame = None
+    counters: dict = field(default_factory=dict)
     run_info: dict = field(default_factory=dict)
 
 
@@ -100,6 +102,10 @@ def run_backtest(strategy: str | Path, overrides: list[str] | None = None,
             la = check_lookahead(make, df, cfg["analysis"]["lookahead_samples"], cfg["analysis"]["seed"])
         res = Engine(make(), local, ds.symbol).run(df)
         tr = trades_frame(res.trades)
+        pip = local["contract"].get("pip_size")
+        if pip and len(tr):
+            tr["stop_pips"] = (tr["entry_price"] - tr["stop_loss"]).abs() / pip
+            tr["target_pips"] = (tr["take_profit"] - tr["entry_price"]).abs() / pip
         m = {**equity_stats(res.equity, float(local["capital"])), **trade_stats(tr)}
         symbols.append(SymbolResult(ds.symbol, ds.path, ds.timeframe, res, tr, m, ds.warnings, la, local))
 
@@ -141,7 +147,13 @@ def run_backtest(strategy: str | Path, overrides: list[str] | None = None,
         metrics=metrics, split=split, monte_carlo=mc, verdict=v,
         monthly=monthly_table(equity, total_capital), by_direction=breakdown(trades, "direction"),
         by_exit=breakdown(trades, "exit_reason"), by_symbol=breakdown(trades, "symbol"),
+        by_quarter=period_table(trades, "QE"),
     )
+    counters: dict = {}
+    for s in symbols:
+        for k, n in s.result.counters.items():
+            counters[k] = counters.get(k, 0) + n
+    bt.counters = counters
     bt.run_info = {
         "run_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
         "engine_version": __version__,

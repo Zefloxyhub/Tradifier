@@ -38,6 +38,7 @@ DEFAULTS: dict[str, Any] = {
     },
     "contract": {
         "multiplier": 1.0,   # cash PnL per 1.0 price move per unit (e.g. 100000 for 1 FX lot)
+        "pip_size": None,    # optional, e.g. 0.0001 (EURUSD) / 0.01 (USDJPY): reports distances in pips
     },
     "execution": {
         # How the unknown path inside a bar is resolved when it matters:
@@ -47,6 +48,10 @@ DEFAULTS: dict[str, Any] = {
         "intrabar": "worst",
         "close_at_end": True,   # close any open trade at the final bar's close
         "oco": True,            # when one entry order fills, cancel the other pending entries
+        # When market orders (entries and ctx.close) fill:
+        #   next_open    -> at the next bar's open (default)
+        #   signal_close -> at the close of the bar on which the strategy placed them
+        "market_fill": "next_open",
     },
     "params": {},
     "analysis": {
@@ -125,6 +130,8 @@ def load_config(strategy_dir: Path, overrides: list[str] | None = None) -> dict:
         cfg["name"] = Path(strategy_dir).name
     if cfg["execution"]["intrabar"] not in ("worst", "best", "ohlc"):
         raise ValueError("execution.intrabar must be one of: worst, best, ohlc")
+    if cfg["execution"]["market_fill"] not in ("next_open", "signal_close"):
+        raise ValueError("execution.market_fill must be next_open or signal_close")
     if cfg["sizing"]["mode"] not in ("risk_percent", "risk_cash", "fixed_size", "percent_equity"):
         raise ValueError("sizing.mode must be one of: risk_percent, risk_cash, fixed_size, percent_equity")
     return cfg

@@ -53,6 +53,7 @@ class RunResult:
     events: list[dict]
     data: pd.DataFrame
     config: dict
+    counters: dict = field(default_factory=dict)
 
 
 class Engine:
@@ -78,6 +79,9 @@ class Engine:
         self.intrabar = ex["intrabar"]
         self.oco = bool(ex["oco"])
         self.close_at_end = bool(ex["close_at_end"])
+        self.fill_at_close = ex.get("market_fill", "next_open") == "signal_close"
+        self.counters: dict[str, int] = {}
+        self._time_override = None
         self.capital = float(cfg["capital"])
         self._id = 0
         self.i = 0
@@ -93,6 +97,10 @@ class Engine:
         ev = {"time": self.times[self.i] if hasattr(self, "times") else None, "bar": self.i,
               "type": kind, "message": message}
         (state.events if state is not None else self.events).append(ev)
+
+    def now(self, i: int):
+        """Timestamp of a fill on bar i: the bar's open time, or its close time for close fills."""
+        return self._time_override if self._time_override is not None else self.times[i]
 
     def unrealized(self, pos: Position | None, price: float) -> float:
         if pos is None:
@@ -112,8 +120,7 @@ class Engine:
 
     # -------------------------------------------------------------------- run
     def run(self, df: pd.DataFrame) -> RunResult:
-        base_cols = ["open", "high", "low", "close", "volume"]
-        prepared = self.strategy.prepare(df[base_cols].copy())
+        prepared = self.strategy.prepare(df.copy())
         if not isinstance(prepared, pd.DataFrame):
             raise TypeError("prepare() must return a DataFrame")
         if len(prepared) != len(df) or not prepared.index.equals(df.index):
@@ -130,6 +137,7 @@ class Engine:
         self.lows = prepared["low"].tolist()
         self.closes = prepared["close"].tolist()
         n = len(prepared)
+        self.bar_step = pd.Series(prepared.index).diff().median() if n > 1 else pd.Timedelta(0)
 
         self.state = State(cash=self.capital)
         ctx = Context(self)
@@ -154,6 +162,17 @@ class Engine:
             cash[i] = st.cash
             in_pos[i] = st.position is not None
             self.strategy.on_bar(Bar(self, i), ctx)
+            if self.fill_at_close and (st.close_requests or any(o.type == "market" for o in st.pending)):
+                self._fill_at_close(st, i)
+                self.events.extend(st.events)
+                st.events = []
+                closed, st.new_trades = st.new_trades, []
+                for t in closed:
+                    self.trades.append(t)
+                    self.strategy.on_trade_closed(t, ctx)
+                equity[i] = st.cash + self.unrealized(st.position, self.closes[i])
+                cash[i] = st.cash
+                in_pos[i] = st.position is not None
             if st.pending:
                 keep = []
                 for o in st.pending:
@@ -178,7 +197,33 @@ class Engine:
             self.log_event("open_at_end", "a position was still open at the end of data (not counted)")
 
         eq = pd.DataFrame({"equity": equity, "cash": cash, "in_position": in_pos}, index=prepared.index)
-        return RunResult(self.symbol, self.trades, eq, self.events, prepared, self.cfg)
+        return RunResult(self.symbol, self.trades, eq, self.events, prepared, self.cfg, dict(self.counters))
+
+    def _fill_at_close(self, st: State, i: int) -> None:
+        """execution.market_fill = signal_close: market orders fill at the close of the bar that placed them."""
+        c = self.closes[i]
+        self._time_override = self.times[i] + self.bar_step
+        try:
+            self._fill_at_close_inner(st, i, c)
+        finally:
+            self._time_override = None
+
+    def _fill_at_close_inner(self, st: State, i: int, c: float) -> None:
+        for frac, reason in st.close_requests:
+            if st.position is not None:
+                self._exit(st, i, frac, c, reason, "market")
+        st.close_requests = []
+        market = [o for o in st.pending if o.type == "market"]
+        st.pending = [o for o in st.pending if o.type != "market"]
+        for k, od in enumerate(market):
+            if st.position is not None:
+                self.log_event("reject", f"order {od.id}: market entry ignored, position already open", st)
+                continue
+            if self._fill_entry(st, i, od, c, "market") and self.oco:
+                for other in st.pending + market[k + 1:]:
+                    self.log_event("cancel", f"order {other.id} cancelled (OCO: order {od.id} filled)", st)
+                st.pending = []
+                return
 
     # ------------------------------------------------------------ bar logic
     def _simulate_bar(self, st: State, i: int) -> State:
@@ -367,7 +412,7 @@ class Engine:
         risk_cash = abs(fill - sl) * size * self.mult if sl is not None else math.nan
         pos = Position(
             id=od.id, direction=d, size=size, initial_size=size, entry_price=fill,
-            entry_time=self.times[i], entry_index=i, stop_loss=sl, take_profit=tp,
+            entry_time=self.now(i), entry_index=i, stop_loss=sl, take_profit=tp,
             initial_stop=sl, initial_target=tp, risk_cash=risk_cash, equity_at_entry=equity,
             entry_commission=comm, entry_type=kind, tag=od.tag,
             friction_cost=friction * size * self.mult,
@@ -424,7 +469,7 @@ class Engine:
         mae = pos.direction * (pos.worst_price - pos.entry_price) / unit_risk if unit_risk else math.nan
         return Trade(
             id=pos.id, symbol=self.symbol, direction="long" if pos.direction == 1 else "short",
-            entry_time=pos.entry_time, entry_price=pos.entry_price, exit_time=self.times[i],
+            entry_time=pos.entry_time, entry_price=pos.entry_price, exit_time=self.now(i),
             exit_price=pos.exit_value / pos.exit_qty if pos.exit_qty else math.nan,
             size=pos.initial_size,
             stop_loss=pos.initial_stop if pos.initial_stop is not None else math.nan,

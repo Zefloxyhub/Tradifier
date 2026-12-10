@@ -158,6 +158,11 @@ def load_csv(path: str | Path, symbol: str | None = None, dayfirst: bool = False
             if vol is None or (not (vol != 0).any() and (v != 0).any()):
                 vol = v
     out["volume"] = vol.to_numpy() if vol is not None else 0.0
+    # any other numeric columns (e.g. MT5 "spread" in points) are passed through to strategies
+    used = {find(k) for k in ("open", "high", "low", "close")} | set(ALIASES["volume"]) | set(ALIASES["time"])
+    for c in cols:
+        if c not in used and c not in out.columns and pd.api.types.is_numeric_dtype(raw[c]):
+            out[c] = raw[c].to_numpy(dtype="float64")
 
     out, more = validate(out)
     warnings.extend(more)

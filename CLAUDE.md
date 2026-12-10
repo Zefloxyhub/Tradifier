@@ -67,11 +67,17 @@ class MyStrategy(Strategy):
         ctx.sell(...)                       # same arguments, short
         ctx.close(fraction=1.0)             # exit at next open (partial if < 1)
         ctx.set_stop(p); ctx.set_target(p); ctx.move_stop_to_breakeven(); ctx.cancel_orders()
+        ctx.count("rejected_reason")        # named counters, shown in the report (setups / rejections)
+        bar.spread                          # extra numeric data columns (e.g. MT5 spread in points) pass through
     # optional hooks: on_start(ctx), on_trade_closed(trade, ctx), on_end(ctx)
 ```
 
 Execution facts:
-- Orders act from the next bar. Market orders fill at the next open.
+- Orders act from the next bar. Market orders fill at the next open, unless the config sets
+  `execution.market_fill: signal_close`: then market entries and `ctx.close()` fill at the close of
+  the bar that placed them, and that fill is timestamped at the bar's close time.
+- Set `contract.pip_size` (for example 0.0001, or 0.01 for JPY pairs) to report stop and target
+  distances in pips.
 - There's one position per symbol. Entries while in a position are ignored, so for a reversal,
   call `ctx.close()` and then `ctx.buy()`/`ctx.sell()` in the same bar.
 - `ctx.time` and `bar.time` are the bar's open time.

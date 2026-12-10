@@ -159,6 +159,7 @@ DETAIL_ROWS = [
     ("Max consecutive losses", "max_consecutive_losses", "int"),
     ("Gross profit", "gross_profit", "money"), ("Gross loss", "gross_loss", "money"),
     ("Long trades", "long_trades", "int"), ("Short trades", "short_trades", "int"),
+    ("Average stop distance (pips)", "avg_stop_pips", "num"), ("Average target distance (pips)", "avg_target_pips", "num"),
     ("Average bars in trade", "avg_bars_held", "num"), ("Average holding time", "avg_holding_time", None),
     ("Average MFE (best open profit, R)", "avg_mfe_r", "r"), ("Average MAE (worst open loss, R)", "avg_mae_r", "r"),
     ("Exposure (time in market)", "exposure_pct", "pct"),
@@ -209,6 +210,15 @@ def render_markdown(bt: Backtest) -> str:
     if len(bt.symbols) > 1:
         L += ["## By symbol", "", md_table(bt.by_symbol, {"trades": "int", "win_rate_pct": "pct",
                                                          "expectancy_r": "r", "total_r": "r"}), ""]
+    if bt.by_quarter is not None and not bt.by_quarter.empty:
+        L += ["## By quarter (sequential periods — walk-forward view with fixed rules)", "",
+              md_table(bt.by_quarter, {"trades": "int", "win_rate_pct": "pct", "expectancy_r": "r", "total_r": "r",
+                                       "net_profit": "money"}), ""]
+    if bt.counters:
+        L += ["## Strategy counters (setups, rejections)", "", "| Counter | Count |", "|---|---|"]
+        for k, n in sorted(bt.counters.items()):
+            L.append(f"| {k} | {n:,} |")
+        L.append("")
     if bt.split:
         s = bt.split
         L += ["## Stability: first part vs last part of the period", "",
@@ -246,7 +256,9 @@ def render_markdown(bt: Backtest) -> str:
         L.append(f"| {k} | {val} |")
     sz, co, ex = cfg["sizing"], cfg["costs"], cfg["execution"]
     L += ["", "## Assumptions (how fills were simulated)", "",
-          f"- Signals are computed on a bar's close; market orders fill at the **next bar's open**.",
+          ("- Signals are computed on a bar's close; market orders fill at the **next bar's open**."
+           if ex.get("market_fill", "next_open") == "next_open" else
+           "- Signals are computed on a bar's close; market orders (entries and closes) fill at **that bar's close**."),
           f"- Stop losses / stop entries fill at their price (or the open if price gapped through) "
           f"plus slippage {co['slippage']} + {co['slippage_pct']}%; take profits / limit entries fill at their price "
           f"(or a better open), no slippage.",
@@ -315,6 +327,8 @@ def write_results(bt: Backtest, out_dir: Path | None = None) -> Path:
         "per_symbol": {s.symbol: s.metrics for s in bt.symbols},
         "by_direction": bt.by_direction.to_dict(orient="records"),
         "by_exit_reason": bt.by_exit.to_dict(orient="records"),
+        "by_quarter": bt.by_quarter.to_dict(orient="records") if bt.by_quarter is not None else [],
+        "strategy_counters": bt.counters,
     })
     write_json(out / "run_info.json", {**bt.run_info, "config": bt.config})
     (out / "report.md").write_text(markdown)

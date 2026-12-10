@@ -212,6 +212,10 @@ class Context:
     def log(self, message: str) -> None:
         self._e.log_event("note", message)
 
+    def count(self, name: str, n: int = 1) -> None:
+        """Increment a named counter (e.g. rejected setups by reason). Shown in the report."""
+        self._e.counters[name] = self._e.counters.get(name, 0) + n
+
     # --- orders -------------------------------------------------------------
     def buy(self, **kwargs) -> Optional[Order]:
         """Open a long. See `_order` for arguments."""
@@ -228,7 +232,8 @@ class Context:
                risk_pct: Optional[float] = None, expiry_bars: Optional[int] = None,
                tag: str = "") -> Order:
         """
-        type        : "market" (fills at next bar open), "limit" or "stop" (needs price).
+        type        : "market" (fills at next bar open, or this bar's close with
+                      execution.market_fill: signal_close), "limit" or "stop" (needs price).
         stop_loss   : absolute stop price            | sl_distance: stop distance from the fill
         take_profit : absolute target price          | tp_distance: target distance from the fill
         rr          : target = fill +/- rr * |fill - stop|  (reward:risk multiple)
@@ -271,7 +276,8 @@ class Context:
         return order
 
     def close(self, fraction: float = 1.0, reason: str = "signal") -> None:
-        """Close the position (or a fraction of it) at the next bar's open."""
+        """Close the position (or a fraction of it) at the next bar's open
+        (or at this bar's close with execution.market_fill: signal_close)."""
         if not 0 < fraction <= 1:
             raise ValueError("fraction must be in (0, 1]")
         if self._e.state.position is not None:

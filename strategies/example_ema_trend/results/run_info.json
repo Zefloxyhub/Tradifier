@@ -1,8 +1,8 @@
 {
-  "run_at_utc": "2026-12-08 12:42:49",
+  "run_at_utc": "2026-12-10 18:02:32",
   "engine_version": "1.0.0",
-  "engine_fingerprint": "35231d287ce086d9",
-  "git_commit": "82fd889",
+  "engine_fingerprint": "1c9648853b174563",
+  "git_commit": "de9ce01",
   "strategy_file_sha256": "1824e2bdfe285924d0a95b3661379a0267a915e61a51a209c18770c735fb94a0",
   "strategy_class": "EmaTrend",
   "params": {
@@ -58,12 +58,14 @@
       "slippage_pct": 0.0
     },
     "contract": {
-      "multiplier": 1
+      "multiplier": 1,
+      "pip_size": null
     },
     "execution": {
       "intrabar": "worst",
       "close_at_end": true,
-      "oco": true
+      "oco": true,
+      "market_fill": "next_open"
     },
     "params": {},
     "analysis": {

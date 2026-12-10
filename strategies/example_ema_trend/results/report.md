@@ -4,7 +4,7 @@ _EMA 20/50 cross with ATR stop and 2R target, filtered by the 4h trend (example)
 
 **Verdict: ❌ NOT PROVEN (fails criteria)**
 
-Period **2020-01-01 00:00 → 2021-12-30 23:00** (2.00 years) · Data: SYNTH (1h) · Run 2026-12-08 12:42:49 UTC · engine 1.0.0 (35231d287ce086d9)
+Period **2020-01-01 00:00 → 2021-12-30 23:00** (2.00 years) · Data: SYNTH (1h) · Run 2026-12-10 18:02:32 UTC · engine 1.0.0 (1c9648853b174563)
 
 ![equity](equity.svg)
 
@@ -62,6 +62,8 @@ Period **2020-01-01 00:00 → 2021-12-30 23:00** (2.00 years) · Data: SYNTH (1h
 | Gross loss | -9,364.24 |
 | Long trades | 70 |
 | Short trades | 79 |
+| Average stop distance (pips) | – |
+| Average target distance (pips) | – |
 | Average bars in trade | 22.83 |
 | Average holding time | 0 days 22:49:56 |
 | Average MFE (best open profit, R) | +1.08R |
@@ -91,6 +93,20 @@ Period **2020-01-01 00:00 → 2021-12-30 23:00** (2.00 years) · Data: SYNTH (1h
 |---|---|---|---|---|---|---|
 | stop_loss | 96 | 0.00% | -9,364.24 | 0.00 | -1.00R | -96.00R |
 | take_profit | 53 | 100.00% | 10,248.23 | ∞ | +2.00R | +106.00R |
+
+
+## By quarter (sequential periods — walk-forward view with fixed rules)
+
+| period | trades | win_rate_pct | profit_factor | expectancy_r | total_r | net_profit |
+|---|---|---|---|---|---|---|
+| 2020Q1 | 21 | 19.05% | 0.47 | -0.43R | -9.00R | -875.71 |
+| 2020Q2 | 16 | 50.00% | 1.97 | +0.50R | +8.00R | 740.37 |
+| 2020Q3 | 19 | 26.32% | 0.70 | -0.21R | -4.00R | -402.82 |
+| 2020Q4 | 21 | 42.86% | 1.48 | +0.29R | +6.00R | 561.20 |
+| 2021Q1 | 23 | 30.43% | 0.85 | -0.09R | -2.00R | -219.93 |
+| 2021Q2 | 20 | 30.00% | 0.85 | -0.10R | -2.00R | -212.25 |
+| 2021Q3 | 12 | 41.67% | 1.41 | +0.25R | +3.00R | 278.86 |
+| 2021Q4 | 17 | 52.94% | 2.20 | +0.59R | +10.00R | 1,014.26 |
 
 
 ## Stability: first part vs last part of the period

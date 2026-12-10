@@ -43,7 +43,9 @@ def build_spec(sdir: Path, metrics: dict, run_info: dict) -> str:
           f"- Max leverage {sz['max_leverage']}, size step {sz['size_step']}, min size {sz['min_size']}, "
           f"contract multiplier {cfg['contract']['multiplier']}",
           f"- Starting capital {fmt(cfg['capital'], 'money')}",
-          "- Signals evaluated on bar close; market orders executed at the next bar's open.",
+          ("- Signals evaluated on bar close; market orders executed at the next bar's open."
+           if ex.get("market_fill", "next_open") == "next_open"
+           else "- Signals evaluated on bar close; market orders (entries and closes) executed at that bar's close."),
           "- One open position at a time per instrument.",
           f"- Costs: spread {co['spread']}, slippage {co['slippage']} + {co['slippage_pct']}% (stops & market), "
           f"commission {co['commission_pct']}% + {co['commission_per_unit']}/unit + {co['commission_per_order']}/fill",
@@ -63,6 +65,13 @@ def build_spec(sdir: Path, metrics: dict, run_info: dict) -> str:
             ("SQN", "sqn", "num"), ("Exposure", "exposure_pct", "pct")]
     for label, key, kind in rows:
         L.append(f"| {label} | {fmt(m.get(key), kind)} |")
+    for label, key in (("Average stop distance (pips)", "avg_stop_pips"), ("Average target distance (pips)", "avg_target_pips")):
+        if m.get(key) is not None:
+            L.append(f"| {label} | {fmt(m.get(key))} |")
+    counters = metrics.get("strategy_counters") or {}
+    if counters:
+        L += ["", "Strategy counters (setups / rejections):", ""]
+        L += [f"- {k}: {n:,}" for k, n in sorted(counters.items())]
     mc = metrics.get("monte_carlo") or {}
     if mc:
         L += ["", f"Monte Carlo ({mc['runs']} resamples): 95% worst-case max drawdown "

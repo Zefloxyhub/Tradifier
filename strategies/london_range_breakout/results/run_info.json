@@ -1,8 +1,8 @@
 {
-  "run_at_utc": "2026-12-10 12:53:41",
+  "run_at_utc": "2026-12-10 18:02:38",
   "engine_version": "1.0.0",
-  "engine_fingerprint": "35231d287ce086d9",
-  "git_commit": "9201649",
+  "engine_fingerprint": "1c9648853b174563",
+  "git_commit": "de9ce01",
   "strategy_file_sha256": "d7196ade8aee847d8c4f45a6c68621b278d3d3ccaaaacdb6759c7a8bae790d55",
   "strategy_class": "LondonRangeBreakout",
   "params": {
@@ -122,12 +122,14 @@
       "slippage_pct": 0.0
     },
     "contract": {
-      "multiplier": 1
+      "multiplier": 1,
+      "pip_size": null
     },
     "execution": {
       "intrabar": "worst",
       "close_at_end": true,
-      "oco": true
+      "oco": true,
+      "market_fill": "next_open"
     },
     "params": {},
     "analysis": {

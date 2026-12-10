@@ -252,3 +252,39 @@ def test_prepare_cannot_drop_rows():
 def test_unknown_param_rejected():
     with pytest.raises(ValueError):
         Scripted({"nope": 1})
+
+
+def test_signal_close_fills_at_the_signal_bar_close():
+    rows = [FLAT, (100, 101, 99, 100.7), (100.5, 103, 100.4, 102.5), (102.6, 102.8, 102.0, 102.2), FLAT]
+
+    def place(c):
+        c.buy(stop_loss=99.5, take_profit=110, size=1)
+    res = run(rows, {1: place, 3: lambda c: c.close(reason="time_exit")},
+              execution={"market_fill": "signal_close"}, costs={"spread": 0.2})
+    (t,) = res.trades
+    assert t.entry_time == res.data.index[2] and t.entry_price == pytest.approx(100.7 + 0.1)   # close of bar 1
+    assert t.exit_time == res.data.index[4] and t.exit_price == pytest.approx(102.2 - 0.1)
+    assert t.exit_reason == "time_exit"
+    # equity at the entry bar reflects only the half spread paid
+    assert res.equity["equity"].iloc[1] == pytest.approx(10000 - 0.1)
+    assert res.equity["equity"].iloc[-1] == pytest.approx(10000 + t.net_pnl)
+
+
+def test_signal_close_position_is_checked_from_next_bar():
+    # entry at close 100.7 of bar 1; bar 2 opens below the stop -> stopped at the open of bar 2
+    rows = [FLAT, (100, 101, 99, 100.7), (99, 99.5, 98.5, 99.2), FLAT]
+    res = run(rows, {1: lambda c: c.buy(stop_loss=99.5, size=1)}, execution={"market_fill": "signal_close"})
+    t = res.trades[0]
+    assert t.entry_time == res.data.index[2] and t.exit_price == 99 and t.exit_reason == "stop_loss"
+
+
+def test_counters_and_extra_columns():
+    class Counter(Strategy):
+        def on_bar(self, bar, ctx):
+            ctx.count("bars")
+            if bar.spread > 5:
+                ctx.count("wide_spread")
+    df = bars([FLAT] * 6)
+    df["spread"] = [1, 2, 9, 9, 1, 1]
+    res = Engine(Counter(), deep_merge(DEFAULTS, {}), "X").run(df)
+    assert res.counters == {"bars": 6, "wide_spread": 2}

@@ -130,3 +130,14 @@ def test_higher_timeframe_has_no_lookahead_and_correct_alignment():
         d["d_close"] = ta.higher_timeframe(d, "1D")["htf_close"]
         return d
     assert check_lookahead(_make(daily), df)["passed"]
+
+
+def test_extra_numeric_columns_pass_through(tmp_path):
+    p = tmp_path / "GBPUSD_M5.csv"
+    p.write_text("time,open,high,low,close,tick_volume,spread\n"
+                 "2025-01-02 08:00:00,1.25,1.2510,1.2490,1.2505,100,8\n"
+                 "2025-01-02 08:05:00,1.2505,1.2512,1.2500,1.2501,90,12\n"
+                 "2025-01-02 08:10:00,1.2501,1.2503,1.2495,1.2499,80,9\n")
+    ds = load_csv(p)
+    assert list(ds.df["spread"]) == [8, 12, 9] and ds.df["volume"].iloc[0] == 100
+    assert "tick_volume" not in ds.df.columns

@@ -367,5 +367,89 @@
       "expectancy_r": 1.9790611134771725,
       "total_r": 93.01587233342711
     }
-  ]
+  ],
+  "by_quarter": [
+    {
+      "period": "2024Q4",
+      "trades": 4,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "expectancy_r": -1.0213435179281967,
+      "total_r": -4.085374071712787,
+      "net_profit": -401.87014945479825
+    },
+    {
+      "period": "2025Q1",
+      "trades": 23,
+      "win_rate_pct": 17.391304347826086,
+      "profit_factor": 0.5862049938991515,
+      "expectancy_r": -0.23318160823932674,
+      "total_r": -5.363176989504515,
+      "net_profit": -541.0845633086905
+    },
+    {
+      "period": "2025Q2",
+      "trades": 26,
+      "win_rate_pct": 23.076923076923077,
+      "profit_factor": 0.9823026907083074,
+      "expectancy_r": -0.012937925168209045,
+      "total_r": -0.33638605437343516,
+      "net_profit": -20.189053385063715
+    },
+    {
+      "period": "2025Q3",
+      "trades": 26,
+      "win_rate_pct": 23.076923076923077,
+      "profit_factor": 1.1322144892967538,
+      "expectancy_r": 0.058607896033246495,
+      "total_r": 1.523805296864409,
+      "net_profit": 130.35044049641283
+    },
+    {
+      "period": "2025Q4",
+      "trades": 23,
+      "win_rate_pct": 21.73913043478261,
+      "profit_factor": 0.7948428277301024,
+      "expectancy_r": -0.10582331857989605,
+      "total_r": -2.433936327337609,
+      "net_profit": -247.80673987573635
+    },
+    {
+      "period": "2026Q1",
+      "trades": 25,
+      "win_rate_pct": 12.0,
+      "profit_factor": 0.36358853937772984,
+      "expectancy_r": -0.4184216642928309,
+      "total_r": -10.460541607320772,
+      "net_profit": -975.1839426903684
+    },
+    {
+      "period": "2026Q2",
+      "trades": 32,
+      "win_rate_pct": 21.875,
+      "profit_factor": 0.7628819273201003,
+      "expectancy_r": -0.1411434808786316,
+      "total_r": -4.516591388116211,
+      "net_profit": -401.9030475397082
+    },
+    {
+      "period": "2026Q3",
+      "trades": 38,
+      "win_rate_pct": 18.421052631578945,
+      "profit_factor": 0.6475532858957427,
+      "expectancy_r": -0.1833717793651391,
+      "total_r": -6.968127615875286,
+      "net_profit": -668.6076602821878
+    },
+    {
+      "period": "2026Q4",
+      "trades": 31,
+      "win_rate_pct": 35.483870967741936,
+      "profit_factor": 1.4269662129759664,
+      "expectancy_r": 0.18500723517632592,
+      "total_r": 5.735224290466103,
+      "net_profit": 484.10257260858333
+    }
+  ],
+  "strategy_counters": {}
 }

@@ -4,7 +4,7 @@ _London open breakout of the Asian range (00:00-07:00 London), OCO stops, stop a
 
 **Verdict: ❌ NOT PROVEN (fails criteria)**
 
-Period **2024-12-08 22:00 → 2026-12-08 14:00** (2.00 years) · Data: EURUSD (15m), GBPUSD (15m), USDJPY (15m) · Run 2026-12-10 12:53:41 UTC · engine 1.0.0 (35231d287ce086d9)
+Period **2024-12-08 22:00 → 2026-12-08 14:00** (2.00 years) · Data: EURUSD (15m), GBPUSD (15m), USDJPY (15m) · Run 2026-12-10 18:02:38 UTC · engine 1.0.0 (1c9648853b174563)
 
 ![equity](equity.svg)
 
@@ -64,6 +64,8 @@ _Multiple datasets: each symbol trades its own sub-account of 10,000.00; combine
 | Gross loss | -54,315.43 |
 | Long trades | 731 |
 | Short trades | 675 |
+| Average stop distance (pips) | – |
+| Average target distance (pips) | – |
 | Average bars in trade | 19.88 |
 | Average holding time | 0 days 04:58:14 |
 | Average MFE (best open profit, R) | +0.61R |
@@ -104,6 +106,21 @@ _Multiple datasets: each symbol trades its own sub-account of 10,000.00; combine
 | EURUSD | 480 | 49.58% | -737.77 | 0.96 | -0.01R | -6.16R |
 | GBPUSD | 498 | 48.80% | -1,545.42 | 0.92 | -0.03R | -15.03R |
 | USDJPY | 428 | 53.50% | 2,861.12 | 1.20 | +0.06R | +26.58R |
+
+
+## By quarter (sequential periods — walk-forward view with fixed rules)
+
+| period | trades | win_rate_pct | profit_factor | expectancy_r | total_r | net_profit |
+|---|---|---|---|---|---|---|
+| 2024Q4 | 42 | 64.29% | 1.75 | +0.25R | +10.50R | 1,048.72 |
+| 2025Q1 | 167 | 50.30% | 0.98 | -0.01R | -1.13R | -162.40 |
+| 2025Q2 | 171 | 49.12% | 1.05 | +0.02R | +3.23R | 314.43 |
+| 2025Q3 | 184 | 48.91% | 0.92 | -0.04R | -7.02R | -665.03 |
+| 2025Q4 | 179 | 46.93% | 0.92 | -0.04R | -6.57R | -597.69 |
+| 2026Q1 | 170 | 47.06% | 0.74 | -0.13R | -21.56R | -1,920.28 |
+| 2026Q2 | 175 | 54.86% | 1.15 | +0.07R | +12.20R | 910.09 |
+| 2026Q3 | 186 | 54.30% | 1.30 | +0.10R | +18.28R | 1,899.57 |
+| 2026Q4 | 132 | 48.48% | 0.95 | -0.02R | -2.53R | -249.50 |
 
 
 ## Stability: first part vs last part of the period
