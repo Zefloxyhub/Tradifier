@@ -1,0 +1,53 @@
+name: london_range_breakout
+description: London open breakout of the Asian range (00:00-07:00 London), OCO stops, stop at opposite side, 1R target, 16:00 exit (M15)
+
+data:
+  - path: data/mt5/EURUSD_M15.csv
+    symbol: EURUSD
+    costs: {spread: 0.00008}
+    contract: {multiplier: 100000}
+  - path: data/mt5/GBPUSD_M15.csv
+    symbol: GBPUSD
+    costs: {spread: 0.00010}
+    contract: {multiplier: 100000}
+  - path: data/mt5/USDJPY_M15.csv
+    symbol: USDJPY
+    costs: {spread: 0.010}
+    contract: {multiplier: 649.54}
+
+capital: 10000
+
+sizing:
+  mode: risk_percent
+  value: 1.0
+  max_leverage: 100
+  size_step: 0.01
+  min_size: 0.01
+
+costs:
+  commission_pct: 0.0
+  commission_per_unit: 0.0
+  commission_per_order: 0.0
+  spread: 0.0
+  slippage: 0.0
+  slippage_pct: 0.0
+
+contract:
+  multiplier: 1
+
+execution:
+  intrabar: worst
+  close_at_end: true
+  oco: true
+
+params: {}
+
+analysis:
+  oos_fraction: 0.25   # last 6 of 24 months reported separately
+
+pass_criteria:
+  min_trades: 30
+  min_profit_factor: 1.2
+  min_expectancy_r: 0.1
+  max_drawdown_pct: 30
+  min_oos_expectancy_r: 0.0

@@ -1,0 +1,148 @@
+{
+  "run_at_utc": "2026-12-10 12:53:41",
+  "engine_version": "1.0.0",
+  "engine_fingerprint": "35231d287ce086d9",
+  "git_commit": "9201649",
+  "strategy_file_sha256": "d7196ade8aee847d8c4f45a6c68621b278d3d3ccaaaacdb6759c7a8bae790d55",
+  "strategy_class": "LondonRangeBreakout",
+  "params": {
+    "tz": "Europe/London",
+    "range_start": "00:00",
+    "range_end": "07:00",
+    "cancel_at": "12:00",
+    "exit_at": "16:00",
+    "rr": 1.0
+  },
+  "overrides": [],
+  "datasets": [
+    {
+      "symbol": "EURUSD",
+      "path": "data/mt5/EURUSD_M15.csv",
+      "sha256": "d61d6b81c4af79e14454ff4d58b5a196499e26015c20e070b0d395ad4afe85b2",
+      "timeframe": "15m",
+      "bars": 49690,
+      "start": "2024-12-08 22:00:00",
+      "end": "2026-12-08 13:45:00",
+      "warnings": [
+        "108 gaps longer than 20x the normal bar spacing (largest 2 days 01:15:00)"
+      ],
+      "lookahead_check": {
+        "passed": true,
+        "checked_bars": 30,
+        "leaky_columns": {}
+      }
+    },
+    {
+      "symbol": "GBPUSD",
+      "path": "data/mt5/GBPUSD_M15.csv",
+      "sha256": "5266055b69c0a918a1effa9e7cc254455536dbe91319a45ae4984b70f46136eb",
+      "timeframe": "15m",
+      "bars": 49691,
+      "start": "2024-12-08 22:00:00",
+      "end": "2026-12-08 14:00:00",
+      "warnings": [
+        "108 gaps longer than 20x the normal bar spacing (largest 2 days 01:15:00)"
+      ],
+      "lookahead_check": {
+        "passed": true,
+        "checked_bars": 30,
+        "leaky_columns": {}
+      }
+    },
+    {
+      "symbol": "USDJPY",
+      "path": "data/mt5/USDJPY_M15.csv",
+      "sha256": "678578e16e758d4c3a577bb387c600dc208f758b143d0015564cc9b9917da085",
+      "timeframe": "15m",
+      "bars": 49692,
+      "start": "2024-12-08 22:00:00",
+      "end": "2026-12-08 14:00:00",
+      "warnings": [
+        "108 gaps longer than 20x the normal bar spacing (largest 2 days 01:15:00)"
+      ],
+      "lookahead_check": {
+        "passed": true,
+        "checked_bars": 30,
+        "leaky_columns": {}
+      }
+    }
+  ],
+  "config": {
+    "name": "london_range_breakout",
+    "description": "London open breakout of the Asian range (00:00-07:00 London), OCO stops, stop at opposite side, 1R target, 16:00 exit (M15)",
+    "data": [
+      {
+        "path": "data/mt5/EURUSD_M15.csv",
+        "symbol": "EURUSD",
+        "costs": {
+          "spread": 8e-05
+        },
+        "contract": {
+          "multiplier": 100000
+        }
+      },
+      {
+        "path": "data/mt5/GBPUSD_M15.csv",
+        "symbol": "GBPUSD",
+        "costs": {
+          "spread": 0.0001
+        },
+        "contract": {
+          "multiplier": 100000
+        }
+      },
+      {
+        "path": "data/mt5/USDJPY_M15.csv",
+        "symbol": "USDJPY",
+        "costs": {
+          "spread": 0.01
+        },
+        "contract": {
+          "multiplier": 649.54
+        }
+      }
+    ],
+    "start": null,
+    "end": null,
+    "dayfirst": false,
+    "capital": 10000,
+    "sizing": {
+      "mode": "risk_percent",
+      "value": 1.0,
+      "max_leverage": 100,
+      "size_step": 0.01,
+      "min_size": 0.01
+    },
+    "costs": {
+      "commission_pct": 0.0,
+      "commission_per_unit": 0.0,
+      "commission_per_order": 0.0,
+      "spread": 0.0,
+      "slippage": 0.0,
+      "slippage_pct": 0.0
+    },
+    "contract": {
+      "multiplier": 1
+    },
+    "execution": {
+      "intrabar": "worst",
+      "close_at_end": true,
+      "oco": true
+    },
+    "params": {},
+    "analysis": {
+      "oos_fraction": 0.25,
+      "monte_carlo_runs": 2000,
+      "lookahead_check": true,
+      "lookahead_samples": 25,
+      "seed": 42
+    },
+    "pass_criteria": {
+      "min_trades": 30,
+      "min_profit_factor": 1.2,
+      "min_expectancy_r": 0.1,
+      "max_drawdown_pct": 30,
+      "min_oos_expectancy_r": 0.0
+    }
+  }
+}
