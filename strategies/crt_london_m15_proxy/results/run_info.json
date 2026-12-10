@@ -1,0 +1,122 @@
+{
+  "run_at_utc": "2026-12-10 18:05:45",
+  "engine_version": "1.0.0",
+  "engine_fingerprint": "1c9648853b174563",
+  "git_commit": "bb97671",
+  "strategy_file_sha256": "6aa5f20a408336e14db6efb89db80fefe53150fdf393debe68d8de31830af9a1",
+  "strategy_class": "GbpusdLondonCrt",
+  "params": {
+    "anchor_start": 480,
+    "anchor_end": 540,
+    "entry_last_close": 715,
+    "exit_at": 720,
+    "bar_minutes": 15,
+    "pivot_left": 2,
+    "pivot_right": 2,
+    "stop_buffer": 0.0004,
+    "min_rr": 2.0,
+    "pip": 0.0001,
+    "point": 1e-05,
+    "max_spread_pips": 1.0,
+    "news_file": null,
+    "news_window_min": 15
+  },
+  "overrides": [],
+  "datasets": [
+    {
+      "symbol": "EURUSD",
+      "path": "data/mt5/EURUSD_M15.csv",
+      "sha256": "d61d6b81c4af79e14454ff4d58b5a196499e26015c20e070b0d395ad4afe85b2",
+      "timeframe": "15m",
+      "bars": 49690,
+      "start": "2024-12-08 22:00:00",
+      "end": "2026-12-08 13:45:00",
+      "warnings": [
+        "108 gaps longer than 20x the normal bar spacing (largest 2 days 01:15:00)"
+      ],
+      "lookahead_check": {
+        "passed": true,
+        "checked_bars": 30,
+        "leaky_columns": {}
+      }
+    },
+    {
+      "symbol": "GBPUSD",
+      "path": "data/mt5/GBPUSD_M15.csv",
+      "sha256": "5266055b69c0a918a1effa9e7cc254455536dbe91319a45ae4984b70f46136eb",
+      "timeframe": "15m",
+      "bars": 49691,
+      "start": "2024-12-08 22:00:00",
+      "end": "2026-12-08 14:00:00",
+      "warnings": [
+        "108 gaps longer than 20x the normal bar spacing (largest 2 days 01:15:00)"
+      ],
+      "lookahead_check": {
+        "passed": true,
+        "checked_bars": 30,
+        "leaky_columns": {}
+      }
+    }
+  ],
+  "config": {
+    "name": "crt_london_m15_proxy",
+    "description": "PROXY of gbpusd_london_crt on M15 (spec requires M5) - EURUSD + GBPUSD, same rules, 15-minute candles",
+    "data": [
+      {
+        "path": "data/mt5/EURUSD_M15.csv",
+        "symbol": "EURUSD"
+      },
+      {
+        "path": "data/mt5/GBPUSD_M15.csv",
+        "symbol": "GBPUSD"
+      }
+    ],
+    "start": null,
+    "end": null,
+    "dayfirst": false,
+    "capital": 10000,
+    "sizing": {
+      "mode": "risk_percent",
+      "value": 0.25,
+      "max_leverage": 100,
+      "size_step": 0.01,
+      "min_size": 0.01
+    },
+    "costs": {
+      "commission_pct": 0.0,
+      "commission_per_unit": 2.0,
+      "commission_per_order": 0.0,
+      "spread": 8e-05,
+      "slippage": 0.0,
+      "slippage_pct": 0.0
+    },
+    "contract": {
+      "multiplier": 100000,
+      "pip_size": 0.0001
+    },
+    "execution": {
+      "intrabar": "worst",
+      "close_at_end": true,
+      "oco": true,
+      "market_fill": "signal_close"
+    },
+    "params": {
+      "bar_minutes": 15,
+      "news_file": null
+    },
+    "analysis": {
+      "oos_fraction": 0.3,
+      "monte_carlo_runs": 2000,
+      "lookahead_check": true,
+      "lookahead_samples": 25,
+      "seed": 42
+    },
+    "pass_criteria": {
+      "min_trades": 30,
+      "min_profit_factor": 1.2,
+      "min_expectancy_r": 0.1,
+      "max_drawdown_pct": 30,
+      "min_oos_expectancy_r": 0.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+time,bar,type,message,symbol
+2025-10-27 11:15:00,21941,entry,order 1 (market sell @ 1.33406) filled at 1.33402 size 0.17 SL=1.33547 TP=1.33103,GBPUSD
+2025-10-27 11:45:00,21943,exit,position 1 closed at 1.33477 (time_exit_12utc),GBPUSD
+2026-05-08 10:30:00,35088,entry,order 2 (market sell @ 1.36107) filled at 1.36103 size 0.15 SL=1.36265 TP=1.35781,GBPUSD
+2026-05-08 11:45:00,35093,exit,position 2 closed at 1.36126 (time_exit_12utc),GBPUSD
